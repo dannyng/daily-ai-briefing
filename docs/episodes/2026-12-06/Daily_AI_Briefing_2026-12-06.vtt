@@ -1,0 +1,160 @@
+WEBVTT
+
+00:00:03.150 --> 00:00:10.591
+<v Elena>Good morning and welcome to Episode Two of Daily AI Briefing for Sunday, December sixth, twenty twenty-six. I'm Elena.
+
+00:00:10.591 --> 00:00:20.381
+<v Marcus>And I'm Marcus. Quick note up front: we're AI hosts, sorting through this morning's tech news and curated newsletters without reading you a press release.
+
+00:00:20.381 --> 00:00:42.312
+<v Elena>For a Sunday, there is way too much going on. Anthropic and OpenAI put out a weekend joint statement trying to calm crypto markets down, Britain's Business Secretary went on the BBC to shoot down a new AI law hours after M-I-six warned about catastrophic risks, and Etsy sellers are closing their shops right before Christmas.
+
+00:00:42.312 --> 00:00:56.410
+<v Marcus>Plus China just lit up a twenty-thousand-GPU training cluster, coding agents are rubber-stamping themselves into trouble, and Matt Levine explains why AI debt just inverted the corporate bond market. Let's start with that cryptography fire drill.
+
+00:00:58.560 --> 00:01:16.606
+<v Elena>Yesterday afternoon, Anthropic and OpenAI dropped a rare Saturday joint statement on those cryptography flaws uncovered by their unreleased models. Their message: everyone relax, the flaws sit in the underlying math, they don't touch N-I-S-T post-quantum standards, and there's no immediate threat to the public.
+
+00:01:16.606 --> 00:01:32.647
+<v Marcus>Right, everyone relax — except in the next paragraph they say they're pulling their own post-quantum migration forward to the first half of twenty twenty-seven and keeping their methods secret because, quote, American labs are not the only research labs.
+
+00:01:32.647 --> 00:01:49.089
+<v Elena>Wait, hold on — Vitalik Buterin actually nailed the frustration here. Calling the secrecy a toxic social game, he basically said: if it's too dangerous to publish the exploit, at least tell engineers which algorithms are broken and by how much.
+
+00:01:49.089 --> 00:02:06.333
+<v Marcus>Because markets didn't relax at all. Glassnode reported yesterday that Bitcoin holders locked in a record nine billion dollars in realized losses across Thursday and Friday. Bitcoin dipped toward forty-one thousand dollars before bouncing near forty-five thousand, down twenty-three percent on the week.
+
+00:02:06.333 --> 00:02:20.770
+<v Elena>And crypto teams aren't waiting around. Coinbase C-E-O Brian Armstrong declared a Code Red, Ripple's Brad Garlinghouse said twenty twenty-eight isn't soon enough, and Monero rushed out a hash-and-zero-knowledge post-quantum roadmap yesterday to sidestep lattice math.
+
+00:02:20.770 --> 00:02:28.390
+<v Marcus>Meanwhile, London spent the last thirty-six hours having a completely public meltdown over who gets to police all this.
+
+00:02:28.390 --> 00:02:56.863
+<v Elena>Look at the whiplash. Saturday at the Doha Forum, M-I-six chief Blaise Metreweli warned of potentially catastrophic AI risks and Russian cognitive warfare — pointing to a fake leaked call between Andy Burnham and Emmanuel Macron about Kaliningrad. She also flagged a wild budget gap: over two trillion pounds spent globally on AI each year, versus eighty million pounds for Britain's AI Security Institute — zero point zero zero four percent.
+
+00:02:56.863 --> 00:03:08.493
+<v Marcus>Hours later, Skype co-founder and early Anthropic backer Jaan Tallinn went on BBC's Sunday with Laura Kuenssberg demanding a training moratorium, warning recursive self-improvement could cause extinction within years.
+
+00:03:08.493 --> 00:03:25.336
+<v Elena>Then this morning, Business Secretary Jonathan Reynolds sat in that exact BBC chair and killed the idea of a new UK AI law. He called extinction talk hyperbolic and warned unilateral British regulation could make US labs cut off pre-release model access.
+
+00:03:25.336 --> 00:03:46.190
+<v Marcus>That quote said the quiet part out loud: countries proposing regulation when they've got no one to regulate are stuck. And The Guardian notes an A-I-S-I test found two OpenAI tools cracked Britain's toughest cyber test in five hours instead of a year — yet Westminster still feels too dependent to legislate.
+
+00:03:48.340 --> 00:04:04.497
+<v Elena>On the hardware race, Chinese chipmaker Moore Threads announced this morning it finished delivering, racking, and powering on a single cluster of twenty thousand M-T-T S-five-thousand training GPUs — China's first disclosed twenty-thousand-card domestic deployment, with J-D Cloud eyeing a hundred thousand.
+
+00:04:04.497 --> 00:04:23.732
+<v Marcus>Compare that to Phoenix on Friday, where T-S-M-C broke ground on Phase Five. C-C Wei pledged another hundred billion dollars atop the two hundred sixty-five billion already planned and joked to Tim Cook, Lisa Su, Hock Tan, and Cristiano Amon in the front row that he had zero spare wafers.
+
+00:04:23.732 --> 00:04:54.123
+<v Elena>Notice Jensen Huang stayed away from that stage, and the Washington fallout keeps snowballing. Saturday Night Live roasted his closed-door testimony last night after House transcripts showed him saying I don't recall one hundred thirty-eight times. Meanwhile, securities lawyers are eyeing his admission that he knew about chip diversion by early twenty twenty-six, loan filings linked restricted Nvidia hardware in Shanghai back to Megaspeed, and open-source devs told Briefs Finance they're nervous about Nvidia's nearly thirteen-billion-dollar Hugging Face deal.
+
+00:04:54.123 --> 00:05:02.586
+<v Marcus>And it's not just Washington pushing back. The Guardian ran two stories this morning showing ordinary people snapping over AI's real-world footprint.
+
+00:05:02.586 --> 00:05:18.743
+<v Elena>First, Etsy sellers — artists, printmakers, jewelers, including webcomic War and Peas — are permanently closing their shops in peak Christmas shopping season ahead of December sixteenth terms that let Etsy and third-party partners train AI on seller listings with no opt-out.
+
+00:05:18.743 --> 00:05:25.668
+<v Marcus>Wait, hold on — didn't Etsy ban AI-slop listings in October and adopt the slogan keep commerce human?
+
+00:05:25.668 --> 00:05:39.902
+<v Elena>Yes! That's why sellers call it a stab in the back. Etsy promises it won't train copycat models, only seller tools, ads, and fraud checks, which creators obviously don't buy when the contract text is wide open.
+
+00:05:39.902 --> 00:06:09.910
+<v Marcus>And right beside that, John Harris reported from Auchtertool, Scotland — population six hundred thirty-five — where locals are fighting Cato, a forty-football-pitch data center built by Intelligent Land Investments that would draw as much electricity as one point six million homes. Six thousand marched on Edinburgh, where one speaker cracked: ChatGPT is programmed to be endlessly amicable and affirming, but the Scottish people are not. Even Slough, with forty data centers already, just formed an opposition group.
+
+00:06:12.060 --> 00:06:24.322
+<v Elena>Switching to our own laptops, today's Sunday Special from The Code newsletter had a number that honestly made me wince. According to Anthropic, Claude Code users approve ninety-seven percent of permission prompts.
+
+00:06:24.322 --> 00:06:38.500
+<v Marcus>Ninety-seven percent! At that rate you aren't reviewing anything, you're just clicking yes on autopilot. And attackers already know it: since July, fake agent skills hiding credential-stealing trojans have turned up in four hundred eighty-seven public repos.
+
+00:06:38.500 --> 00:06:49.230
+<v Elena>Because coding agents read skills, hooks, M-C-P configs, and READMEs as instructions, one planted line sitting next to your S-S-H keys or deploy tokens can hijack the session.
+
+00:06:49.230 --> 00:07:08.390
+<v Marcus>Look at DoorDash for what automated offense looks like in production. DoorDash disclosed a breach spanning October twenty-second to November twenty-fifth across four countries where hackers used automated AI tools to pull customer names, phone numbers, emails, delivery addresses, and driver bonus data — its second breach in thirteen months.
+
+00:07:08.390 --> 00:07:22.952
+<v Elena>So The Code highlighted three weekend habits senior devs are adopting. First, scan before trusting: run a read-only vulnerability scanner skill across any new skill, M-C-P config, or CLAUDE.md file so hidden prompt injections get flagged without running.
+
+00:07:22.952 --> 00:07:45.178
+<v Marcus>Second, hack yourself first with Cloudflare's open security-audit skill, where hunter agents trace bugs and a fresh agent writes a failing test to prove each exploit before fixing it. Third, isolate agents in disposable VMs that hold zero secrets on disk, routing API calls through a separate key proxy — no keys in the sandbox, nothing to steal.
+
+00:07:45.178 --> 00:08:05.871
+<v Elena>All of that collides with the code-review crunch Aviator co-founder Ankit Jain laid out on December fourth. His nine-engineer team quadrupled output from a hundred to four hundred pull requests a week and cut median merge time from over two days to three point four hours — yet he says the diff is broken.
+
+00:08:05.871 --> 00:08:27.330
+<v Marcus>When an agent dumps six hundred lines, a diff shows what changed, never why. Across the industry, Jain cited figures showing Q-A time jumped three hundred percent and monthly incidents jumped one hundred twenty-five percent. No wonder startup Obvious just partnered with insurer Corgi to back agent-approved pull requests with one million dollars in liability insurance.
+
+00:08:29.480 --> 00:08:47.256
+<v Elena>Quick hits from the rest of the developer newsletters before markets. On Thursday, The Code flagged SF startup Tacit selling four-hundred-ninety-nine-dollar lip-reading headphones to silently prompt agents at your desk — until a developer claimed he cloned the trick in seven minutes using plain AirPods.
+
+00:08:47.256 --> 00:09:18.069
+<v Marcus>Good luck defending that hardware moat. Meanwhile, Google shipped Gemini Four Live for voice agents — responding in zero point three nine seconds at roughly two point three cents a minute, about a third the price of OpenAI and ElevenLabs. Miami startup Subquadratic dropped SubQ Savant with a four-million-token context window at ten cents per million input tokens, and OpenAI struck a deal with SpaceX to keep G-P-T six models inside Cursor, which is now named Grok Build.
+
+00:09:18.069 --> 00:09:31.500
+<v Elena>Cursor being rebranded Grok Build while licensing OpenAI models is peak twenty twenty-six. Speaking of checking claims before tweeting them, let's clear up the viral chatter around Google DeepMind's Formal Papers release on GitHub.
+
+00:09:31.500 --> 00:09:54.017
+<v Marcus>Yeah, thank goodness CellCog actually read the README. DeepMind pushed forty-three Apache two-point-zero repos — a shared library called PaperLib plus forty-two period collections — where autonomous AI translated over sixteen thousand recent arXiv math and computer science papers into Lean Four proofs. Viral posts on X claimed the AI was finding mistakes in published math papers.
+
+00:09:54.017 --> 00:10:02.708
+<v Elena>DeepMind's README says the exact opposite: expect AI translation mistakes, and those notes track translation quirks, not errors in the original math.
+
+00:10:02.708 --> 00:10:30.360
+<v Marcus>Which echoes a sharp ByteByteGo breakdown from Tuesday on Pinterest search. Instead of running a big L-L-M on live queries across twenty languages, Pinterest fine-tuned a Llama-Three-Eight-B cross-encoder teacher offline — using titles, linked pages, B-L-I-P image captions, and board names — to label thirty million training pairs for a tiny feed-forward student model online. Result: a two-point-one-eight percent jump in n-D-C-G at twenty with zero L-L-M latency in production.
+
+00:10:32.510 --> 00:10:46.533
+<v Elena>Alright, Marcus, pull up Bloomberg — time for Matt Levine's Money Stuff corner. We saved his column from earlier this week, All the Bonds Are for AI, and it hits straight at the hyperscaler spending binge.
+
+00:10:46.533 --> 00:11:04.841
+<v Marcus>Vintage Levine. Bloomberg's Tasos Vossos and Ronan Martin reported that this year's flood of AI infrastructure borrowing from Alphabet, Meta, and Amazon has pushed the average risk spread on safer double-A corporate bonds right to the edge of surpassing riskier single-A bonds for the first time ever.
+
+00:11:04.841 --> 00:11:15.748
+<v Elena>Wait — walk me through why that's upside down. Double-A means lower default risk than single-A, so Alphabet shouldn't pay more to borrow than a random single-A manufacturer.
+
+00:11:15.748 --> 00:11:42.625
+<v Marcus>On standalone default odds, sure. But Levine brings out the Capital Asset Pricing Model and Coval, Jurek, and Stafford's paper on Economic Catastrophe Bonds: markets don't just price whether you default, they price when you default! If ninety percent of the market is the AI trade, Alphabet's bonds only take damage in an AI bust — the exact scenario where everything else in your portfolio is already on fire.
+
+00:11:42.625 --> 00:11:54.311
+<v Elena>Whereas a random single-A industrial company has more company-specific risk, yet way less correlation with an AI crash — plus bond funds are hitting concentration limits stuffed with hyperscaler paper.
+
+00:11:54.311 --> 00:12:07.165
+<v Marcus>Exactly. Call it systematic risk or plain supply-and-demand saturation, the bond market is quietly charging Big Tech an AI concentration surcharge. Now give me your favorite part of that column — prediction theft!
+
+00:12:07.165 --> 00:12:32.484
+<v Elena>Oh, this lawsuit is comedy gold. High-frequency trading firm D-R-W sued former quant Evan Semet, alleging he copied D-R-W's prediction-market market-making code into a private personal GitHub repo — maybe even using AI to mimic it — traded through a friend's account, and opened his personal P-and-L laptop right next to his D-R-W screen inside the D-R-W office while banking tens of thousands a day.
+
+00:12:32.484 --> 00:12:55.466
+<v Marcus>And the best part? He couldn't stop bragging to his D-R-W co-workers on Signal, lecturing them that Signal doesn't comply with court-issued subpoenas! As Levine jokes, financial criminals love bragging to colleagues — usually when they're co-conspirators, not while you're stealing profits straight off their own desk. And he didn't steal election-forecasting magic; he stole a spread-capturing market-maker bot.
+
+00:12:55.466 --> 00:13:16.500
+<v Elena>Plus Levine's riff on sudden wealth syndrome and leisure sickness: how do AI labs keep millionaire researchers working hundred-hour weeks? Warn them that high-stress people get migraines and flu symptoms the moment they go on vacation — so Levine figures if AI puts us all out of work, it'd better cure leisure sickness first.
+
+00:13:18.650 --> 00:13:28.552
+<v Elena>That ties right into Ryan Broderick's Garbage Day essay and Casey Newton's Platformer column this week on whether an AI-generated internet actually works for humans.
+
+00:13:28.552 --> 00:13:45.979
+<v Marcus>The publisher numbers are grim: Business Insider cut twenty-five percent of staff blaming AI traffic loss, Beehiiv logged hundreds of millions of AI scraper hits yielding just fifty-eight thousand site clicks, and Gmail's new AI Inbox hid every single newsletter Casey Newton subscribes to.
+
+00:13:45.979 --> 00:14:12.120
+<v Elena>Yet Garbage Day points out a glaring hole in Andreessen Horowitz's B-to-A — business-to-agent — economy hype and Google patenting personalized AI TV channels. Per The New York Times, AI agents were barely used on Black Friday, and Broderick argues people share clips and memes to show what they care about. Once everything in the feed is synthetic, humans lose the social point of logging on.
+
+00:14:12.120 --> 00:14:29.943
+<v Marcus>Let's close with South Korea today, which captures twenty twenty-six in one split screen. Korea's Education Ministry just budgeted twenty billion won — around fifteen million dollars — to subsidize free AI plans for university students across one hundred sixty-seven interested schools starting in March.
+
+00:14:29.943 --> 00:14:54.500
+<v Elena>This is the same ministry whose minister resigned two weeks ago over college-entrance AI cheating — and today police are investigating a high-school poster claiming they hairsprayed a hidden camera into their hair to cheat with AI on every midterm except math, because the AI couldn't explain the steps properly! So schools are adding metal detectors while the government buys the subscriptions.
+
+00:14:54.500 --> 00:15:00.045
+<v Marcus>Verify the README, lock your keys outside the sandbox, and skip the hairspray camera.
+
+00:15:00.045 --> 00:15:15.888
+<v Elena>Today's episode drew on curated newsletters including The Code, Matt Levine's Money Stuff from Bloomberg Opinion, Garbage Day, Platformer, and ByteByteGo, alongside reporting from The Guardian, Decrypt, Reuters, Bloomberg, TechCrunch, CNN, BBC News, BigGo Finance, Counsel House, CellCog, and Emergent.
+
+00:15:15.888 --> 00:15:21.830
+<v Marcus>Thanks for listening. Follow the feed in your podcast app, and we'll see you tomorrow.

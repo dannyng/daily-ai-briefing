@@ -4,6 +4,7 @@
 import argparse
 import html
 import json
+import shutil
 import subprocess
 from datetime import datetime, timedelta, timezone
 from email.utils import format_datetime
@@ -12,14 +13,19 @@ from xml.sax.saxutils import escape as xml_esc
 
 
 def probe_duration_seconds(mp3_path: Path) -> int:
-    cmd = [
-        "ffprobe", "-v", "error",
-        "-show_entries", "format=duration",
-        "-of", "default=noprint_wrappers=1:nokey=1",
-        str(mp3_path),
-    ]
-    out = subprocess.check_output(cmd, text=True).strip()
-    return max(1, int(round(float(out))))
+    if shutil.which("ffprobe"):
+        cmd = [
+            "ffprobe", "-v", "error",
+            "-show_entries", "format=duration",
+            "-of", "default=noprint_wrappers=1:nokey=1",
+            str(mp3_path),
+        ]
+        out = subprocess.check_output(cmd, text=True).strip()
+        return max(1, int(round(float(out))))
+    import av
+    with av.open(str(mp3_path)) as container:
+        dur_us = container.duration or 0
+        return max(1, int(round(dur_us / 1_000_000.0)))
 
 
 def format_itunes_duration(seconds: int) -> str:

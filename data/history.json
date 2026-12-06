@@ -4,7 +4,14 @@
     "41208e7ce8a0d813",
     "b4f28e4435dcdf56",
     "9e1fce9748a87709",
-    "53ba01f0547b8005"
+    "53ba01f0547b8005",
+    "9e86d37729cf149c",
+    "b76d00610b7b3b61",
+    "b423b091a6374cc0",
+    "38f98b0261ecb21b",
+    "0a3ab0a7c7742e22",
+    "ad43bdd4cb0c809b",
+    "0325db32dc604486"
   ],
   "covered_titles": [
     "UK tech committee chair seeks mandatory AI testing before release",
@@ -17,13 +24,34 @@
     "Perplexity says defensive AI agents helped stop cloud credential attack",
     "Nvidia misses quarterly SEC filing deadline, citing material control weaknesses",
     "eBay bans children’s AI chatbot toys as Amazon tightens sales rules",
-    "Anthropic shares swing as Nasdaq-100 entry sets up $12.7 billion in fund demand"
+    "Anthropic shares swing as Nasdaq-100 entry sets up $12.7 billion in fund demand",
+    "Anthropic and OpenAI speed up post-quantum safeguards after AI-found cryptography flaws",
+    "Bitcoin holders lock in record $9B two-day realized losses amid quantum fears",
+    "MI6 chief Blaise Metreweli warns of catastrophic AI risks at Doha Forum",
+    "Anthropic backer Jaan Tallinn urges AI training moratorium on BBC",
+    "UK Business Secretary Jonathan Reynolds rejects calls for new domestic AI law",
+    "China's Moore Threads delivers 20,000-GPU MTT S5000 training cluster",
+    "TSMC breaks ground on Arizona Phase 5 with additional $100B US pledge",
+    "Etsy sellers close shops ahead of Dec. 16 AI training terms",
+    "Scottish and Slough residents protest AI data-center expansion",
+    "DoorDash discloses month-long breach using automated AI tools",
+    "The Code: securing coding agents against 97% prompt rubber-stamping and poisoned skills",
+    "Aviator and Obvious + Corgi highlight AI code-review and diff bottlenecks",
+    "Google DeepMind releases Formal Papers Lean 4 collection on GitHub",
+    "ByteByteGo: Pinterest scales 20-language search relevance via Llama-3-8B distillation",
+    "Matt Levine Money Stuff: AI debt inverts AA vs. A corporate bond spreads & DRW prediction-market theft suit",
+    "South Korea budgets 20B won for free university AI plans amid hair-camera cheating probe"
   ],
   "episodes": [
     {
       "episode": 1,
       "date": "2026-12-05",
       "title": "Ep. 1: OpenAI's $50B Plateau, Nvidia's Late 10-Q, Gemini 4 Neon & Matt Levine on Crypto vs. Crypto (Dec 5, 2026)"
+    },
+    {
+      "episode": 2,
+      "date": "2026-12-06",
+      "title": "Ep. 2: The Crypto Quantum Panic, Britain's AI Tug-of-War, Etsy's Walkout & Matt Levine on AI Bonds (Dec 6, 2026)"
     }
   ]
 }
