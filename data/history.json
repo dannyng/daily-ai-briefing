@@ -1,0 +1,29 @@
+{
+  "covered_newsletter_hashes": [
+    "b185a60a278db96a",
+    "41208e7ce8a0d813",
+    "b4f28e4435dcdf56",
+    "9e1fce9748a87709",
+    "53ba01f0547b8005"
+  ],
+  "covered_titles": [
+    "UK tech committee chair seeks mandatory AI testing before release",
+    "Crashtral review estimates six-minute full simulations despite seconds-per-frame claims",
+    "King Charles and tech firms issue voluntary principles for AI safety",
+    "OpenAI revenue stalls at $50 billion, jolting AI stocks worldwide",
+    "Bill Gates urges Congress to regulate AI and prepare workers",
+    "YouTube cuts fully AI-made songs from subscription royalties",
+    "Nasdaq inclusion could spur up to $12.7 billion in Anthropic buying",
+    "Perplexity says defensive AI agents helped stop cloud credential attack",
+    "Nvidia misses quarterly SEC filing deadline, citing material control weaknesses",
+    "eBay bans children’s AI chatbot toys as Amazon tightens sales rules",
+    "Anthropic shares swing as Nasdaq-100 entry sets up $12.7 billion in fund demand"
+  ],
+  "episodes": [
+    {
+      "episode": 1,
+      "date": "2026-12-05",
+      "title": "Ep. 1: OpenAI's $50B Plateau, Nvidia's Late 10-Q, Gemini 4 Neon & Matt Levine on Crypto vs. Crypto (Dec 5, 2026)"
+    }
+  ]
+}

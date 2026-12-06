@@ -1,0 +1,45 @@
+{
+  "slug": "daily-ai-briefing",
+  "title": "Daily AI Briefing",
+  "subtitle": "AI news, engineering deep dives, and Matt Levine's Money Stuff — every morning",
+  "description": "A daily 15-20 minute two-host briefing covering the latest AI breakthroughs, software engineering, internet culture, and markets — researched from Kagi News and curated newsletters, voiced locally with Kokoro-82M.",
+  "author": "Personal AI Briefing",
+  "email": "",
+  "language": "en-us",
+  "categories": ["Technology", "Business"],
+  "explicit": false,
+  "base_url": "https://dannyng.github.io/daily-ai-briefing/",
+  "cover_image": "cover.jpg",
+  "retention_days": 30,
+  "target_words_min": 2150,
+  "target_words_max": 2450,
+  "target_minutes": "15-18",
+  "speed": 1.0,
+  "hosts": {
+    "ELENA": {
+      "name": "Elena",
+      "voice": "af_heart",
+      "lang": "en-us",
+      "role": "Lead host — sharp tech journalist and systems thinker; frames stories with hard numbers, connects technical & market dots."
+    },
+    "MARCUS": {
+      "name": "Marcus",
+      "voice": "am_puck",
+      "lang": "en-us",
+      "role": "Co-host — lively, dryly analytical former infra engineer & markets realist; follows the money, challenges hype, loves Matt Levine's market ironies."
+    }
+  },
+  "sources": {
+    "kite_categories": ["AI"],
+    "rss": [],
+    "gmail_lookback": "2d",
+    "gmail_query": "(from:superhumancode OR from:platformer OR from:pointer.io OR from:bytebytego OR from:garbageday OR from:googleaistudio OR (from:bloomberg \"Money Stuff\"))",
+    "gmail_max_messages": 12
+  },
+  "editorial_rules": [
+    "Always include a brief spoken AI disclosure in the intro and explicit outlet/source credits in the outro (including 'Kagi News, licensed under Creative Commons Attribution Non-Commercial' whenever Kite clusters are used).",
+    "When a fresh Matt Levine (Money Stuff) column arrived since the last episode, always include a dedicated 2-4 minute Money Stuff segment — highlighting AI/tech angles first, or his sharpest finance/market story of the day.",
+    "Never repeat stories or Gmail message IDs already listed in data/history.json unless there is a major new development.",
+    "Target 2,150-2,450 spoken words (~16-18 minutes at 1.0x speed). Avoid markdown formatting like asterisks in spoken text; spell out tricky acronyms phonetically where helpful (e.g., Form ten-Q, S-E-C, G-P-T six point two)."
+  ]
+}

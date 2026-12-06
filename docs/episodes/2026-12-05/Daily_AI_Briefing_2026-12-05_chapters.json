@@ -1,0 +1,33 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 3.15,
+      "title": "Intro"
+    },
+    {
+      "startTime": 60.25,
+      "title": "AI Markets Jolt: OpenAI, Nvidia, and Anthropic"
+    },
+    {
+      "startTime": 352.03,
+      "title": "Model Wars and Engineering Realities"
+    },
+    {
+      "startTime": 553.07,
+      "title": "Encryption Alarm and AI Agent Defense"
+    },
+    {
+      "startTime": 715.57,
+      "title": "Matt Levine's Money Stuff Corner"
+    },
+    {
+      "startTime": 897.4,
+      "title": "AI Culture Beat: Music Royalties and Chatbot Toys"
+    },
+    {
+      "startTime": 990.48,
+      "title": "Wrap-Up and Credits"
+    }
+  ]
+}

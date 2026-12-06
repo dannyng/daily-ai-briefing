@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:podcast="https://podcastindex.org/namespace/1.0"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Daily AI Briefing</title>
+    <link>https://dannyng.github.io/daily-ai-briefing/</link>
+    <atom:link href="https://dannyng.github.io/daily-ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>A daily 15-20 minute two-host briefing covering the latest AI breakthroughs, software engineering, internet culture, and markets — researched from Kagi News and curated newsletters, voiced locally with Kokoro-82M.</description>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 06 Dec 2026 01:30:00 +0000</lastBuildDate>
+    <itunes:author>Personal AI Briefing</itunes:author>
+    <itunes:subtitle>AI news, engineering deep dives, and Matt Levine's Money Stuff — every morning</itunes:subtitle>
+    <itunes:summary>A daily 15-20 minute two-host briefing covering the latest AI breakthroughs, software engineering, internet culture, and markets — researched from Kagi News and curated newsletters, voiced locally with Kokoro-82M.</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://dannyng.github.io/daily-ai-briefing/cover.jpg"/>
+    <image>
+      <url>https://dannyng.github.io/daily-ai-briefing/cover.jpg</url>
+      <title>Daily AI Briefing</title>
+      <link>https://dannyng.github.io/daily-ai-briefing/</link>
+    </image>
+    <itunes:category text="Technology"/>
+    <itunes:category text="Business"/>
+    <item>
+      <title>Ep. 1: OpenAI's $50B Plateau, Nvidia's Late 10-Q, Gemini 4 Neon &amp; Matt Levine on Crypto vs. Crypto (Dec 5, 2026)</title>
+      <guid isPermaLink="false">daily-ai-briefing-2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 22:30:00 +0000</pubDate>
+      <description><![CDATA[<p><strong>Episode 1 of Daily AI Briefing</strong> (Saturday, December 5, 2026) — hosted by AI co-hosts Elena and Marcus, synthesized locally with Kokoro-82M.</p><h3>Chapters &amp; Topics</h3><ul><li><strong>Intro</strong> — Welcome to Episode 1 and today's top themes.</li><li><strong>AI Markets Jolt: OpenAI, Nvidia, and Anthropic</strong> — OpenAI's revenue plateaus around $50B annualized (~20% below its Q4 target after GPT-6.2), shaking Oracle (-9.5%), CoreWeave (-12.2%), and chip stocks; Nvidia misses its Form 10-Q SEC filing deadline citing material control weaknesses and board inquiries; Anthropic joins the Nasdaq-100 on Dec. 21 amid up to $12.7B in estimated index buying and a Dec. 15 lockup expiry.</li><li><strong>Model Wars and Engineering Realities</strong> — Google AI Studio launches Gemini 4 Neon ($3/$15 per million tokens, 95% cached discount); MiniMax M4 (SSD-offloaded KV cache at $0.80/M) and Alibaba Qwen4-35B-A3B (Apache 2.0, single quantized GPU); Tether's offline 1.2 GB phone vision model VisionPsy2; Pointer Issue #774 on software factories (Zach Lloyd) and the Organizational AI Gap (Ethan Mollick); and an independent review of Mistral's Crashtral physics model.</li><li><strong>Encryption Alarm and AI Agent Defense</strong> — Frontier AI labs prompt an urgent NSA post-quantum advisory and Cloudflare's 2027 deadline; UK's Chi Onwurah pushes mandatory pre-release testing vs. King Charles III's voluntary Buckingham Palace AI principles and Bill Gates' 7-point roadmap for Congress; Perplexity deploys defensive AI agents against an autonomous Amazon Bedrock credential attacker.</li><li><strong>Matt Levine's Money Stuff Corner</strong> — From Bloomberg Opinion's <em>Money Stuff</em> (Dec. 3 &amp; Dec. 4): Why Bitcoin plunged 14% on the NSA post-quantum warning while banks can always fall back on CTOs — or pen, paper, and a vault; SEC Chair Paul Atkins' new proxy-voting guidance; and Alto's "prediction market index fund."</li><li><strong>AI Culture Beat: Music Royalties and Chatbot Toys</strong> — YouTube excludes fully AI-generated songs from Premium/Music subscription royalties and adds singing-voice detection; eBay bans children's AI chatbot toys worldwide ahead of 2027 California and New York bans.</li></ul><h3>Sources &amp; Credits</h3><p>News clusters aggregated by <a href="https://news.kagi.com/">Kagi News</a>, licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/">Creative Commons Attribution Non-Commercial (CC BY-NC)</a>. Curated newsletters: Matt Levine's <em>Money Stuff</em> (Bloomberg Opinion), <em>The Code</em>, <em>Pointer</em> (Issue #774), and <em>Google AI Studio</em>. Underlying reporting from the Financial Times, Wall Street Journal, CNBC, Bloomberg, Reuters, BBC, Forbes, and WIRED.</p>]]></description>
+      <itunes:summary>Episode 1 of Daily AI Briefing: Wall Street's Friday AI reality check across OpenAI, Nvidia, and Anthropic; Google's Gemini 4 Neon, cheap million-token Chinese models, and Tether's offline phone vision model; the NSA post-quantum alert and Perplexity's agent defense; Matt Levine's Money Stuff on Bitcoin vs. the AI apocalypse; plus YouTube's AI music royalty cutoff and eBay's chatbot toy ban.</itunes:summary>
+      <itunes:duration>17:21</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://dannyng.github.io/daily-ai-briefing/episodes/2026-12-05/Daily_AI_Briefing_2026-12-05.mp3" length="16655874" type="audio/mpeg"/>
+      <podcast:transcript url="https://dannyng.github.io/daily-ai-briefing/episodes/2026-12-05/Daily_AI_Briefing_2026-12-05.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://dannyng.github.io/daily-ai-briefing/episodes/2026-12-05/Daily_AI_Briefing_2026-12-05_chapters.json" type="application/json+chapters"/>
+    </item>
+  </channel>
+</rss>

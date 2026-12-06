@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+data/bundle_*.json
+docs/episodes/*/_chunks/
+docs/episodes/*/*.master.wav
+.DS_Store
