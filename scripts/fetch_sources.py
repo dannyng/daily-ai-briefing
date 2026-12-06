@@ -14,7 +14,10 @@ import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
-import feedparser
+try:
+    import feedparser
+except ImportError:
+    feedparser = None
 
 
 def hash_id(raw_id: str) -> str:
@@ -30,12 +33,16 @@ def load_history(history_path: Path) -> dict:
 def fetch_kite(categories: list[str], seen_titles: set[str]) -> list[dict]:
     if not categories:
         return []
-    req = urllib.request.Request(
-        "https://news.kagi.com/kite.json",
-        headers={"User-Agent": "PersonalPodcast/1.0"},
-    )
-    with urllib.request.urlopen(req, timeout=20) as r:
-        idx = json.loads(r.read())
+    try:
+        req = urllib.request.Request(
+            "https://news.kagi.com/kite.json",
+            headers={"User-Agent": "PersonalPodcast/1.0"},
+        )
+        with urllib.request.urlopen(req, timeout=20) as r:
+            idx = json.loads(r.read())
+    except Exception as exc:
+        print(f"Warning: Kagi News fetch unavailable ({exc}); skipping Kite clusters.")
+        return []
 
     wanted = {c.lower() for c in categories}
     stories: list[dict] = []
@@ -43,9 +50,13 @@ def fetch_kite(categories: list[str], seen_titles: set[str]) -> list[dict]:
         if cat.get("name", "").lower() not in wanted:
             continue
         url = "https://news.kagi.com/" + cat["file"]
-        req2 = urllib.request.Request(url, headers={"User-Agent": "PersonalPodcast/1.0"})
-        with urllib.request.urlopen(req2, timeout=20) as r2:
-            data = json.loads(r2.read())
+        try:
+            req2 = urllib.request.Request(url, headers={"User-Agent": "PersonalPodcast/1.0"})
+            with urllib.request.urlopen(req2, timeout=20) as r2:
+                data = json.loads(r2.read())
+        except Exception as exc:
+            print(f"Warning: Kagi News category fetch failed for {url}: {exc}")
+            continue
         for cl in data.get("clusters", []):
             title = cl.get("title", "").strip()
             if not title or title.lower() in seen_titles:
@@ -69,6 +80,8 @@ def fetch_kite(categories: list[str], seen_titles: set[str]) -> list[dict]:
 
 
 def fetch_rss(urls: list[str], seen_titles: set[str]) -> list[dict]:
+    if not urls or feedparser is None:
+        return []
     items: list[dict] = []
     for url in urls:
         try:

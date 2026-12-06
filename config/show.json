@@ -2,7 +2,7 @@
   "slug": "daily-ai-briefing",
   "title": "Daily AI Briefing",
   "subtitle": "AI news, engineering deep dives, and Matt Levine's Money Stuff — every morning",
-  "description": "A daily 15-20 minute two-host briefing covering the latest AI breakthroughs, software engineering, internet culture, and markets — researched from Kagi News and curated newsletters, voiced locally with Kokoro-82M.",
+  "description": "A daily 15-20 minute conversational two-host tech podcast covering the latest AI breakthroughs, software engineering, internet culture, and Matt Levine's Money Stuff — researched from Kagi News and curated newsletters.",
   "author": "Personal AI Briefing",
   "email": "",
   "language": "en-us",
@@ -15,18 +15,37 @@
   "target_words_max": 2450,
   "target_minutes": "15-18",
   "speed": 1.0,
+  "tts": {
+    "primary": "gemini",
+    "fallback": "kokoro",
+    "gemini": {
+      "model": "gemini-3.8-flash-tts",
+      "hosts": {
+        "ELENA": {
+          "alias": "Elena",
+          "voice": "Despina",
+          "style": "casual modern London British accent, warm, quick-witted tech podcast co-host like a smart friend — curious, playful, brisk conversational pacing, zero newsreader stiffness"
+        },
+        "MARCUS": {
+          "alias": "Marcus",
+          "voice": "Fenrir",
+          "style": "energetic, opinionated early-30s American tech podcast co-host, sharp dry humor, playfully skeptical of hype, natural conversational back-and-forth"
+        }
+      }
+    }
+  },
   "hosts": {
     "ELENA": {
       "name": "Elena",
       "voice": "af_heart",
       "lang": "en-us",
-      "role": "Lead host — sharp tech journalist and systems thinker; frames stories with hard numbers, connects technical & market dots."
+      "role": "Lead co-host (David Pierce-inspired Vergecast energy) — genuinely curious product & tech nerd who loves testing what tools actually feel like to use, spots internet-culture weirdness, keeps the banter brisk, warm, and funny."
     },
     "MARCUS": {
       "name": "Marcus",
       "voice": "am_puck",
       "lang": "en-us",
-      "role": "Co-host — lively, dryly analytical former infra engineer & markets realist; follows the money, challenges hype, loves Matt Levine's market ironies."
+      "role": "Co-host (Nilay Patel-inspired Vergecast energy) — sharp structural skeptic who follows the business model, platform leverage, legal/regulatory reality, and Matt Levine's market ironies; quick to call out hype with dry wit and friendly pushback."
     }
   },
   "sources": {
@@ -37,9 +56,11 @@
     "gmail_max_messages": 12
   },
   "editorial_rules": [
-    "Always include a brief spoken AI disclosure in the intro and explicit outlet/source credits in the outro (including 'Kagi News, licensed under Creative Commons Attribution Non-Commercial' whenever Kite clusters are used).",
-    "When a fresh Matt Levine (Money Stuff) column arrived since the last episode, always include a dedicated 2-4 minute Money Stuff segment — highlighting AI/tech angles first, or his sharpest finance/market story of the day.",
-    "Never repeat stories or Gmail message IDs already listed in data/history.json unless there is a major new development.",
-    "Target 2,150-2,450 spoken words (~16-18 minutes at 1.0x speed). Avoid markdown formatting like asterisks in spoken text; spell out tricky acronyms phonetically where helpful (e.g., Form ten-Q, S-E-C, G-P-T six point two)."
+    "Tone & Vibe (Vergecast — Nilay Patel & David Pierce style): Two deeply plugged-in, opinionated friends riffing on tech news — NOT news anchors reading bullets. Keep turns snappy with real friendly pushback ('Wait, hold on...', 'Okay, fair, but...'), dry humor, sharp business-model skepticism, and genuine curiosity about how products actually work in real life.",
+    "Zero AI-podcast clichés or press-release fluff: Never say 'That's a great point', 'Let's dive in', 'game-changer', 'in today's rapidly evolving landscape', or robotic 'Moving on to our next story' transitions. Segue organically between ideas.",
+    "Always include a brief, natural spoken AI disclosure in the intro and explicit outlet/source credits in the outro (including 'Kagi News, licensed under Creative Commons Attribution Non-Commercial' whenever Kite clusters are used).",
+    "When a fresh Matt Levine (Money Stuff) column arrived since the last episode, always include a dedicated 2-4 minute Money Stuff segment — highlighting AI/tech angles first, or his sharpest finance/market irony of the day.",
+    "Never repeat stories or hashed newsletter IDs already listed in data/history.json unless there is a major new development.",
+    "Target 2,150-2,450 spoken words (~16-18 minutes at 1.0x speed). Avoid markdown formatting like asterisks in spoken text; spell out tricky acronyms phonetically where helpful (e.g., Form ten-Q, S-E-C, G-P-T six point two). Sparingly use natural Gemini TTS cues like <short pause> only when it genuinely helps timing."
   ]
 }
