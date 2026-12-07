@@ -2,8 +2,10 @@ name: Fetch Daily Kagi News AI
 
 on:
   schedule:
-    # 7:45 AM EST (12:45 UTC) daily — 15 min before the 8:00 AM EST automation
-    - cron: "45 12 * * *"
+    # 7:37 AM EST — right after Kagi's ~12:30 UTC refresh, with 23 min buffer before 8:00 AM EST
+    - cron: "37 12 * * *"
+    # 8:37 AM EST / 9:37 AM EDT — catches DST or late Kagi refreshes so the cache is never stale
+    - cron: "37 13 * * *"
   workflow_dispatch:
 
 permissions:
