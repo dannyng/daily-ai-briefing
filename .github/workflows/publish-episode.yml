@@ -1,0 +1,75 @@
+name: Verify, Auto-Merge & Deploy Episode
+
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened]
+  push:
+    branches: [main]
+    paths: ["docs/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  verify-and-merge:
+    if: >-
+      github.event_name == 'pull_request' &&
+      github.event.pull_request.user.login == github.repository_owner &&
+      startsWith(github.head_ref, 'episode-')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+
+      - name: Block workflow or security-gate edits
+        run: |
+          git fetch origin main --depth=1
+          CHANGED=$(git diff --name-only origin/main...HEAD)
+          echo "$CHANGED"
+          if echo "$CHANGED" | grep -Eq '^(\.github/|scripts/preflight_check\.py$)'; then
+            echo "Refusing auto-merge: PR modifies .github/ or preflight_check.py (requires manual review)."
+            exit 1
+          fi
+
+      - name: Run trusted preflight security gate from main
+        run: |
+          git show origin/main:scripts/preflight_check.py > /tmp/trusted_preflight.py
+          python3 /tmp/trusted_preflight.py --repo . --check-tree --skip-author-check
+
+      - name: Auto-merge episode PR
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh pr merge "${{ github.event.pull_request.number }}" --merge --delete-branch
+
+  deploy-pages:
+    needs: [verify-and-merge]
+    if: >-
+      always() &&
+      (github.event_name == 'push' ||
+       github.event_name == 'workflow_dispatch' ||
+       needs.verify-and-merge.result == 'success')
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+      - id: deployment
+        uses: actions/deploy-pages@v4
