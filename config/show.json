@@ -9,7 +9,7 @@
   "categories": ["Technology", "Business"],
   "explicit": false,
   "base_url": "https://dannyng.github.io/daily-ai-briefing/",
-  "cover_image": "cover.jpg",
+  "cover_image": "cover-v2.jpg",
   "retention_days": 30,
   "target_words_min": 2150,
   "target_words_max": 2450,
@@ -52,7 +52,7 @@
     "kite_categories": ["AI"],
     "rss": [],
     "gmail_lookback": "2d",
-    "gmail_query": "(from:superhumancode OR from:platformer OR from:pointer.io OR from:bytebytego OR from:garbageday OR from:googleaistudio OR (from:bloomberg \"Money Stuff\"))",
+    "gmail_query": "(from:superhumancode@news.codenewsletter.ai OR from:casey@platformer.news OR from:suraj@pointer.io OR from:hi@digest.bytebytego.com OR from:hi@www.garbageday.email OR from:googleaistudio-noreply@google.com OR (from:noreply@news.bloomberg.com subject:\"Money Stuff\"))",
     "gmail_max_messages": 12
   },
   "editorial_rules": [

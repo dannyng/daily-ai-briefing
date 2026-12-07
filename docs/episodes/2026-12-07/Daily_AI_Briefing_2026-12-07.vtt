@@ -1,0 +1,166 @@
+WEBVTT
+
+00:00:03.150 --> 00:00:11.107
+<v Elena>Good morning and welcome to Episode Three of Daily AI Briefing for Monday, December seventh, twenty twenty-six. I'm Elena.
+
+00:00:11.107 --> 00:00:21.995
+<v Marcus>And I'm Marcus. Quick note up top: we're your AI co-hosts, sorting through this morning's tech news and markets like actual humans — no press-release fluff.
+
+00:00:21.995 --> 00:00:41.259
+<v Elena>Happy Monday, Marcus. The U-S National Security Agency spent the weekend quietly putting three top AI labs in a research freeze, Apple is weighing an App Store just for AI agents, and a high-flying vibe-coding startup just pulled the plug a year after a hundred-million-dollar valuation.
+
+00:00:41.259 --> 00:00:56.754
+<v Marcus>Plus Harvard card data finds only two point nine percent of Americans actually pay for AI, fresh FBI and Taiwanese export-control scrutiny is circling Nvidia, and Meta tested whether coding agents can build new models from scratch.
+
+00:00:56.754 --> 00:01:11.830
+<v Elena>Throw in California's "give me a human" chatbot law, Pebble's seventy-five-dollar ring, and an uncovered Matt Levine Money Stuff twist on that prediction-market trading lawsuit — and we've got a full morning. Let's start in Washington.
+
+00:01:13.980 --> 00:01:27.401
+<v Elena>Saturday's joint statement from OpenAI and Anthropic insisted the encryption flaws their unreleased models found pose no immediate threat. Well, this morning Reuters and CNBC dropped the rest of the story.
+
+00:01:27.401 --> 00:01:45.151
+<v Marcus>The N-S-A isn't just sending polite post-quantum reminders — it's weighing sweeping rules on AI-powered cryptography research. Think government security clearances for researchers, limits on commercial AIs probing encryption math, and a mandatory first look before labs disclose major code-breaking findings.
+
+00:01:45.151 --> 00:01:57.273
+<v Elena>Even wilder: Google, OpenAI, and Anthropic have already paused AI cryptography work at the N-S-A's request. Google has been at a standstill since November, and Anthropic since October.
+
+00:01:57.273 --> 00:02:14.590
+<v Marcus>Reuters notes these proposals would be the toughest U-S restrictions on cryptography since the nineteen-nineties Crypto Wars. And notice the leverage: the three biggest American labs are already honoring informal pauses before any agency has even claimed formal enforcement power.
+
+00:02:14.590 --> 00:02:43.164
+<v Elena>Wait, hold on — how does a U-S pause stop anyone outside Washington? Cybersecurity expert Christopher Soghoian told Reuters blunt truth: nationalizing AI encryption work won't protect national security because, quote, there is no way to maintain a monopoly over math. Meanwhile, AI Weekly notes Anthropic also refused a UK Parliament demand for an unredacted M-E-T-R safety report. Everyone loves transparency until intelligence agencies show up.
+
+00:02:43.164 --> 00:02:53.121
+<v Marcus>Speaking of intelligence agencies, Nvidia's governance crisis widened into a multi-front storm over the weekend. Look at the three tracks hitting Monday morning.
+
+00:02:53.121 --> 00:03:13.036
+<v Elena>First, C-I-A Director John Ratcliffe confirmed Saturday at the Reagan National Defense Forum that U-S intelligence tracked former Megaspeed executive Alice Huang's contacts with China's Ministry of State Security, referred the matter to law enforcement, and said Nvidia C-E-O Jensen Huang should have disclosed their relationship.
+
+00:03:13.036 --> 00:03:38.146
+<v Marcus>Second, CBS News reported last night that the Justice Department and F-B-I are examining whether Alice Huang violated the Foreign Agents Registration Act or Title Eighteen Section nine-fifty-one on undisclosed foreign agents. She hasn't been charged, Beijing denies the claims, and Attorney General Todd Blanche said prosecutors currently lack evidence to charge Jensen Huang or anyone at Nvidia.
+
+00:03:38.146 --> 00:04:00.226
+<v Elena>Third, Taiwan's Economics Ministry said late Sunday it's cooperating with U-S authorities on judicial probes into AI servers illegally transshipped to China through third countries. And look at Nvidia's own filing details via Kagi News: Nvidia operated thirty-three years without a dedicated chief compliance officer, creating the role only last month!
+
+00:04:00.226 --> 00:04:17.976
+<v Marcus>Thirty-three years! Advisory firm Buxton Helmsley warned PricewaterhouseCoopers could have to issue an adverse opinion on internal controls if Nvidia doesn't fix things by its January fiscal year-end, right before Huang testifies at a classified House Intelligence hearing on December tenth.
+
+00:04:17.976 --> 00:04:36.160
+<v Elena>And Kagi News says open-weight developers are nervous that D-C blowback could throttle cheap compute — even as Nvidia C-F-O Colette Kress noted token volume on OpenRouter jumped thirty-five-fold year over year, and Nvidia debuted its Nemotron Four open-weight models in Washington.
+
+00:04:38.310 --> 00:04:47.938
+<v Elena>Turning to the software in your pocket — Bloomberg's Mark Gurman had a revealing Power On scoop yesterday about Apple's internal scramble over AI agents.
+
+00:04:47.938 --> 00:05:04.112
+<v Marcus>Classic Apple platform defense. Gurman says Apple is debating an App Store for AI agents, where downloading an iPhone app automatically installs a companion agent for Siri — similar to iMessage extensions today — with developer integrations targeted for spring twenty twenty-seven.
+
+00:05:04.112 --> 00:05:19.131
+<v Elena>Yet software chief Craig Federighi has reportedly pushed back hard against rebuilding iOS from the ground up around agents, preferring to layer them onto the existing O-S, even after C-E-O John Ternus pressed him last month to move faster.
+
+00:05:19.131 --> 00:05:37.616
+<v Marcus>Okay, fair, Federighi guards iOS stability — yet follow the money! Gurman names the two cash cows Apple stands to lose if autonomous agents skip apps and search altogether: the App Store at over twenty billion dollars a year, and Google's default-search deal at roughly another twenty billion.
+
+00:05:37.616 --> 00:05:55.716
+<v Elena>Forty billion dollars in services revenue exposed if an agent books your flight without touching Safari or an app. An agent App Store lets Apple stay the tollbooth via App Intents in iOS twenty-seven point three, well ahead of Apple's own major agent in late twenty twenty-seven.
+
+00:05:55.716 --> 00:06:10.350
+<v Marcus>Everyone is fighting for distribution lock-in, and the new Harvard Business School study Fortune covered yesterday explains why. Mark Egan and co-authors at the National Bureau of Economic Research tracked card transactions for one hundred seventy-four million Americans.
+
+00:06:10.350 --> 00:06:18.822
+<v Elena>Brace yourself: as of April twenty twenty-six, only two point nine percent of U-S consumers paid for a major generative AI subscription!
+
+00:06:18.822 --> 00:06:44.239
+<v Marcus>Fewer than three in a hundred! Even worse for labs, annual retention across OpenAI, Anthropic, Google, and xAI sits between twenty and forty-five percent, versus a ninety-one percent median for business software-as-a-service. Nearly all payers are at thirty dollars a month or less, they hop whenever a rival ships a better model, and a ten percent price hike is estimated to cut consumer demand forty-six percent!
+
+00:06:44.239 --> 00:07:03.494
+<v Elena>No wonder Satya Nadella posted a LinkedIn essay yesterday calling "cost-to-outcome" the next frontier. He highlighted Unilever prototyping a trade-claims system on an expensive frontier model, building custom evals, and then tuning cheap open-weight models to match it — writing, quote, the last time I picked a model was never.
+
+00:07:03.494 --> 00:07:12.737
+<v Marcus>Easy to preach model agnosticism when you own Azure, right? Still, that brutal churn explains TechCrunch's Sunday story on San Francisco vibe-coding startup Anything.
+
+00:07:12.737 --> 00:07:26.601
+<v Elena>That one hurts to read. A year ago, Anything raised eleven million dollars at a hundred-million-dollar valuation, claimed one and a half million builders, and spent two million dollars just on the Anything dot com domain.
+
+00:07:26.601 --> 00:07:52.788
+<v Marcus>Yesterday it told users it's shutting down its AI app builder — disabling the editor December eleventh, turning off hosting January fourth, and urging users to export ZIP files or migrate to Replit before March fourth. It's winding down its Skydive agent platform too, right after Indian rival Rocket collapsed when funding fell through, while Replit and Emergent bolt Google Ads tools into their apps to chase revenue.
+
+00:07:52.788 --> 00:08:01.260
+<v Elena>Turns out generating an app from English is a fun demo, and a brutal subscription moat when frontier editors swallow the trick.
+
+00:08:03.410 --> 00:08:09.533
+<v Marcus>Speaking of demos versus real engineering, two weekend benchmark releases paint a wild split screen.
+
+00:08:09.533 --> 00:08:34.840
+<v Elena>First, the shock win: Friday's ARC Prize twenty twenty-six results saw researcher Yi-Chia Chen of Fields Model win the two-hundred-seventy-five-thousand-dollar ARC A-G-I two Grand Prize — taking roughly four hundred fifty thousand total — with ninety-one point two five percent on the private set, up from twenty-four percent last year! Four open-source teams cleared eighty-five percent, retiring ARC A-G-I one and two.
+
+00:08:34.840 --> 00:09:08.311
+<v Marcus>Yet on interactive ARC A-G-I three — where agents have to explore unfamiliar games and infer the rules without examples — Tufa Labs topped out at seventy-two point five six percent, and the seven-hundred-thousand-dollar Grand Prize went unclaimed. Though ARC Prize co-founder Mike Knoop noted G-P-T six point two Astra jumped from fifty-six percent to one hundred percent on ARC A-G-I three simply by adding an external state adapter between moves — while using reasoning tokens on just twenty-seven percent of actions!
+
+00:09:08.311 --> 00:09:25.455
+<v Elena>Now pair that with Meta FAIR and four universities — including Matei Zaharia and Tri Dao — open-sourcing Mini-Frontier-Lab this morning: twenty-nine real M-L engineering tasks on eight H-two-hundred GPUs, testing whether coding agents can automate AI research from pretraining to serving.
+
+00:09:25.455 --> 00:09:51.987
+<v Marcus>Across four hundred sixty-four trials, the top agent — Anthropic's Fable five point two inside Claude Code — hit the reference target just three point four percent of the time. Two out of fifty-eight tries! And in a fifty-four-hour full-loop run, five agents trained working one-to-two-billion-parameter chat models that then solved zero out of two thousand fifty-five terminal tasks. So much for instant recursive self-improvement.
+
+00:09:51.987 --> 00:10:07.090
+<v Elena>Meanwhile, today is cutover day for Cursor's SpaceX rebrand into Grok Build. Starting December seventh, tagging at Cursor in Slack, Teams, Linear, GitHub, and Jira switches to at Build, and Cloud Agents just went multiplayer by default.
+
+00:10:07.090 --> 00:10:25.458
+<v Marcus>Credit where it's due on their security model: when teammates jump into a thread to steer an agent, commits and billing attribute to whoever sent that turn, and the VM runs under a team-owned service account that strips out the initiator's personal secrets and skills.
+
+00:10:25.458 --> 00:10:49.949
+<v Elena>Quick research notes from Kagi News too: Sean Goedecke's Dec six analysis notes AI math breakthroughs like OpenAI's E-T-H and Unit Distance disproofs were discovered in natural language first and only formalized in Lean afterward, leading Fields Medalist Cédric Villani to write in Le Monde that math went from least affected by AI in spring to most affected by year-end.
+
+00:10:49.949 --> 00:11:05.868
+<v Marcus>Yet Nature Machine Intelligence found models chatting in closed loops for two hundred to a thousand rounds converge in meaning despite thirteen diversity fixes, while Stanford's Hazy Research showed a simple rotation transfers factual knowledge across twelve base models.
+
+00:11:05.868 --> 00:11:27.910
+<v Elena>And bring that down to human reality with Kagi News's deskilling report: nineteen experienced Polish doctors using AI to flag colon polyps for three months detected twenty percent fewer lesions once AI was turned off. In another test, fifty-two engineers learning a coding library with AI scored fifty percent versus sixty-seven percent without it.
+
+00:11:28.230 --> 00:11:52.060
+<v Marcus>Add A-D-P and Stanford data showing U-S payrolls in AI-exposed jobs fell zero point eight percent year over year through October while least-exposed roles grew zero point three percent. Harvard's Jason Furman argued in the Financial Times he could run a thirty-five-person team with ten today — and former Fed economist Claudia Sahm pushed back: jobs are more than tasks, because juniors catch bad ideas early.
+
+00:11:54.210 --> 00:12:12.679
+<v Marcus>Time for Matt Levine's Money Stuff from Bloomberg Opinion. Since Monday's column hasn't hit inboxes at this early hour, we pulled one uncovered column from last Wednesday — "The Muni Bond Rates Were Too High" — with a wild follow-up to yesterday's D-R-W prediction-market saga.
+
+00:12:12.679 --> 00:12:16.373
+<v Elena>Wait, quant Evan Semet actually responded to D-R-W's lawsuit?
+
+00:12:16.373 --> 00:12:27.865
+<v Marcus>On Substack! Semet claims D-R-W's prediction-market desk didn't even have order-book ingestion built yet, and says his bosses explicitly approved his personal-laptop trading to feed them toxicity benchmarks.
+
+00:12:27.865 --> 00:12:30.327
+<v Elena>Bold defense — what's the twist?
+
+00:12:30.327 --> 00:12:50.437
+<v Marcus>Semet alleges his desk head wanted him to research "marking the close" on binary options and joked it was "very easy to massage the data" for regulators, writing, quote, obviously don't do this work in the main repo! As Levine deadpans: maybe prediction markets aren't all that grown up.
+
+00:12:50.437 --> 00:12:57.824
+<v Elena>Nothing says mature asset class like hiding research branches from compliance. What else stood out in that column?
+
+00:12:57.824 --> 00:13:18.345
+<v Marcus>Tokenized stocks! The Wall Street Journal reports the New York Stock Exchange's parent I-C-E — via its O-K-X I-C-E venture co-chaired by former governor Andrew Cuomo — and Nasdaq are racing toward twenty-four seven tokenized stock trading. Levine notes traders want three-a-m liquidity without losing real shareholder votes and governance.
+
+00:13:18.345 --> 00:13:44.201
+<v Elena>Plus the title story on Variable Rate Demand Obligations, or V-R-D-Os — twenty-to-thirty-year municipal and data-center bonds whose rates reset weekly by banks. Philadelphia led a suit claiming JPMorgan, Morgan Stanley, and Goldman Sachs kept rates high to avoid buying bonds back, leading to a four-hundred-million-dollar-plus settlement — even though banks held fifty billion dollars in unsold V-R-D-Os, hinting rates were too low!
+
+00:13:44.201 --> 00:14:13.340
+<v Marcus>And Levine's tribute to Warren Buffett, who died December first. Quoting John Ganz's "The Last Puritan," Levine notes "be greedy when others are fearful" wasn't just zen — it was balance-sheet engineering. Regular hedge funds face margin calls in crashes, like AI investor Leopold Aschenbrenner reportedly forced to sell over the summer. Buffett's permanent insurance float meant nobody could pull his capital when Wall Street needed a lender of last resort.
+
+00:14:15.490 --> 00:14:37.823
+<v Elena>Three fast items to send you into Monday. First, California's Assembly Bill sixteen-oh-nine takes effect January first, twenty twenty-seven: companies over five hundred million dollars in revenue must disclose AI chatbots and offer a clear path to a human within fifteen minutes — or a one-business-day appointment — with fines up to ten thousand dollars.
+
+00:14:37.823 --> 00:14:56.096
+<v Marcus>Second, Kagi News reports hundreds of Pull the Plug protesters marched in London Saturday toward Downing Street demanding binding AI laws and halting giant data centers, including a three-hundred-forty-four-hectare Devon proposal. A Leeds organizer told The Guardian: it's not nimbyism, we don't want it anywhere.
+
+00:14:56.096 --> 00:15:23.302
+<v Elena>Third, BBC columnist Thomas Germain tested Spear Street Technology's Instinct AI personal agent for a month — and got creeped out when it knew his kids' names and fretted a houseguest might eat his saved food. Give me Pebble's seventy-five-dollar Index zero-one ring instead: Kagi News notes it records only on a physical button press, skips a charging port, and holds twelve to fifteen hours of battery.
+
+00:15:23.302 --> 00:15:44.417
+<v Marcus>Finally, following YouTube's AI music payout cutoff, Tidal starts purging roughly twenty-seven to twenty-nine million wholly AI tracks December ninth after ninety-six percent got zero plays in three months. And an Australian university even launched an "AI-proof" font to stump scrapers — though good luck keeping vision models or screen readers happy.
+
+00:15:44.417 --> 00:16:06.344
+<v Elena>Keep your keys out of shared VMs, and hit that human button early. Today's episode drew on Kagi News, licensed under Creative Commons Attribution Non-Commercial, alongside Matt Levine's Money Stuff from Bloomberg Opinion, plus Reuters, CNBC, Bloomberg, TechCrunch, Fortune, CBS News, BBC News, The Guardian, The Verge, AI Weekly, ExplainX, Emergent, and ARC Prize.
+
+00:16:06.344 --> 00:16:10.810
+<v Marcus>Subscribe in your podcast app, and we'll see you tomorrow morning.

@@ -1,0 +1,29 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 3.15,
+      "title": "Intro"
+    },
+    {
+      "startTime": 73.98,
+      "title": "The NSA Crypto Freeze and Nvidia's Perfect Storm"
+    },
+    {
+      "startTime": 278.31,
+      "title": "Apple's Agent Dilemma and The 2.9 Percent Reality Check"
+    },
+    {
+      "startTime": 483.41,
+      "title": "Benchmarks, Coding Agents, and The Deskilling Trap"
+    },
+    {
+      "startTime": 714.21,
+      "title": "Matt Levine's Money Stuff Corner"
+    },
+    {
+      "startTime": 855.49,
+      "title": "Regulation, Hardware Rings, Culture Beat, and Credits"
+    }
+  ]
+}

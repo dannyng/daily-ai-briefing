@@ -9,19 +9,31 @@
     <atom:link href="https://dannyng.github.io/daily-ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily 15-20 minute conversational two-host tech podcast covering the latest AI breakthroughs, software engineering, internet culture, and Matt Levine's Money Stuff — researched from Kagi News and curated newsletters.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 13:11:05 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 13:07:45 +0000</lastBuildDate>
     <itunes:author>Personal AI Briefing</itunes:author>
     <itunes:subtitle>AI news, engineering deep dives, and Matt Levine's Money Stuff — every morning</itunes:subtitle>
     <itunes:summary>A daily 15-20 minute conversational two-host tech podcast covering the latest AI breakthroughs, software engineering, internet culture, and Matt Levine's Money Stuff — researched from Kagi News and curated newsletters.</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
-    <itunes:image href="https://dannyng.github.io/daily-ai-briefing/cover.jpg"/>
+    <itunes:image href="https://dannyng.github.io/daily-ai-briefing/cover-v2.jpg"/>
     <image>
-      <url>https://dannyng.github.io/daily-ai-briefing/cover.jpg</url>
+      <url>https://dannyng.github.io/daily-ai-briefing/cover-v2.jpg</url>
       <title>Daily AI Briefing</title>
       <link>https://dannyng.github.io/daily-ai-briefing/</link>
     </image>
     <itunes:category text="Technology"/>
     <itunes:category text="Business"/>
+    <item>
+      <title>Ep. 3: The NSA Crypto Freeze, Apple's Agent Store, Anything's Shutdown &amp; Matt Levine on 24/7 Stocks (Dec 7, 2026)</title>
+      <guid isPermaLink="false">daily-ai-briefing-2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 13:10:00 +0000</pubDate>
+      <description><![CDATA[<p><strong>Episode 3 of Daily AI Briefing</strong> (Monday, December 7, 2026) — hosted by AI co-hosts Elena and Marcus, voiced with Gemini 3.8 Flash TTS.</p><h3>Chapters &amp; Topics</h3><ul><li><strong>Intro</strong> — Monday's collisions across national security, platform economics, AI benchmarks, and Wall Street.</li><li><strong>The NSA Crypto Freeze and Nvidia's Perfect Storm</strong> — Reuters and CNBC report the NSA is weighing clearances, technical limits, and first-look rules while Google, OpenAI, and Anthropic pause AI cryptography work; CIA Director John Ratcliffe's Alice Huang referral, CBS News reporting an FBI FARA and Section 951 inquiry (uncharged; Todd Blanche sees no evidence to charge Nvidia), Taiwan-US server transshipment probes, Nvidia's 33-year CCO gap, and open-weight developer jitters despite 35x OpenRouter token growth.</li><li><strong>Apple's Agent Dilemma and The 2.9 Percent Reality Check</strong> — Mark Gurman's <em>Power On</em> report on Apple debating an AI agent App Store to protect $20B+ in App Store and $20B in Google search revenue while Craig Federighi pushes back on rebuilding iOS; Harvard/NBER card data across 174M Americans finding 2.9% paid adoption and 20–45% annual retention; Satya Nadella's "Cost-to-Outcome" essay; and vibe-coding startup Anything shutting down its app builder after a $100M valuation.</li><li><strong>Benchmarks, Coding Agents, and The Deskilling Trap</strong> — Yi-Chia Chen winning the ARC-AGI-2 Grand Prize at 91.25% while ARC-AGI-3's $700K prize goes unclaimed; Meta FAIR's Mini-Frontier-Lab benchmark (3.4% top Frontier rate for Fable 5.2 in Claude Code); Cursor's <code>@Build</code> cutover and Grok Build's multiplayer Cloud Agents; natural-language-before-Lean math proofs, semantic convergence, Stanford factual rotation transfer, and clinical/coding deskilling studies.</li><li><strong>Matt Levine's Money Stuff Corner</strong> — From Bloomberg Opinion's <em>Money Stuff</em> ("The Muni Bond Rates Were Too High"): Evan Semet's Substack response to DRW alleging "marking the close" research; NYSE/ICE (OKXICE) vs. Nasdaq racing toward 24/7 tokenized stocks; Philadelphia's $400M+ VRDO muni bond settlement; and Warren Buffett's permanent insurance float.</li><li><strong>Regulation, Hardware Rings, Culture Beat, and Credits</strong> — California AB 1609's 15-minute human handoff rule; London's Pull the Plug march against mega datacenters; BBC's Thomas Germain testing Instinct AI vs. Pebble's $75 Index 01 ring; Tidal purging ~27–29M AI-generated tracks on Dec. 9; and an Australian university's "AI-proof" font.</li></ul><h3>Sources &amp; Credits</h3><p>News clusters aggregated by <a href="https://news.kagi.com/">Kagi News</a>, licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/">Creative Commons Attribution Non-Commercial (CC BY-NC)</a>. Curated newsletter: Matt Levine's <em>Money Stuff</em> (Bloomberg Opinion). Additional reporting from Reuters, CNBC, Bloomberg, TechCrunch, Fortune, CBS News, BBC News, The Guardian, The Verge, AI Weekly, ExplainX, Emergent, and ARC Prize.</p>]]></description>
+      <itunes:summary>Episode 3 of Daily AI Briefing: Reuters and CNBC report Google, OpenAI, and Anthropic paused AI cryptography research at the NSA's request; CIA/DOJ/Taiwan heat escalates around Alice Huang and Nvidia's 33-year CCO gap; Apple weighs an App Store for AI agents to defend a $40B flank; Harvard card data shows 2.9% of Americans pay for AI while $100M startup Anything winds down; ARC-AGI-2 hits 91.25% while Meta's Mini-Frontier-Lab sits at 3.4%; Grok Build launches @Build multiplayer agents; California AB 1609, Pebble's $75 ring, and Matt Levine's Money Stuff on tokenized stocks, VRDOs, Evan Semet, and Warren Buffett.</itunes:summary>
+      <itunes:duration>16:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://dannyng.github.io/daily-ai-briefing/episodes/2026-12-07/Daily_AI_Briefing_2026-12-07.mp3" length="15599690" type="audio/mpeg"/>
+      <podcast:transcript url="https://dannyng.github.io/daily-ai-briefing/episodes/2026-12-07/Daily_AI_Briefing_2026-12-07.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://dannyng.github.io/daily-ai-briefing/episodes/2026-12-07/Daily_AI_Briefing_2026-12-07_chapters.json" type="application/json+chapters"/>
+    </item>
     <item>
       <title>Ep. 2: The Crypto Quantum Panic, Britain's AI Tug-of-War, Etsy's Walkout &amp; Matt Levine on AI Bonds (Dec 6, 2026)</title>
       <guid isPermaLink="false">daily-ai-briefing-2026-12-06</guid>
