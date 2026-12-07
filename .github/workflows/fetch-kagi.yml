@@ -1,0 +1,56 @@
+name: Fetch Daily Kagi News AI
+
+on:
+  schedule:
+    # 7:45 AM EST (12:45 UTC) daily — 15 min before the 8:00 AM EST automation
+    - cron: "45 12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch-kagi:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch Kagi News AI clusters
+        run: |
+          python3 - <<'PY'
+          import json, urllib.request
+          from datetime import datetime, timezone
+          from pathlib import Path
+
+          headers = {"User-Agent": "PersonalPodcast/1.0"}
+          idx = json.loads(urllib.request.urlopen(
+              urllib.request.Request("https://news.kagi.com/kite.json", headers=headers), timeout=20
+          ).read())
+          ai_cat = next((c for c in idx.get("categories", []) if c.get("name", "").lower() == "ai"), None)
+          if not ai_cat:
+              raise SystemExit("AI category not found in Kagi News index")
+          data = json.loads(urllib.request.urlopen(
+              urllib.request.Request("https://news.kagi.com/" + ai_cat["file"], headers=headers), timeout=20
+          ).read())
+
+          out = {
+              "fetched_at_utc": datetime.now(timezone.utc).isoformat(),
+              "category": ai_cat["name"],
+              "source": "https://news.kagi.com/",
+              "license": "CC BY-NC",
+              "clusters": data.get("clusters", []),
+          }
+          Path("data").mkdir(parents=True, exist_ok=True)
+          Path("data/kagi_ai_latest.json").write_text(json.dumps(out, indent=2, ensure_ascii=False), encoding="utf-8")
+          print(f"Saved {len(out['clusters'])} Kagi AI clusters")
+          PY
+
+      - name: Commit cached Kagi News AI clusters
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/kagi_ai_latest.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update cached Kagi News AI clusters"
+            git push origin main
+          fi
