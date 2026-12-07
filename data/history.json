@@ -11,7 +11,8 @@
     "38f98b0261ecb21b",
     "0a3ab0a7c7742e22",
     "ad43bdd4cb0c809b",
-    "0325db32dc604486"
+    "0325db32dc604486",
+    "70252e23359122ce"
   ],
   "covered_titles": [
     "UK tech committee chair seeks mandatory AI testing before release",
@@ -40,7 +41,30 @@
     "Google DeepMind releases Formal Papers Lean 4 collection on GitHub",
     "ByteByteGo: Pinterest scales 20-language search relevance via Llama-3-8B distillation",
     "Matt Levine Money Stuff: AI debt inverts AA vs. A corporate bond spreads & DRW prediction-market theft suit",
-    "South Korea budgets 20B won for free university AI plans amid hair-camera cheating probe"
+    "South Korea budgets 20B won for free university AI plans amid hair-camera cheating probe",
+    "OpenAI and Anthropic add AI safeguards after encryption findings",
+    "NSA weighs AI cryptography curbs as Google, OpenAI, and Anthropic pause work",
+    "MI6 chief seeks AI testing and China hotlines over cyber risks",
+    "CIA chief confirms Alice Huang’s China intelligence links, Nvidia faces scrutiny",
+    "DOJ and FBI investigate Alice Huang under FARA and Section 951",
+    "Nvidia's filing delay exposes hotline failures and 33-year gap in compliance oversight",
+    "Taiwan and US probe AI server transshipment to China",
+    "Nvidia chip scrutiny puts open-weight AI developers on alert",
+    "Apple weighs App Store for AI agents as Federighi resists ground-up iOS rebuild",
+    "Harvard NBER study: only 2.9% of US consumers pay for AI, retention 20-45%",
+    "Satya Nadella says AI's next frontier is cost-to-outcome",
+    "Vibe-coding startup Anything shuts down AI app builder after $100M valuation",
+    "ARC Prize 2026: Yi-Chia Chen wins ARC-AGI-2 Grand Prize at 91.25%",
+    "Meta FAIR Mini-Frontier-Lab: top coding agent clears 3.4%",
+    "Cursor rebrands to Grok Build with @Build multiplayer cloud agents",
+    "AI mathematics debate turns on whether models discover or verify proofs",
+    "Studies find factual transfer and semantic convergence in language models",
+    "AI reshapes professional work as studies flag skill loss",
+    "Matt Levine Money Stuff: VRDO muni rates, 24/7 tokenized stocks, Evan Semet Substack, and Warren Buffett",
+    "California requires large companies to offer human customer service",
+    "London protesters demand public control of AI and datacentre expansion",
+    "Personal AI agents take on daily tasks, exposing privacy trade-offs",
+    "Tidal bans wholly AI-generated music and scrubs up to 29 million tracks"
   ],
   "episodes": [
     {
@@ -52,6 +76,11 @@
       "episode": 2,
       "date": "2026-12-06",
       "title": "Ep. 2: The Crypto Quantum Panic, Britain's AI Tug-of-War, Etsy's Walkout & Matt Levine on AI Bonds (Dec 6, 2026)"
+    },
+    {
+      "episode": 3,
+      "date": "2026-12-07",
+      "title": "Ep. 3: The NSA Crypto Freeze, Apple's Agent Store, Anything's Shutdown & Matt Levine on 24/7 Stocks (Dec 7, 2026)"
     }
   ]
 }

@@ -187,17 +187,17 @@ def build_feed_and_site(config_path: Path, docs_dir: Path) -> None:
   <link rel="alternate" type="application/rss+xml" title="{html.escape(cfg["title"])}" href="feed.xml"/>
   <style>
     :root {{ color-scheme: dark; }}
-    body {{ font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #1a120e; color: #f5ece4; margin: 0; padding: 2rem 1rem; }}
+    body {{ font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #121622; color: #eceff8; margin: 0; padding: 2rem 1rem; }}
     main {{ max-width: 720px; margin: 0 auto; }}
     header {{ display: flex; gap: 1.25rem; align-items: center; margin-bottom: 2rem; flex-wrap: wrap; }}
     header img {{ width: 120px; height: 120px; border-radius: 16px; box-shadow: 0 8px 24px rgba(0,0,0,.45); }}
-    h1 {{ margin: 0 0 .35rem; font-size: 1.8rem; color: #fff8f0; }}
-    .sub {{ margin: 0 0 .75rem; color: #cbb6a6; line-height: 1.45; }}
-    .rss-btn {{ display: inline-block; background: #e89b54; color: #1a120e; font-weight: 600; text-decoration: none; padding: .5rem .95rem; border-radius: 999px; font-size: .9rem; }}
-    .ep {{ background: #261a14; border: 1px solid #3c2920; border-radius: 14px; padding: 1.2rem 1.3rem; margin-bottom: 1rem; }}
-    .ep-meta {{ font-size: .8rem; color: #e89b54; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; }}
-    .ep h2 {{ margin: .35rem 0 .45rem; font-size: 1.15rem; color: #fff8f0; }}
-    .ep p {{ margin: 0 0 .85rem; color: #dfd0c4; line-height: 1.5; font-size: .95rem; }}
+    h1 {{ margin: 0 0 .35rem; font-size: 1.8rem; color: #f7f9ff; }}
+    .sub {{ margin: 0 0 .75rem; color: #b5bfd8; line-height: 1.45; }}
+    .rss-btn {{ display: inline-block; background: #a8b7f5; color: #121622; font-weight: 600; text-decoration: none; padding: .5rem .95rem; border-radius: 999px; font-size: .9rem; }}
+    .ep {{ background: #1b2133; border: 1px solid #2d3652; border-radius: 14px; padding: 1.2rem 1.3rem; margin-bottom: 1rem; }}
+    .ep-meta {{ font-size: .8rem; color: #e8cdb0; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; }}
+    .ep h2 {{ margin: .35rem 0 .45rem; font-size: 1.15rem; color: #f7f9ff; }}
+    .ep p {{ margin: 0 0 .85rem; color: #cdd4e6; line-height: 1.5; font-size: .95rem; }}
     audio {{ width: 100%; }}
   </style>
 </head>
