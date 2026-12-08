@@ -1,0 +1,29 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 3.15,
+      "title": "Intro"
+    },
+    {
+      "startTime": 67.37,
+      "title": "The Agent Alliance Snub and Nvidia's Teter Bombshell"
+    },
+    {
+      "startTime": 227.58,
+      "title": "AI Agents Try Capitalism and Cut Your Coding Bill in Half"
+    },
+    {
+      "startTime": 464.01,
+      "title": "Safety Shocks, Bug-Hunting Hyenas, and Always-Listening Watches"
+    },
+    {
+      "startTime": 608.07,
+      "title": "Matt Levine's Money Stuff Corner"
+    },
+    {
+      "startTime": 797.13,
+      "title": "Internet TV, Tesla in China, Wrap-Up, and Credits"
+    }
+  ]
+}

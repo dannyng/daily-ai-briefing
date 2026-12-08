@@ -12,7 +12,10 @@
     "0a3ab0a7c7742e22",
     "ad43bdd4cb0c809b",
     "0325db32dc604486",
-    "70252e23359122ce"
+    "70252e23359122ce",
+    "a952ad76a87c5f7a",
+    "8ad8c0a4b4e12ab5",
+    "75156a4fe28218e0"
   ],
   "covered_titles": [
     "UK tech committee chair seeks mandatory AI testing before release",
@@ -64,7 +67,20 @@
     "California requires large companies to offer human customer service",
     "London protesters demand public control of AI and datacentre expansion",
     "Personal AI agents take on daily tasks, exposing privacy trade-offs",
-    "Tidal bans wholly AI-generated music and scrubs up to 29 million tracks"
+    "Tidal bans wholly AI-generated music and scrubs up to 29 million tracks",
+    "Alibaba releases Qwen4 model for local use on consumer laptops",
+    "Nvidia, Microsoft, OpenAI, and Notion form Interoperable Context alliance without Anthropic",
+    "Nvidia general counsel Tim Teter transcript contradicts Jensen Huang on Megaspeed block",
+    "Amazon tipped as frontrunner for UK's 3.2 GW Redcar data center site after Anthropic exits",
+    "The Code: Andon Labs Make Me a Million-Bench, Microsoft Freehand, MagicPath Juice-1, and Warp merge-risk rubric",
+    "Anthropic RCT finds Claude Code lifts social-science project starts 14% with flat paper submissions",
+    "Google ships A2UI 1.0, Cohere open-weights Transcribe 2, and Spirit AI releases Spirit v1.8",
+    "BBC investigation finds jailbroken Grok and Gemini gave viable bomb-making instructions",
+    "Kaspersky reports fake AI-tool malware tripled in 2026; Microsoft Hyenas agents uncover 225 Windows CVEs",
+    "New Hampshire DOJ reviews Apple Watch always-listening Live Rewind and Siri Recap features",
+    "Matt Levine Money Stuff: 23/5 stock trading, Nvidia NT 10-Q securities fraud, and SpaceXsla merger collapse",
+    "Garbage Day: Twitch CEO Dan Clancy steps down for Stephen Gillett and Slop Cannon AI spam",
+    "Tesla Assisted Driving FSD rollout in China goes viral on Weibo for crashes and red-light violations"
   ],
   "episodes": [
     {
@@ -81,6 +97,11 @@
       "episode": 3,
       "date": "2026-12-07",
       "title": "Ep. 3: The NSA Crypto Freeze, Apple's Agent Store, Anything's Shutdown & Matt Levine on 24/7 Stocks (Dec 7, 2026)"
+    },
+    {
+      "episode": 4,
+      "date": "2026-12-08",
+      "title": "Ep. 4: The MCP Alliance Snub, AI Agents Try Capitalism, Apple Watch Privacy & Matt Levine on 23/5 Stocks (Dec 8, 2026)"
     }
   ]
 }
