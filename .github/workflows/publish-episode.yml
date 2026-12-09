@@ -71,6 +71,7 @@ jobs:
 
   deploy-pages:
     needs: [prepare-pages]
+    if: always() && needs.prepare-pages.result == 'success'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
