@@ -15,7 +15,11 @@
     "70252e23359122ce",
     "a952ad76a87c5f7a",
     "8ad8c0a4b4e12ab5",
-    "75156a4fe28218e0"
+    "75156a4fe28218e0",
+    "b131a97b14cd163a",
+    "4a71959cbf9b4701",
+    "ee0cac22d5930623",
+    "81b1d0a35e65d321"
   ],
   "covered_titles": [
     "UK tech committee chair seeks mandatory AI testing before release",
@@ -80,7 +84,21 @@
     "New Hampshire DOJ reviews Apple Watch always-listening Live Rewind and Siri Recap features",
     "Matt Levine Money Stuff: 23/5 stock trading, Nvidia NT 10-Q securities fraud, and SpaceXsla merger collapse",
     "Garbage Day: Twitch CEO Dan Clancy steps down for Stephen Gillett and Slop Cannon AI spam",
-    "Tesla Assisted Driving FSD rollout in China goes viral on Weibo for crashes and red-light violations"
+    "Tesla Assisted Driving FSD rollout in China goes viral on Weibo for crashes and red-light violations",
+    "California lawmakers propose sweeping new safeguards for advanced AI",
+    "AI cryptanalysis raises US fears rivals could unlock stolen data",
+    "Anthropic CEO backs five AI safety rules, admits federal draft errors",
+    "Michigan senator proposes AI pause, safety agency and 10% tax",
+    "Apple enables third-party AI chatbots for HomeView in iOS 27.3",
+    "Anthropic CEO backs AI pause only if China joins",
+    "Anthropic mathematician claims Claude helped prove major number theory conjectures",
+    "Governments and regulators tighten oversight of AI agents and models",
+    "US tech workers report AI-driven stress, surveillance and heavier workloads",
+    "Microsoft president Brad Smith urges US Congress to pass AI safety laws by mid-2027",
+    "The Code: Google Nano Banana 3, Meta Muse Ember 1.1, Anthropic crypto AUP ban, and local Qwen3.8-27B vs. tokenpocalypse",
+    "ByteByteGo: How small LLMs outsmart bigger models via specialization, distillation, RL, and test-time compute",
+    "Pointer #775: AWS Ergo, AWS Greenlight, 34% open-weight enterprise tokens, and Maker's vs. Agent's Schedule",
+    "Matt Levine Money Stuff: Gatekeeping the Pump-and-Dumps ($8M Nasdaq fine), Claude column-length backtest, GRATs, JPMorgan agent cards, NYT vs. SpaceX Grok"
   ],
   "episodes": [
     {
@@ -102,6 +120,11 @@
       "episode": 4,
       "date": "2026-12-08",
       "title": "Ep. 4: The MCP Alliance Snub, AI Agents Try Capitalism, Apple Watch Privacy & Matt Levine on 23/5 Stocks (Dec 8, 2026)"
+    },
+    {
+      "episode": 5,
+      "date": "2026-12-09",
+      "title": "Ep. 5: Silicon Valley's Safety Panic, Nano Banana 3, Sorry Proofs & Matt Levine on Nasdaq (Dec 9, 2026)"
     }
   ]
 }
