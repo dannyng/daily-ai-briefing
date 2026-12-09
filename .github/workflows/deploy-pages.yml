@@ -1,0 +1,64 @@
+name: Deploy Podcast Site
+
+on:
+  workflow_run:
+    workflows: ["Verify & Auto-Merge Episode"]
+    types: [completed]
+  push:
+    branches: [main]
+    paths: ["docs/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: >-
+      github.event_name != 'workflow_run' ||
+      github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: docs
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Wait for GitHub artifact index propagation (deploy-pages#451)
+        run: sleep 60
+      - id: deployment
+        uses: actions/deploy-pages@v5
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Verify live feed and web player contain latest episode
+        run: |
+          LATEST=$(ls -1 docs/episodes | sort | tail -n 1)
+          echo "Verifying $LATEST is live..."
+          for i in 1 2 3 4 5 6; do
+            if curl -sf "https://dannyng.github.io/daily-ai-briefing/feed.xml?cb=$(date +%s)" | grep -q "$LATEST" && \
+               curl -sf "https://dannyng.github.io/daily-ai-briefing/?cb=$(date +%s)" | grep -q "$LATEST"; then
+              echo "VERIFIED LIVE: $LATEST is on both feed.xml and web player."
+              exit 0
+            fi
+            echo "Waiting 15s for CDN (attempt $i/6)..."
+            sleep 15
+          done
+          echo "ERROR: $LATEST not live after 90s."
+          exit 1
