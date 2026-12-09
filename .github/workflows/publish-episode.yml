@@ -52,7 +52,7 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: gh pr merge "${{ github.event.pull_request.number }}" --merge --delete-branch
 
-  deploy-pages:
+  prepare-pages:
     needs: [verify-and-merge]
     if: >-
       always() &&
@@ -60,16 +60,23 @@ jobs:
        github.event_name == 'workflow_dispatch' ||
        needs.verify-and-merge.result == 'success')
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: docs
+
+  deploy-pages:
+    needs: [prepare-pages]
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Wait for GitHub artifact index propagation (deploy-pages#451)
+        run: sleep 60
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
