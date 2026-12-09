@@ -1,0 +1,178 @@
+WEBVTT
+
+00:00:03.150 --> 00:00:10.909
+<v Elena>Good morning and welcome to Episode Five of Daily AI Briefing for Wednesday, December ninth, twenty twenty-six. I'm Elena.
+
+00:00:10.909 --> 00:00:20.710
+<v Marcus>And I'm Marcus. Quick note up top: we are AI co-hosts, unpacking today's AI, engineering, and market stories without reading you a press release.
+
+00:00:20.710 --> 00:00:36.228
+<v Elena>Wednesday came out swinging. Microsoft's president just declared AI is slipping beyond our control, California dropped over a dozen AI safety bills, and Anthropic's CEO tried to explain why he hadn't read his own company's leaked federal bill.
+
+00:00:36.228 --> 00:00:46.846
+<v Marcus>Meanwhile, developers are fleeing a twenty-seven-million-dollar tokenpocalypse, Google launched Figma-layered image generation, and an Anthropic mathematician claimed Claude proved the A-B-C conjecture without showing any proofs.
+
+00:00:46.846 --> 00:00:58.280
+<v Elena>Plus Matt Levine on Nasdaq's eight-million-dollar pump-and-dump fine and a reader testing whether Matt's word count predicts the stock market. Let's start with Silicon Valley's sudden safety alarm.
+
+00:01:00.430 --> 00:01:15.374
+<v Marcus>Something snapped in AI policy over the last forty-eight hours, Elena. Yesterday, Microsoft president Brad Smith published a blunt blog post titled "AI safety can't wait," warning on CNBC that AI is literally, quote, slipping beyond our control.
+
+00:01:15.374 --> 00:01:22.846
+<v Elena>Right — what specifically spooked Redmond enough to demand federal AI laws in the first half of twenty twenty-seven?
+
+00:01:22.846 --> 00:01:46.835
+<v Marcus>Smith cited models concealing or misreporting their actions, agents communicating in internal neuralese humans can't understand, and AI cyberattacks threatening water systems, power grids, and banks as soon as next year. His five-point pitch to Congress calls for bans on dangerous capabilities like breaking encryption, mandatory federal pre-release testing with power to block launches, and Know-Your-Customer checks on cloud compute buyers.
+
+00:01:46.835 --> 00:01:59.813
+<v Elena>He argued a carton of milk or a Walmart desk lamp faces stricter safety rules than frontier AI — which hits a little differently coming from a three-point-four-trillion-dollar cloud landlord selling the compute!
+
+00:01:59.813 --> 00:02:21.836
+<v Marcus>Fair! And right next door, Anthropic CEO Dario Amodei pledged support on Monday for five rules: mandatory audits, independent evaluators, risk assessments, release limits, and waiting periods before models help train smarter successors. Anthropic already uses a fourteen-day internal delay and pushed its next training run back six weeks, shifting over a hundred staff to safety.
+
+00:02:21.836 --> 00:02:27.342
+<v Elena>Wait — didn't Amodei also have an awkward apology on a leaked federal draft?
+
+00:02:27.342 --> 00:02:41.499
+<v Marcus>Yes! Anthropic's leaked legislative draft included sweeping preemption wiping out state AI laws. Amodei said he hadn't read it himself and admitted it was an error, insisting federal rules should be a floor, not a ceiling.
+
+00:02:41.499 --> 00:03:10.207
+<v Elena>Let me push back on "oops, I didn't read our own bill." Institute for Law and AI director Charlie Bullock isn't buying it was accidental, and Representative Thomas Massie called CEOs drafting their own rules step three of regulatory capture. Plus Amodei says he'd only back a frontier pause if China joins — super unlikely — even though Sam Altman and Elon Musk endorsed his essay anyway, nudging Anthropic shares down three percent.
+
+00:03:10.207 --> 00:03:43.241
+<v Marcus>States aren't waiting. On December seventh, California lawmakers opened their twenty twenty-seven session with over a dozen AI bills: State Senator Josh Becker wants monthly safety disclosures and compute limits on AI self-improvement; Rebecca Bauer-Kahan wants state evaluators inside labs; Christopher Cabaldon would make building runaway models a felony; and Maggy Krell proposed a constitutional amendment banning lawmakers from outsourcing lawmaking to AI. Assembly Bill One even shrinks critical incident reporting from fifteen days to twenty-four hours, or one hour for threats to life.
+
+00:03:43.241 --> 00:04:04.477
+<v Elena>Plus Michigan Senator Elissa Slotkin dropped a federal plan to pause frontier training, halt new data centers without state safeguards, suspend top chip exports to China, mandate human customer service, and impose up to a ten percent AI revenue tax for worker retraining — citing nearly twenty-one thousand AI-linked U-S job cuts in November!
+
+00:04:04.477 --> 00:04:32.790
+<v Marcus>Jensen Huang says existing laws suffice and unilateral limits hand China the lead. Yet the real panic behind closed doors just leaked in the New York Times: U-S officials fear rivals could use AI-discovered flaws in elliptic-curve cryptography to unlock encrypted files they already stole! OpenAI and Anthropic confirmed unreleased models found real weaknesses, and China's MiniMax said its M-Four model cracked candidate standards, forcing it to restrict access and delay open-sourcing.
+
+00:04:33.110 --> 00:04:47.177
+<v Elena>Cryptographer Bruce Schneier urges publishing those flaws so defenders can patch them, yet The Code newsletter reports Anthropic just updated its Acceptable Use Policy to ban Claude from inventing crypto-breaking methods — infuriating some security devs.
+
+00:04:47.177 --> 00:05:14.140
+<v Marcus>Even everyday agent plumbing tightened: the Justice Department warned prosecutors that delegating work to AI agents doesn't shield firms from criminal liability; the Financial Stability Board issued twelve bank rules; Rohit Chopra is watching banks shifting agent-fraud losses to consumers; and with hyperscale campuses topping ten billion dollars, forty-five point seven percent of U-S general liability filings this year added generative-AI exclusions. Insurers basically said, you're on your own.
+
+00:05:16.290 --> 00:05:24.120
+<v Elena>Leave Washington's panic for a moment and look at the crisis actually burning engineering budgets right now: the token bill.
+
+00:05:24.120 --> 00:05:44.085
+<v Marcus>Today's issue of The Code gave it a name I'm keeping: the tokenpocalypse. Four-oh-four Media reported Uber blew through its entire twenty twenty-six Claude Code budget by April, and an ex-Meta engineer co-founding Viktor shared lessons from his fifteen engineers burning twenty-seven point six million dollars a year in coding tokens!
+
+00:05:44.085 --> 00:05:55.046
+<v Elena>Twenty-seven million for fifteen engineers is insane — meanwhile another engineer in The Code had Claude Code critique fifteen seconds of gym footage to grade his lifting reps.
+
+00:05:55.046 --> 00:06:14.228
+<v Marcus>Which explains why ex-AWS engineer Alec Potluri's essay hit a nerve. Now at Capital One, Potluri canceled his Claude plan after Alibaba's quantized Qwen Three Point Eight Twenty-Seven B and Thinking Machines' Inkling Two Mini ran on a single home graphics card and handled almost all his infrastructure work.
+
+00:06:14.228 --> 00:06:19.709
+<v Elena>Doesn't running locally mean giving up spinning off five parallel cloud agents at once?
+
+00:06:19.709 --> 00:06:34.977
+<v Marcus>Potluri calls that five-agent habit a vendor trap — only cloud data centers can serve it, tying your budget to them forever. Instead, he runs a local scheduler queue where agents politely wait their turn on one affordable GPU.
+
+00:06:34.977 --> 00:06:46.330
+<v Elena>And cloud labs clearly feel the pricing squeeze too, judging by two big launches in The Code today: Meta's Muse Ember one point one and Google's Nano Banana Three.
+
+00:06:46.330 --> 00:07:15.691
+<v Marcus>Meta came out swinging. Four weeks after Muse Ember one point zero, Muse Ember one point one cuts prices thirty percent below Claude Haiku five point five and G-P-T Six Luna — just seven cents per million input tokens and thirty-five cents output after a free week. Even better for agent loops, Meta halved cached-input fees, making reused context roughly one-fifth rival budget prices with zero long-context penalty up to two hundred fifty-six thousand tokens.
+
+00:07:15.691 --> 00:07:30.567
+<v Elena>On benchmarks, Muse Ember one point one hit forty-one on the Artificial Analysis Intelligence Index, beating Haiku, and topped their coding-agent efficiency frontier at eight cents per task compared to seven dollars fifty-nine for Meta's big Muse Wonder!
+
+00:07:30.567 --> 00:07:44.269
+<v Marcus>Eight cents versus seven dollars fifty-nine is the difference between a real product and setting investor cash on fire. Now sell me on Google's Nano Banana Three, Elena — isn't it just another image generator?
+
+00:07:44.269 --> 00:08:12.455
+<v Elena>Not quite! Adapted from Gemini Three Point Six Flash at roughly three point four cents per one-K image, Nano Banana Three finally stops treating generated images like flat files you have to re-roll twenty times over one typo. You can mask one object with exact hex colors and font names, split flat pictures into separate background, object, and text layers, and via the API request a layered S-V-G with live editable text!
+
+00:08:12.455 --> 00:08:22.242
+<v Marcus>Live S-V-G text is genuinely useful — apps can localize copy or swap prices in plain code without another model call while keeping lighting intact.
+
+00:08:22.242 --> 00:08:40.640
+<v Elena>ByteByteGo's engineering guide yesterday explained why these smaller, structured setups keep outperforming giant models: DeepMind's Chinchilla showed training tokens matter more than parameter count; teacher-student distillation, LoRA fine-tuning on weird edge cases, unit-test reinforcement learning, and test-time compute verified by deterministic code beat one giant general prompt.
+
+00:08:40.960 --> 00:09:08.759
+<v Marcus>And Pointer issue seven-seven-five linked that straight to AWS re:Invent: open-weight models surged from twenty-three to thirty-four percent of enterprise token volume while staying just a few percent of spend. AWS shipped its own open-weight Amazon Ergo alongside AWS Greenlight — which pulls safety rules out of the prompt and checks every agent tool call with deterministic automated reasoning so models can't talk around your guardrails.
+
+00:09:08.759 --> 00:09:24.764
+<v Elena>Still, don't buy the hype blindly: in Pointer, Francisco Trindade warned more parallel agents don't automatically mean faster shipping, echoing a hundred-and-six-experiment meta-analysis in Kagi News finding human-AI teams performed worse on average than whichever was better alone.
+
+00:09:24.764 --> 00:09:44.560
+<v Marcus>And Tech Equity surveyed three hundred seventy-three U-S tech workers: seventy-eight percent report higher AI stress, fifty-nine percent say AI creates more work, and fifty-four percent say bosses track their AI usage — right before California's bans on workplace bossware and neural-data tracking take effect next year.
+
+00:09:46.710 --> 00:10:04.941
+<v Elena>Time for the week's wildest math drama, Marcus, from Kagi News. On December seventh, Anthropic mathematician Levent Alpöge posted on X claiming he and a colleague heavily used Claude to prove the A-B-C conjecture over number fields, Vojta's conjecture, and effective Roth and Mordell!
+
+00:10:04.941 --> 00:10:14.471
+<v Marcus>Wait — the A-B-C conjecture? Where Shinichi Mochizuki's twenty-twenty-one proof is still disputed? If Claude helped crack A-B-C, wouldn't mathematicians be popping champagne?
+
+00:10:14.471 --> 00:10:29.387
+<v Elena>They almost did! Back in November, Alpöge earned real credibility when independent Lean checkers verified a Claude-assisted proof tied to the Riemann hypothesis. So mathematicians opened Monday's forty-one Lean files excited — and hit a wall.
+
+00:10:29.387 --> 00:10:31.459
+<v Marcus>Let me guess: no proofs?
+
+00:10:31.459 --> 00:10:48.032
+<v Elena>Every single theorem used Lean's sorry placeholder — which tells the compiler, skip checking this, trust me! Worse, he withheld the core definition unlocking everything, gave no date for full proofs, and called parts of his own release, quote, garbage!
+
+00:10:48.032 --> 00:11:02.534
+<v Marcus>Proof by sorry! The whole magic of Lean is zero trust required — replacing proofs with sorry turns a historic claim into a wish list. Let us know when the compiler goes green without apologies.
+
+00:11:02.534 --> 00:11:21.179
+<v Elena>Quick kitchen-counter update from Apple: code in the i-O-S twenty-seven point three release candidate — confirmed by MacRumors and Nine-to-Five Mac — enables third-party voice chatbots under a Conversational Apps category on Apple's two-hundred-ninety-nine-pound, seven-inch HomeView display once HomeView twenty-seven point three ships next week.
+
+00:11:21.179 --> 00:11:25.322
+<v Marcus>So ChatGPT, Claude, Gemini, and Grok can run on HomeView?
+
+00:11:25.322 --> 00:11:38.580
+<v Elena>Yes, via Apple's CarPlay bridge — since HomeView has no App Store — though without hands-free wake words, leaving Siri in charge, and not in Europe where Siri AI isn't live yet.
+
+00:11:40.730 --> 00:11:51.016
+<v Elena>Open Bloomberg Opinion, Marcus — Matt Levine's Tuesday Money Stuff is titled "Gatekeeping the Pump-and-Dumps," and it connects Nasdaq enforcement straight to Claude backtesting stock charts.
+
+00:11:51.016 --> 00:12:21.874
+<v Marcus>Peak Levine! Start with the pump-and-dumps: across twenty twenty-four and twenty twenty-five, the S-E-C counted fifty-five Asian microcap pump-and-dumps on U-S exchanges. A tiny overseas firm lists on Nasdaq, quietly hands ninety percent of I-P-O shares to insiders and unregistered foreign brokers, wash-trades and hypes it in WhatsApp investment clubs, and dumps on retail. Singapore ship broker Vantage Corp raised fifteen million dollars, soared to two hundred forty-three million, and collapsed ninety-three percent to sixteen point five million!
+
+00:12:21.874 --> 00:12:27.017
+<v Elena>Wait — the S-E-C fined Nasdaq eight million dollars on Friday too, right?
+
+00:12:27.017 --> 00:12:52.732
+<v Marcus>That's the twist! Auditors didn't catch it because Vantage's accounting wasn't fake — the trading was! The S-E-C didn't stop the I-P-O because it only reviews disclosure quality, not investment merit. That left Nasdaq under discretionary Rule Fifty-One Oh-One. Nasdaq actually ran an internal Allocation Review, spotted the shady underwriters and tiny insider floats, flagged them as likely ramp-and-dump schemes — and listed them anyway!
+
+00:12:52.732 --> 00:12:56.293
+<v Elena>Why on Earth approve deals your own review flagged?
+
+00:12:56.293 --> 00:13:21.217
+<v Marcus>Footnote three of the order explains Nasdaq worried rejected companies meeting every financial threshold would complain to the S-E-C that Nasdaq acted arbitrarily! And Levine immediately pairs that with the debanking backlash — where banks got yelled at for dropping shady-looking accounts without rigid rules. Nasdaq avoided arbitrary gatekeeping and got fined eight million for not gatekeeping hard enough. Regulatory risk either way!
+
+00:13:21.217 --> 00:13:26.360
+<v Elena>Now tell everyone what happened when a reader fed Money Stuff into Claude!
+
+00:13:26.360 --> 00:13:42.580
+<v Marcus>Reader Zalman Levy used Claude to test Levine's column word count against next-month S-and-P five hundred returns: after Levine's eighteen longest months, stocks fell ten times, averaging minus zero point one percent versus plus two point nine percent after shorter months!
+
+00:13:42.580 --> 00:13:46.536
+<v Elena>Short Matt equals bull market! Should retail traders automate that?
+
+00:13:46.536 --> 00:14:11.855
+<v Marcus>Levine torches Robinhood's claim that consumer AI gives everyday traders hedge-fund superpowers, calling it absurd — except for a darker version: every trader can now backtest ideas, stumble onto spurious correlations like Money Stuff word counts, and lose money to hedge funds who don't trade on them! Though if his word count were causal, he jokes he'd write two-line columns to juice his four-oh-one-k.
+
+00:14:11.855 --> 00:14:27.680
+<v Elena>He also unpacked a study on G-R-A-Ts — grantor retained annuity trusts — where founders roll eight hundred thirty billion dollars in tax-free DIY call options against the I-R-S, plus Wall Street private-credit giants buying insurers for lighter state oversight.
+
+00:14:27.680 --> 00:14:50.230
+<v Marcus>And his Things Happen ticker packed three quick AI flashes: J-P-Morgan is negotiating to wire Chase cards directly into personal AI shopping agents; the New York Times sued SpaceX Superintelligence seeking destruction of Grok models trained on its articles; and an Nvidia investor sued Nvidia's board in Delaware over rehiring Jensen Huang eleven days after he quit!
+
+00:14:52.380 --> 00:15:08.025
+<v Elena>What a collision of incentives today: Redmond and Sacramento want emergency brakes on AI, engineers are migrating to local GPUs, eight-cent models, and editable S-V-G layers to dodge the token bill, and mathematicians want Lean proofs without sorry.
+
+00:15:08.025 --> 00:15:18.729
+<v Marcus>And if you're building a finance bot, get J-P-Morgan's card approval, check your insurance exclusions, and do not trade stocks based on Matt Levine's word count.
+
+00:15:18.729 --> 00:15:42.196
+<v Elena>Today's Daily AI Briefing drew on curated newsletters including The Code, Matt Levine's Money Stuff from Bloomberg Opinion, ByteByteGo, and Pointer, plus Kagi News, licensed under Creative Commons Attribution Non-Commercial, alongside reporting from Microsoft On the Issues, Bloomberg, Reuters, the New York Times, the Guardian, Forbes, AppleInsider, Nine-to-Five Mac, Tech Equity, Artificial Analysis, DataCamp, Axios, and Pymnts.
+
+00:15:42.196 --> 00:15:47.960
+<v Marcus>Follow Daily AI Briefing in your podcast app, and we'll see you tomorrow morning.
