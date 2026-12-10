@@ -1,0 +1,29 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 3.15,
+      "title": "Intro"
+    },
+    {
+      "startTime": 61.06,
+      "title": "Nvidia's Buzzer-Beater Ten-Q and the Guardrail Scramble"
+    },
+    {
+      "startTime": 237.47,
+      "title": "Whispering to Agents, Gemini Minis, and Anthropic's Seven-X Merge Engine"
+    },
+    {
+      "startTime": 477.91,
+      "title": "Dwarf Planets, QuickBooks Ledgers, and the Stake Chudpocalypse"
+    },
+    {
+      "startTime": 702.2,
+      "title": "Matt Levine's Money Stuff Corner"
+    },
+    {
+      "startTime": 885.96,
+      "title": "Wrap-Up and Credits"
+    }
+  ]
+}

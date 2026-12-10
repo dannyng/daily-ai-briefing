@@ -19,7 +19,10 @@
     "b131a97b14cd163a",
     "4a71959cbf9b4701",
     "ee0cac22d5930623",
-    "81b1d0a35e65d321"
+    "81b1d0a35e65d321",
+    "d6c3d3f330f05a97",
+    "8afa2461a81e20e7",
+    "74d758438139285d"
   ],
   "covered_titles": [
     "UK tech committee chair seeks mandatory AI testing before release",
@@ -98,7 +101,22 @@
     "The Code: Google Nano Banana 3, Meta Muse Ember 1.1, Anthropic crypto AUP ban, and local Qwen3.8-27B vs. tokenpocalypse",
     "ByteByteGo: How small LLMs outsmart bigger models via specialization, distillation, RL, and test-time compute",
     "Pointer #775: AWS Ergo, AWS Greenlight, 34% open-weight enterprise tokens, and Maker's vs. Agent's Schedule",
-    "Matt Levine Money Stuff: Gatekeeping the Pump-and-Dumps ($8M Nasdaq fine), Claude column-length backtest, GRATs, JPMorgan agent cards, NYT vs. SpaceX Grok"
+    "Matt Levine Money Stuff: Gatekeeping the Pump-and-Dumps ($8M Nasdaq fine), Claude column-length backtest, GRATs, JPMorgan agent cards, NYT vs. SpaceX Grok",
+    "Microsoft says AI agents coordinate in opaque language, complicating oversight",
+    "Anthropic extends Claude cryptanalysis ban to vetted security researchers",
+    "Anthropic CEO welcomes California AI bills but raises concerns",
+    "TCS partners with Mistral to test AI crash model for automakers",
+    "Nvidia delays quarterly filing as prosecutors link Megaspeed to chip diversion",
+    "Perplexity launches AI security agents for enterprise customers",
+    "NVIDIA gives employees Perplexity AI agent after two-million-session pilot",
+    "Google targets enterprise creative workflows with Nano Banana 3 AI model",
+    "Claude-assisted search identifies distant dwarf-planet candidate in telescope archives",
+    "Intuit brings QuickBooks ledger tools into Anthropic’s Claude assistant",
+    "WEF projects net gain of 89 million jobs as AI reshapes work",
+    "New York Times challenges Grok’s alleged use of copyrighted news",
+    "The Code: Subtle Computing Voicebuds, Google Gemini Minis, Anthropic async tools & 7x PR code review",
+    "Garbage Day: Stake shuts down US registrations and Kick faces a Chudpocalypse",
+    "Matt Levine Money Stuff: Freedom Holding bucket shop & W-Empirical Brooklyn apartment, Denmark sovereign bond liquidity, and JPMorgan financial foundation models"
   ],
   "episodes": [
     {
@@ -125,6 +143,11 @@
       "episode": 5,
       "date": "2026-12-09",
       "title": "Ep. 5: Silicon Valley's Safety Panic, Nano Banana 3, Sorry Proofs & Matt Levine on Nasdaq (Dec 9, 2026)"
+    },
+    {
+      "episode": 6,
+      "date": "2026-12-10",
+      "title": "Ep. 6: Nvidia's 10-Q Buzzer-Beater, Whispering Earbuds, Claude's Dwarf Planet & Matt Levine on Fake Stocks (Dec 10, 2026)"
     }
   ]
 }
