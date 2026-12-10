@@ -438,19 +438,86 @@ def call_gemini_tts(
     raise RuntimeError(f"Gemini TTS failed after {max_retries} attempts: {last_err}")
 
 
+def _syncsafe_encode(val: int) -> bytes:
+    return bytes([
+        (val >> 21) & 0x7F,
+        (val >> 14) & 0x7F,
+        (val >> 7) & 0x7F,
+        val & 0x7F,
+    ])
+
+
+def _syncsafe_decode(b: bytes) -> int:
+    return ((b[0] & 0x7F) << 21) | ((b[1] & 0x7F) << 14) | ((b[2] & 0x7F) << 7) | (b[3] & 0x7F)
+
+
+def embed_id3_cover_jpg(mp3_path: Path, cover_path: Path) -> None:
+    """Embed a JPEG cover as an ID3v2.3/2.4 APIC frame without requiring external tools."""
+    img_bytes = cover_path.read_bytes()
+    # APIC payload: encoding=0 (latin1), mime="image/jpeg\0", pic_type=3 (front cover), desc="\0", data
+    apic_payload = b"\x00image/jpeg\x00\x03\x00" + img_bytes
+    mp3_bytes = mp3_path.read_bytes()
+
+    if mp3_bytes[:3] == b"ID3" and len(mp3_bytes) >= 10:
+        ver_major = mp3_bytes[3]
+        ver_minor = mp3_bytes[4]
+        flags = mp3_bytes[5]
+        old_size = _syncsafe_decode(mp3_bytes[6:10])
+        old_body = mp3_bytes[10 : 10 + old_size]
+        audio_rest = mp3_bytes[10 + old_size :]
+        if ver_major == 4:
+            frame_size = _syncsafe_encode(len(apic_payload))
+        else:
+            frame_size = len(apic_payload).to_bytes(4, "big")
+        apic_frame = b"APIC" + frame_size + b"\x00\x00" + apic_payload
+        new_body = old_body + apic_frame
+        header = b"ID3" + bytes([ver_major, ver_minor, flags]) + _syncsafe_encode(len(new_body))
+        mp3_path.write_bytes(header + new_body + audio_rest)
+    else:
+        frame_size = len(apic_payload).to_bytes(4, "big")
+        apic_frame = b"APIC" + frame_size + b"\x00\x00" + apic_payload
+        header = b"ID3\x03\x00\x00" + _syncsafe_encode(len(apic_frame))
+        mp3_path.write_bytes(header + apic_frame + mp3_bytes)
+
+
+def resolve_cover_path(args: argparse.Namespace) -> Path | None:
+    if getattr(args, "cover", None) and args.cover.exists():
+        return args.cover
+    for cand in (Path("docs/cover-v2.jpg"), Path("docs/cover.jpg")):
+        if cand.exists():
+            return cand
+    return None
+
+
 def master_wav_to_mp3(master_wav: Path, out_mp3: Path, args: argparse.Namespace) -> None:
+    cover_path = resolve_cover_path(args)
     if shutil.which("ffmpeg"):
-        subprocess.run([
-            "ffmpeg", "-y", "-i", str(master_wav),
-            "-af", "highpass=f=65,dynaudnorm=f=150:g=15:p=0.92",
-            "-c:a", "libmp3lame", "-b:a", "128k", "-ar", "44100", "-ac", "1",
+        cmd = ["ffmpeg", "-y", "-i", str(master_wav)]
+        if cover_path:
+            cmd += [
+                "-i", str(cover_path),
+                "-map", "0:a:0", "-map", "1:v:0",
+                "-af", "highpass=f=65,dynaudnorm=f=150:g=15:p=0.92",
+                "-c:a", "libmp3lame", "-b:a", "128k", "-ar", "44100", "-ac", "1",
+                "-c:v", "copy", "-id3v2_version", "3",
+                "-metadata:s:v", "title=Album cover",
+                "-metadata:s:v", "comment=Cover (front)",
+            ]
+        else:
+            cmd += [
+                "-af", "highpass=f=65,dynaudnorm=f=150:g=15:p=0.92",
+                "-c:a", "libmp3lame", "-b:a", "128k", "-ar", "44100", "-ac", "1",
+                "-id3v2_version", "3",
+            ]
+        cmd += [
             "-metadata", f"title={args.title}",
             "-metadata", f"artist={args.artist}",
             "-metadata", f"album={args.album}",
             "-metadata", f"date={args.date}",
             "-metadata", "genre=Podcast",
             str(out_mp3),
-        ], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        ]
+        subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         return
 
     import av
@@ -500,6 +567,9 @@ def master_wav_to_mp3(master_wav: Path, out_mp3: Path, args: argparse.Namespace)
         for pkt in out_s.encode(None):
             out_c.mux(pkt)
 
+    if cover_path:
+        embed_id3_cover_jpg(out_mp3, cover_path)
+
 
 def fallback_to_kokoro(args: argparse.Namespace, reason: str) -> None:
     print(f"WARNING: {reason} — falling back automatically to local Kokoro-82M.", flush=True)
@@ -516,6 +586,9 @@ def fallback_to_kokoro(args: argparse.Namespace, reason: str) -> None:
         "--speed", str(args.speed),
     ]
     subprocess.run(cmd, check=True)
+    cover_path = resolve_cover_path(args)
+    if cover_path and args.out_mp3.exists():
+        embed_id3_cover_jpg(args.out_mp3, cover_path)
 
 
 def main() -> None:
@@ -523,6 +596,7 @@ def main() -> None:
     parser.add_argument("--script", required=True, type=Path)
     parser.add_argument("--out-mp3", required=True, type=Path)
     parser.add_argument("--config", type=Path, default=Path("config/show.json"))
+    parser.add_argument("--cover", type=Path, default=None, help="JPEG show cover to embed into MP3 ID3 APIC tag")
     parser.add_argument("--title", default="Daily AI Briefing")
     parser.add_argument("--artist", default="Elena & Marcus (AI Hosts)")
     parser.add_argument("--album", default="Daily AI Briefing")

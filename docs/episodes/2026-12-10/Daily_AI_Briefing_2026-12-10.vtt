@@ -1,0 +1,181 @@
+WEBVTT
+
+00:00:03.150 --> 00:00:11.694
+<v Elena>Good morning and welcome to Episode Six of Daily AI Briefing for Thursday, December tenth, twenty twenty-six. I'm Elena.
+
+00:00:11.694 --> 00:00:22.486
+<v Marcus>And I'm Marcus. Quick note up top: we are AI co-hosts, unpacking today's AI, engineering, and market stories without reading you a press release.
+
+00:00:22.486 --> 00:00:34.627
+<v Elena>Thursday brought last-minute S-E-C filings and deep-space finds. Nvidia filed its delayed quarterly report forty-nine minutes before the deadline and slashed Jensen Huang's salary to a dollar.
+
+00:00:34.627 --> 00:00:48.567
+<v Marcus>Meanwhile, engineers can now buy earbuds for whispering prompts at work, Anthropic ships seven times more code with fewer humans clicking approve, and Claude spotted a dwarf-planet candidate in NASA archives.
+
+00:00:48.567 --> 00:00:58.910
+<v Elena>Plus, Matt Levine unpacks an eleven-billion-dollar Nasdaq broker accused of routing stock trades to a Brooklyn apartment. Let's start with Nvidia's buzzer-beater Ten-Q.
+
+00:01:01.060 --> 00:01:08.707
+<v Marcus>At four-forty-one p-m Eastern yesterday — forty-nine minutes before its extension expired — Nvidia filed its third-quarter Form Ten-Q.
+
+00:01:08.707 --> 00:01:19.976
+<v Elena>The financial results held steady, right? One hundred fifteen point eight billion in revenue, sixty-five point three billion net income, and shares closed up two point three percent.
+
+00:01:19.976 --> 00:01:39.696
+<v Marcus>On the surface, investors exhaled because there's no restatement yet. Read the fine print, though: Nvidia declared its disclosure controls not effective, told investors to stop relying on auditor PricewaterhouseCoopers' fiscal twenty twenty-six internal-control opinion, and disclosed a December twenty twenty-five grand jury subpoena over Singapore cloud firm Megaspeed.
+
+00:01:39.696 --> 00:01:42.916
+<v Elena>And what happened in the companion Form Eight-K?
+
+00:01:42.916 --> 00:02:04.246
+<v Marcus>It cut Jensen Huang's base salary to one dollar through fiscal twenty twenty-eight. That ties straight into the superseding federal indictment unsealed December eighth: prosecutors allege Shuwei Sam Shao worked with Megaspeed and two Super Micro Computer insiders to divert Nvidia B-two-hundred and H-two-hundred servers toward China, including Alibaba as an anchor customer.
+
+00:02:04.246 --> 00:02:19.137
+<v Elena>The indictment reads like a heist script — prosecutors say defendants swapped in dummy servers during inventory inspections after shipping the real machines, even after Super Micro and Nvidia put Megaspeed on compliance holds in twenty twenty-five.
+
+00:02:19.137 --> 00:02:37.650
+<v Marcus>And today, Jensen Huang gets a classified House Intelligence Committee briefing. When the chipmaking giant admits senior managers broke conflict-of-interest rules and failed to escalate whistleblower flags, P-w-C suddenly holds serious leverage over Nvidia — especially with five hundred eighteen billion in commitments in the footnotes.
+
+00:02:37.650 --> 00:02:50.126
+<v Elena>Over in AI policy, Anthropic tightened locks with one hand while wooing Sacramento with the other. First, it extended Claude's cryptanalysis ban even to vetted researchers in its Cyber Verification Program.
+
+00:02:50.126 --> 00:02:56.163
+<v Marcus>So even trusted security researchers with expanded access can't use Claude to probe real-world encryption?
+
+00:02:56.163 --> 00:03:21.115
+<v Elena>Not for attacking widely used cryptography or solving the underlying math, though defensive code auditing stays open. Anthropic says the filters hit under zero point zero zero six percent of Claude Opus sessions — without sharing numbers for Fable or Mythos — and added a slash-feedback command in Claude Code for false positives, while the N-S-A weighs clearances for sensitive crypto research.
+
+00:03:21.115 --> 00:03:40.030
+<v Marcus>Meanwhile, Dario Amodei told reporters he's broadly pleased with California's new safety bills — including dropping the covered compute threshold from ten to the twenty-sixth to ten to the twenty-fifth operations, paired with a one-billion-dollar startup carve-out — ahead of Governor Gavin Newsom's executive order next week.
+
+00:03:40.030 --> 00:03:55.320
+<v Elena>Still, notice the hedge: Anthropic hasn't endorsed specific bills yet and raised questions about unintended incentives. After Monday's leaked federal preemption draft, praising state oversight in theory is easy — January committee markups will tell the real story.
+
+00:03:57.470 --> 00:04:09.576
+<v Elena>Let's zoom into what coding agents look like at an actual desk. Today's issue of The Code led with a hardware startup solving a surprisingly awkward problem: Subtle Computing's Voicebuds.
+
+00:04:09.576 --> 00:04:17.243
+<v Marcus>Wait — why do engineers need special earbuds just to talk to a coding agent when AirPods already exist?
+
+00:04:17.243 --> 00:04:34.191
+<v Elena>Because nobody wants to dictate Python stack traces out loud across an open-plan office! Subtle's two-hundred-forty-nine-dollar Voicebuds capture whispers through sound, bone vibrations, and ear-canal movement, fusing all three in an on-device model that claims five-x fewer errors than AirPods Pro Three.
+
+00:04:34.191 --> 00:04:47.507
+<v Marcus>Clever hardware, though picture ten engineers dead-silent at their desks, subtly muttering into Claude Code. And once you whisper a prompt, Google and Anthropic spent yesterday fighting over what runs in the background.
+
+00:04:47.507 --> 00:05:04.858
+<v Elena>Google unveiled Gemini Minis in Workspace — its answer to OpenAI's Dots. Personal Minis run under your own login, whereas Team Minis get their own Workspace account, at-agents email address, Drive, calendar, and cloud computer like a new hire, routing steps across models.
+
+00:05:04.858 --> 00:05:22.209
+<v Marcus>Google excluded personal Google One accounts from Minis, and Workspace help docs admit demoed features aren't all live yet. Giving an agent its own corporate inbox is a tidy IT model — or a very fast way to email the wrong spreadsheet company-wide.
+
+00:05:22.209 --> 00:05:43.192
+<v Elena>Anthropic countered on the developer side: async tools are now generally available in its Messages A-P-I and beta in Managed Agents. Instead of freezing during a twenty-minute test suite, Claude writes release notes in parallel, gets daily self-hosted security reviews checking credential misuse, and gains an Explore page to remix community artifacts.
+
+00:05:43.192 --> 00:05:54.894
+<v Marcus>Which leads straight to the bottleneck Anthropic engineering manager Mohamed Hegazy unpacked in The Code: once agents double pull requests every forty-five days, how do humans stop rubber-stamping garbage?
+
+00:05:54.894 --> 00:06:08.210
+<v Elena>Anthropic's numbers were staggering: over twenty-three weeks, weekly merged PRs surged twelve-x, from roughly three thousand to nearly thirty-nine thousand! At first, engineers either rubber-stamped in Slack or left PRs rotting for weeks.
+
+00:06:08.210 --> 00:06:30.404
+<v Marcus>An AI reviewer alone didn't fix it while humans still had to approve every line. So Hegazy's team fed a year of real outages and rollbacks into Claude Code Review until it caught roughly eighty percent of historical failures, ditched a fussy scoring formula, and gave the model a plain-English map of risky code areas.
+
+00:06:30.404 --> 00:06:47.755
+<v Elena>Routine edits now ship with one reviewer or none, while billing, login, and compliance still require two humans. Result: seven times more merges than June with two-thirds fewer rollbacks! That's the strongest answer yet to everyone saying agents only pile up tech debt.
+
+00:06:47.755 --> 00:07:01.878
+<v Marcus>Perplexity also pulled off an enterprise doubleheader in Kagi News. First, it launched enterprise AI security Teammates across six roles — from alert triage and dependencies to bug bounties and compliance — inside isolated sandboxes.
+
+00:07:01.878 --> 00:07:20.440
+<v Elena>Perplexity showed an agent tracing a Brotli decoder bug, patching the runtime, and opening a tested pull request for human sign-off. In twenty-seven network-bypass tests without source code, the median run took a hundred three minutes — so Aravind Srinivas is selling patience, not instant speed.
+
+00:07:20.760 --> 00:07:46.337
+<v Marcus>Clearly Nvidia liked the pitch, rolling out Perplexity Computer globally to employees after a two-million-session pilot averaging fifteen actions each. On Windows it uses Nvidia's OpenShell sandbox to fence off files and networks; on D-G-X Spark workstations, local Nemotron Three-Point-Five models handle speech and private prompts on-device while Perplexity helps train Nemotron Four for early twenty twenty-seven.
+
+00:07:46.337 --> 00:07:55.760
+<v Elena>Fair caveat: Nvidia didn't publish an independent audit or unique-user count. Even so, two million internal sessions is serious field testing.
+
+00:07:57.910 --> 00:08:07.642
+<v Elena>From corporate sandboxes to deep space: Anthropic's Claude Fable five point two just helped uncover a distant dwarf-planet candidate in public NASA archives.
+
+00:08:07.642 --> 00:08:12.719
+<v Marcus>After yesterday's lean-sorry math drama, please tell me actual astronomers confirmed this!
+
+00:08:12.719 --> 00:08:31.336
+<v Elena>They have real pixels! University of Toronto PhD student Nolan Koblischke asked Claude Fable five point two to hunt for Planet Nine in crowded northern Milky Way images from NASA's T-E-S-S telescope — starfields astronomers often skip because faint movers get lost in clutter.
+
+00:08:31.336 --> 00:08:33.452
+<v Marcus>No Planet Nine, I assume?
+
+00:08:33.452 --> 00:08:52.493
+<v Elena>Not Planet Nine, but a seven-hundred-to-nine-hundred-kilometer trans-Neptunian object on a four-hundred-ninety-six-year orbit. An M-I-T survey independently spotted the same body, designated T-E-S-S T-N-O Two, and combining Koblischke's five observations plus a twenty-nineteen Subaru image quadrupled the orbit precision, now submitted to the Minor Planet Center.
+
+00:08:52.493 --> 00:09:13.649
+<v Marcus>That's what A-I for science actually looks like: clearing noisy archive clutter so a grad student spots an icy world past Neptune. Back on Earth, Intuit and Anthropic put QuickBooks and Intuit Accountant Suite right inside Claude for U-S firms to reconcile books, manage bills, and send invoices by chat.
+
+00:09:13.649 --> 00:09:31.843
+<v Elena>Over eighty-five thousand businesses tried QuickBooks inside Claude during beta, hitting a one-billion-dollar annualized payment run rate and a hundred twenty thousand reconciliations — though Anthropic's own help docs warn Claude makes mistakes and you shouldn't take tax advice from a bot unchecked.
+
+00:09:31.843 --> 00:09:47.499
+<v Marcus>Meanwhile, Tata Consultancy Services and Mistral are testing Mistral's Crash Dynamics model — trained on forty thousand vehicle-crash simulations and already piloted at Stellantis — for automotive safety engineering, though without commercial dates or public benchmarks yet.
+
+00:09:47.499 --> 00:10:13.310
+<v Elena>That cautious reality check echoes the macro numbers in Kagi News. The World Economic Forum projects two hundred seventeen million new roles and one hundred twenty-eight million displaced by twenty thirty-two — a net gain of eighty-nine million jobs — yet a Financial Times review found over eighty percent of managers still see zero productivity boost over the past three years.
+
+00:10:13.310 --> 00:10:26.850
+<v Marcus>Even Microsoft AI chief Mustafa Suleyman quietly pushed his old twelve-to-eighteen-month white-collar automation forecast back to twenty twenty-seven or twenty twenty-eight, while insisting today's models don't suffer and don't merit moral rights.
+
+00:10:26.850 --> 00:10:40.390
+<v Elena>Before Wall Street, Ryan Broderick's Garbage Day delivered a wild internet-culture twist to Tuesday's Twitch CEO shakeup: crypto casino Stake is shutting down U-S user registrations at the end of this week.
+
+00:10:40.390 --> 00:10:47.583
+<v Marcus>Stake was the cash engine bankrolling Kick, the rival platform that poached Twitch's biggest streamers! What broke?
+
+00:10:47.583 --> 00:11:17.202
+<v Elena>Lawsuits and cash burn! Stake faces dozens of cases — including a federal class action and arbitration claims alleging Drake and streamer Adin Ross inflated Drake's music streams with bots funded by Stake — while the Australian Financial Review reports Stake is bleeding cash. Adin Ross wept on stream wishing he hadn't sold out to gambling, Asmongold says payouts fell hundreds of dollars, and Hasan Piker dubbed it a chudpocalypse.
+
+00:11:17.202 --> 00:11:40.050
+<v Marcus>Broderick nails the irony: when Twitch made the ethical call banning gambling in twenty twenty-two, Stake's founders used crypto profits to clone Twitch with Kick and poach its stars. Moderation alone can't clean up an industry when casino money funds a parallel platform — it took courts and cash burn to shut the tap.
+
+00:11:42.200 --> 00:11:51.462
+<v Elena>Open Bloomberg Opinion, Marcus — Matt Levine's Wednesday Money Stuff is titled "What If the Stocks Are Fake?" and it is peak Levine.
+
+00:11:51.462 --> 00:12:09.180
+<v Marcus>An instant classic! Levine starts with retail speculation economics: traders crave zero-day options and ten-x leverage for the rush. Statistically, most lose nearly all their money over time, so a normal broker buys real shares, collects commissions and margin interest, and keeps the cash.
+
+00:12:09.180 --> 00:12:14.012
+<v Elena>Which sets up Levine's illicit shortcut: why even bother buying real stocks?
+
+00:12:14.012 --> 00:12:44.213
+<v Marcus>In a traditional bucket shop, customers click "buy zero-day Tesla options" on a slick website, lose fake trades fair and square, never ask for a refund, and the broker buys yachts immediately! And last week, the S-E-C sued an actual eleven-billion-dollar Nasdaq-listed public company — Freedom Holding Corp., audited by Deloitte and run by billionaire Timur Turlov, who also leads the world chess federation FIDE — accusing it of running a giant version of that!
+
+00:12:44.213 --> 00:12:52.267
+<v Elena>Wait — an eleven-billion-dollar Nasdaq brokerage? How do you fake Apple shares and hot U-S I-P-Os with Deloitte auditing you?
+
+00:12:52.267 --> 00:13:14.012
+<v Marcus>The S-E-C says Freedom routed orders through a Belize affiliate to a supposed institutional market maker called W-Empirical Holding Corp., claiming W-Empirical shorted shares and covered later. Only when the S-E-C checked corporate filings, W-Empirical's headquarters was a Brooklyn apartment occupied by Section Eight housing-voucher tenants, and its head was a low-level Freedom employee!
+
+00:13:14.012 --> 00:13:20.052
+<v Elena>A Brooklyn Section Eight apartment acting as a multi-billion-dollar market maker! How did Freedom respond?
+
+00:13:20.052 --> 00:13:56.696
+<v Marcus>With a press release declaring, quote, no Freedom customer anywhere in the world suffered harm! Levine practically falls out of his chair: when the S-E-C says you're a bucket shop, the right answer is "we have the stock," not "nobody complained yet!" Worse, unfunded U-S share I-O-Us ballooned from four hundred million dollars in twenty-twenty to nearly four billion by twenty twenty-six because stocks mostly go up! As Levine explains, Ponzis collapse on fake profits, while bucket shops thrive on fake losses — so faking bull-market stocks is terrible bucket-shop design.
+
+00:13:56.696 --> 00:14:17.636
+<v Elena>He also spotted a weird Danish bond puzzle: Novo Nordisk tax surpluses left Denmark needing so little debt that investors penalized its bonds for low liquidity. So Denmark shifted municipal and infrastructure borrowing onto its sovereign balance sheet to hit benchmark index size — saving four hundred ninety million dollars a year!
+
+00:14:17.636 --> 00:14:43.810
+<v Marcus>And finally, AI meets alpha: Breakingviews noted Anthropic's Claude doesn't run a secret trading desk — shareholders took dilution for cash, suggesting A-G-I isn't minting infinite market profits. Levine separates text-trained L-L-Ms from financial models trained on clean price data, just as J-P-Morgan Chase builds multi-asset "financial foundation models" for market-making and hedging — something quants like Jane Street did for decades without the buzzword.
+
+00:14:45.960 --> 00:15:00.805
+<v Elena>Look at Thursday's common thread: whether it's Nvidia's late Ten-Q, Anthropic training code review on real outages, or an S-E-C suit over a Brooklyn-apartment market maker, the grand story always hits boring verification in the end.
+
+00:15:00.805 --> 00:15:08.228
+<v Marcus>Keep your auditors happy, double-check QuickBooks before clicking approve, and maybe confirm your broker actually owns the stocks.
+
+00:15:08.228 --> 00:15:27.197
+<v Elena>Today's Daily AI Briefing drew on curated newsletters including The Code, Matt Levine's Money Stuff from Bloomberg Opinion, and Garbage Day, plus Kagi News, licensed under Creative Commons Attribution Non-Commercial, alongside reporting from Reuters, Bloomberg, TechCrunch, the Financial Times, Scientific American, CNBC, Pymnts, and S-E-C filings.
+
+00:15:27.197 --> 00:15:32.970
+<v Marcus>Follow Daily AI Briefing in your podcast app, and we'll see you tomorrow morning.
