@@ -1,0 +1,29 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 3.15,
+      "title": "Intro"
+    },
+    {
+      "startTime": 60.74,
+      "title": "Nscale's Pause, Google's Backlog, and the C-I-A's A-I Desk"
+    },
+    {
+      "startTime": 360.16,
+      "title": "State Portals Under Attack, Silent Mouthing, and A-I-Written Bugs"
+    },
+    {
+      "startTime": 578.73,
+      "title": "Rivian's Voice Cockpit and Australia's Teen Ban Reality Check"
+    },
+    {
+      "startTime": 729.32,
+      "title": "Matt Levine's Money Stuff Corner"
+    },
+    {
+      "startTime": 944.51,
+      "title": "Wrap-Up and Credits"
+    }
+  ]
+}

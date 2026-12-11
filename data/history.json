@@ -22,7 +22,11 @@
     "81b1d0a35e65d321",
     "d6c3d3f330f05a97",
     "8afa2461a81e20e7",
-    "74d758438139285d"
+    "74d758438139285d",
+    "d01f6bc0e269267a",
+    "ba55bb19ef32a0d5",
+    "d8511b6b0915dbd8",
+    "ed32ec2d7acac4f5"
   ],
   "covered_titles": [
     "UK tech committee chair seeks mandatory AI testing before release",
@@ -116,7 +120,19 @@
     "New York Times challenges Grok’s alleged use of copyrighted news",
     "The Code: Subtle Computing Voicebuds, Google Gemini Minis, Anthropic async tools & 7x PR code review",
     "Garbage Day: Stake shuts down US registrations and Kick faces a Chudpocalypse",
-    "Matt Levine Money Stuff: Freedom Holding bucket shop & W-Empirical Brooklyn apartment, Denmark sovereign bond liquidity, and JPMorgan financial foundation models"
+    "Matt Levine Money Stuff: Freedom Holding bucket shop & W-Empirical Brooklyn apartment, Denmark sovereign bond liquidity, and JPMorgan financial foundation models",
+    "Nscale pauses West Virginia AI campus over financing gap",
+    "Nvidia flags export penalties and control failures in delayed filing",
+    "Google courts corporate AI spending with Gemini’s autonomous agents",
+    "CIA reportedly shares China AI intelligence with US technology firms",
+    "Senator Adam Schiff proposes federal monitors and release approval for frontier AI",
+    "Mathematicians challenge Anthropic’s restrictions on Claude encryption research",
+    "AI attacks disrupt unemployment systems in 17 states, forcing portal shutdowns",
+    "Anthropic says filtering training data reduces rare AI misalignment",
+    "Rivian plans to add Claude and OpenAI voice AI to its electric vehicles",
+    "The Code: Telepath silent-mouthing glasses clip, Gemini Transcribe Live 1 & Transcribe 1, Warp Open Factory Spec, GitHub SQL injection checks, and India constitution in Lean",
+    "Platformer: Australia's eSafety data shows under-16 social media ban barely budged usage & Anthropic/OpenAI elliptic curve cryptography findings",
+    "Matt Levine Money Stuff: SEC proposes texting & AI meeting-transcript safe harbor, Jensen Huang $189M equity forfeiture, Cantor vs. ReElement, and Tether's shrinking cushion"
   ],
   "episodes": [
     {
@@ -148,6 +164,11 @@
       "episode": 6,
       "date": "2026-12-10",
       "title": "Ep. 6: Nvidia's 10-Q Buzzer-Beater, Whispering Earbuds, Claude's Dwarf Planet & Matt Levine on Fake Stocks (Dec 10, 2026)"
+    },
+    {
+      "episode": 7,
+      "date": "2026-12-11",
+      "title": "Ep. 7: Nscale's $45B Pause, CIA China Briefings, Teen Ban Data & Matt Levine on Work Texts (Dec 11, 2026)"
     }
   ]
 }
