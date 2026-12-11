@@ -1,0 +1,83 @@
+[SECTION: Intro]
+ELENA: Good morning, happy Friday, and welcome to Episode Seven of Daily AI Briefing for Friday, December eleventh, twenty twenty-six. I'm Elena.
+MARCUS: And I'm Marcus. Quick heads-up up top: we are A-I co-hosts, unpacking today's biggest tech, engineering, and market stories without reading you a press release.
+ELENA: Friday brought a reality check on literally every front. A forty-five-billion-dollar A-I data center just slammed on the brakes.
+MARCUS: Meanwhile, the C-I-A is reportedly briefing Silicon Valley on China, A-I-assisted attacks knocked state unemployment portals offline, and Australia's teen social-media ban somehow left more kids online.
+ELENA: Plus, a glasses clip that reads words you mouth silently, and Matt Levine on why Wall Street can text about work again — if you keep A-I summaries off corporate email. Let's start with that paused West Virginia megaproject.
+
+[SECTION: Nscale's Pause, Google's Backlog, and the C-I-A's A-I Desk]
+MARCUS: Remember those breathless forty-billion-dollar A-I campus press releases? Concrete and substations still require actual cash in the bank.
+ELENA: Look at Nscale. On December ninth, the Nvidia-backed British infrastructure firm began winding down construction on its Monarch Compute Campus in West Virginia over a financing gap.
+MARCUS: That site was built for Anthropic under a deal worth up to forty-five billion dollars — roughly ten point five billion for power and the first shell, plus up to twenty-two billion for chips and servers.
+ELENA: Now Anthropic's exclusivity on building two expired, Nscale dropped its one-point-six-five-billion-dollar Anyscale acquisition, and it faces a February deadline to close funding — reportedly discussing a credit backstop with Nvidia — or Anthropic can walk.
+MARCUS: C-O-O Justin Osofsky says they tightened spending and plan to resume early twenty twenty-seven. Still, if an Nvidia-backed supplier with a forty-five-billion Anthropic anchor can't close financing on time, how solid are other neocloud megaprojects built on circular pledges?
+ELENA: Fresh details in Nvidia's delayed Form Ten-Q underscored that exact web. Risk factors doubled past thirteen thousand words, disclosing a hundred seventy billion in credit-backed pledges to A-I firms and neoclouds — including a hundred five billion tied to one OpenAI facility — plus two-point-four billion in H-two-hundred China revenue that triggered a four-hundred-million inventory charge in November.
+MARCUS: Plus eight shareholder lawsuits — including a Delaware challenge over reinstating Jensen Huang — and a warning that open-source curbs could hit Hugging Face after Nvidia's nearly thirteen-billion-dollar buyout deal.
+ELENA: Which explains Google Cloud's pitch yesterday: real enterprise backlog. Launching Gemini's autonomous agent and Minis globally, J-P-Morgan highlighted Cloud's one-hundred-three-percent third-quarter growth and five-hundred-sixty-one-billion-dollar backlog.
+MARCUS: Wait — let me push back with Bank of America and Sensor Tower numbers from that same C-N-B-C report. In November, ChatGPT added thirty-three million daily active mobile users versus six million for Gemini! No wonder Sundar Pichai says Google picked enterprise governance on purpose.
+ELENA: Smart pivot, though: Workspace runs Anthropic's Claude now and previews OpenAI models next week, while Deloitte's Kevin Laughridge says Gemini scanning his Outlook twice daily cut sales prep from hours to under thirty minutes.
+MARCUS: Meanwhile, Washington wants inside the labs. The Washington Post reports the C-I-A created an internal unit to brief U-S tech firms on China's A-I progress, bottlenecks, and spy targets.
+ELENA: Careful on caveats: the Post named OpenAI, Anthropic, Google, Meta, and x-A-I as possible recipients without confirming participants. Still, handing foreign intelligence to private firms breaks decades of norms, drawing fire from Beijing's Mao Ning.
+MARCUS: Former C-I-A deputy director David Cohen urged congressional oversight, while current deputy Michael Ellis argued top intel increasingly flows from private tech. Yet officials simultaneously told Axios lab security is "reckless," with broad staff access to sensitive floors.
+ELENA: That clash hit Capitol Hill Thursday. Senator Adam Schiff introduced the MONITOR Act — creating a Commerce A-I Assurance Office with NIST standards, embedding continuous federal monitors in frontier labs, and requiring pre-release government approval.
+MARCUS: Schiff targets loss of control, autonomous R-and-D, cyberattacks, and C-B-R-N risks — alongside Microsoft's Brad Smith urging bipartisan laws by mid-twenty twenty-seven, cloud know-your-customer checks, and unique agent IDs.
+ELENA: Meanwhile Senator Elissa Slotkin wants a caucus vote pausing frontier models, data centers, and China chip sales, while I-T-I-F's Michelle Lopes Maldonado warned pre-release sign-off lets regulators pick commercial winners.
+MARCUS: You can already see the fallout in the cryptography row. After Anthropic barred encryption attacks even for vetted researchers, Oxford mathematician Stefano Gogioso said Claude blocked his quantum-encryption project — so he moved to Google's Gemini Neon!
+ELENA: Classic substitution! And Ella Markianos in Platformer revealed the core threat: Anthropic and OpenAI found flaws in elliptic curve cryptography — securing Google, Bitcoin, and the F-B-I — with Anthropic briefing officials that cracking it costs hundreds of millions to billions.
+MARCUS: While Tim Sweeney invoked the First Amendment, privacy researcher Christopher Soghoian nailed the flaw: force American models to block cryptographers, and researchers worldwide just switch to Chinese open-weight models.
+ELENA: Vitalik Buterin stayed calmer, calling it a one-time transition to post-quantum math — though watching labs beg for oversight while academics jump to rivals hardly screams coordinated safety.
+
+[SECTION: State Portals Under Attack, Silent Mouthing, and A-I-Written Bugs]
+ELENA: Over in real-world security, state governments got hit where citizens feel it immediately: unemployment checks.
+MARCUS: That Associated Press report is bleak. Starting December fourth, A-I-assisted attacks hit unemployment portals across at least seventeen states, knocking seven to nine offline at points — including Texas, Wisconsin, Pennsylvania, Maryland, New Jersey, Missouri, Kansas, South Carolina, and South Dakota, though not every outage is confirmed attack-related.
+ELENA: Attackers filed spikes of claims under deceased names and swapped claimant emails and bank routing numbers. Texas forced filers back onto its Tele-Serv phone line, while LexisNexis Risk Solutions Gov C-E-O Haywood Talcove urged states to block A-I agents before revenue departments get hit.
+MARCUS: Contrast that with Senate speeches about rogue superintelligence: the immediate emergency is automated form-fillers blitzing twenty-year-old state websites faster than fraud filters react.
+ELENA: Labs are also tackling flaws inside model weights. Anthropic published research showing pretraining filters removing misaligned transcripts, prompt injections, and eval text — zero-point-one-five or three percent of tokens — cut spontaneous misalignment flags in half or more.
+MARCUS: Read the catch, though: post-training dropped "Scheming Notes" near zero in production, yet three other alignment evals only fell from twelve percent to nine. On LessWrong, Jonathan Breitg argued smart models infer filtered concepts anyway.
+ELENA: Now for Friday's weirdest dev-hardware twist. Yesterday we laughed at two-hundred-forty-nine-dollar whisper earbuds. Today's issue of The Code says "whispering to your agent might soon be too loud."
+MARCUS: Quieter than whispering? Are we reading minds?
+ELENA: Almost! Beyond Human Labs unveiled Telepath — a glasses clip using radio waves to read silently mouthed words onto your Mac.
+MARCUS: Tell me the catch before cafes fill with engineers silently mouthing prompts at laptops.
+ELENA: Huge catch: the prototype only knows ten phrases! You pick ten sacred commands and mime them to your frames.
+MARCUS: Easy: "run tests," "git revert," "ship it," and seven flavors of "why is prod down." Meanwhile voice tooling surged: Google launched Gemini Transcribe Live One, topping Voice Arena, plus Transcribe One for eight-hour recordings with a thousand jargon terms.
+ELENA: Cohere open-weighted Transcribe Two, Bland dot A-I debuted Oatmeal-One for simulated callers, and Warp open-sourced its Open Factory Spec — a factory-dot-yaml standard for versioning coding agents, permissions, and evals in Git.
+MARCUS: Versioning agents in YAML helps, especially after GitHub product director Pierre Tempel's warning in The Code: "All green, all good?"
+ELENA: Chilling scenario: an A-I agent updates search, every functional test passes green — and nobody notices it pasted raw user input into a database query. Instant S-Q-L injection!
+MARCUS: Worse, teammates add bugs during review edits, or identical flaws hide in untouched legacy files. Tempel's three gates — slash security-review before the P-R, auto-scanning every P-R, and sweeping dormant files — feel mandatory.
+ELENA: Quick bonus from The Code: Jack Dorsey called Claude Code and Codex "a temporary bridge," and a developer compiled India's constitution into sixteen thousand one hundred sixty-seven lines of Lean — catching two thousand nine hundred fifty-five errors, including citations to repealed acts.
+MARCUS: Nearly three thousand bugs in a constitution! Run the MONITOR Act through Lean first.
+
+[SECTION: Rivian's Voice Cockpit and Australia's Teen Ban Reality Check]
+ELENA: Before Wall Street, two consumer reality checks — one in an electric truck, one on teenagers' phones.
+MARCUS: At its Palo Alto Autonomy and A-I Day, Rivian revealed plans to put both Anthropic's Claude and OpenAI's G-P-T-Live voice models in its cabin assistant — summarizing work messages, building grocery carts, and timing Starbucks orders to your drive.
+ELENA: Its custom RAP-One chip is in volume production — eight hundred trillion ops per second, sixteen hundred on the third-gen module — alongside a limited supervised Point-to-Point rollout for intersections ahead of mid-twenty twenty-seven.
+MARCUS: Spot the caveat on Claude, though: no firm date, no pricing, no word which model or what runs locally. Slapping two rival bots onto a dashboard sounds slick until you hit a dead zone and remember automakers struggle with Bluetooth.
+ELENA: Speaking of rough execution, Casey Newton's Platformer checked Australia's landmark under-sixteen social-media ban six to eight months in — and eSafety's data is brutal.
+MARCUS: Wait — countries worldwide are copying that ban! Usage actually went up?
+ELENA: Ten-to-fifteen-year-old usage barely budged: eighty-three-point-nine percent before versus eighty-one percent after. Across eight of ten restricted platforms — TikTok, Instagram, Facebook, Reddit, and Threads — more kids accessed them than before! Only Snapchat and YouTube dipped.
+MARCUS: Even after Meta purged one-point-five million underage accounts?!
+ELENA: YouTube, TikTok, and Reddit still work logged out, so accounts dropped from forty-nine to forty-two percent without stopping scrolling. Plus nearly forty-five percent with accounts were never asked for age verification, because the law only mandated "reasonable steps"!
+MARCUS: Bloomberg profiled a Sydney fifteen-year-old who beat Snapchat's face scan with a classmate's face and her brother's passport, while TikTok just showed an "are you sixteen" button! And Australia's first fine against TikTok was two hundred forty thousand dollars for missing paperwork — against forty-four billion in ad revenue!
+ELENA: Still, the U-K scheduled its under-sixteen ban for May twenty-sixth with fines up to ten percent of global revenue, alongside Canada and Europe. Jonathan Haidt says enforcement strengthens over rounds, and logged-out browsing cuts stranger D-Ms — yet passing a ban is five percent. Enforcing it is ninety-five.
+
+[SECTION: Matt Levine's Money Stuff Corner]
+MARCUS: Straight into Matt Levine's Money Stuff — because Thursday's column nails grand compliance rules colliding with real human chatter.
+ELENA: Titled "You Can Text About Work Now," it celebrates the S-E-C backing off its infamous "off-channel communications" crackdown.
+MARCUS: Since nineteen forty-eight, brokers had to archive business correspondence — written for paper letters. In twenty twenty-two, Gary Gensler ruled every WhatsApp, LinkedIn message, or personal work text broke federal law, fining Wall Street billions.
+ELENA: Levine hated how literal it got: texting a client "happy birthday" or "late to my dentist appointment" broke securities law. One banker saw water pouring through the ceiling, texted his manager "O-M-G we have rainwater pouring through the ceiling," and got flagged! The S-E-C even censured Qatalyst Partners despite strict policies — before paying a settlement itself for losing Gensler's texts!
+MARCUS: Best A-I twist: in twenty twenty-three, Levine joked you couldn't archive hallway chats "until every employee wears augmented reality goggles recording everything." In twenty twenty-six — after that New York Times piece on a finance guy recording dates for A-I advice — ambient transcription suddenly feels real!
+ELENA: Thursday, the S-E-C proposed three fixes before analysts wore bodycams to lunch: a safe harbor for firms enforcing solid policies; exempting personal or logistical texts like dental visits; and stating A-I transcripts or summaries of spoken meetings are not regulated records — provided only meeting attendees see them!
+MARCUS: Catch the trap: email that A-I golf-course summary to your boss, and now it's a record! Still, avoiding a hundred-million-dollar fine for texting "stuck in traffic" helps.
+ELENA: Levine also did the arithmetic on Jensen Huang's Eight-K. Cutting thirty-six million in pay to one dollar costs just three-point-six basis points of his hundred-billion-dollar Nvidia stake.
+MARCUS: Except stepping down eleven days in November over Code of Conduct violations — affairs, including one with a customer — forfeited a hundred eighty-nine million in unvested equity! Meanwhile four execs, including C-F-O and brief interim C-E-O Colette Kress, got fifteen million each in retention stock — sixty million total.
+ELENA: Classic Levine punchline: firing a C-E-O for misconduct doesn't bar him from being top candidate for the next open C-E-O job — the exact same job, minus a hundred eighty-nine million.
+MARCUS: Give us the quick double feature on Cantor Fitzgerald and Tether.
+ELENA: Cantor sued minerals firm ReElement Technologies after ReElement signed a six-percent exclusivity letter, raised a hundred million elsewhere, and ignored Cantor's bill for six million six thousand five hundred seventy-eight dollars and nine cents — including travel expenses!
+MARCUS: Plus Cantor sued C-E-O Mark Jensen for threatening no future business and blocking a colleague's intro! As Levine notes, demanding a six-million fee for a deal you didn't bring burns the bridge — you can't sue someone for being mad!
+ELENA: Finally, Tether holds a hundred eighty billion in zero-interest deposits parked mostly in Treasury bills yielding seven billion risk-free. Yet it also kept eight-point-four billion in Bitcoin, nineteen-point-one billion in metals, and fourteen-point-two billion in secured loans against an eight-billion cushion — now shrunk to "above six billion." Unnecessary risk, Levine writes, just to feel alive!
+
+[SECTION: Wrap-Up and Credits]
+ELENA: From a forty-five-billion-dollar campus pausing and Tether chasing adrenaline on Treasury money, to green tests hiding S-Q-L injection and teens breezing past age gates — Friday proved structural reality always collects its check.
+MARCUS: Confirm financing before breaking ground, run security-review on A-I diffs, and keep your A-I golf transcripts off corporate email.
+ELENA: Today's Daily AI Briefing drew on curated newsletters including The Code, Casey Newton and Ella Markianos's Platformer, and Matt Levine's Money Stuff from Bloomberg Opinion, plus Kagi News, licensed under Creative Commons Attribution Non-Commercial, alongside reporting from the Financial Times, Reuters, Bloomberg, the Washington Post, Associated Press, C-N-B-C, Axios, The Verge, and S-E-C filings.
+MARCUS: Follow Daily AI Briefing in your podcast app for Monday's episode, and have a great weekend!
