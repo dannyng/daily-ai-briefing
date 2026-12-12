@@ -26,7 +26,10 @@
     "d01f6bc0e269267a",
     "ba55bb19ef32a0d5",
     "d8511b6b0915dbd8",
-    "ed32ec2d7acac4f5"
+    "ed32ec2d7acac4f5",
+    "7b2fb20d6e5741d3",
+    "b930dd5409b7c6d9",
+    "8870efe33e84687e"
   ],
   "covered_titles": [
     "UK tech committee chair seeks mandatory AI testing before release",
@@ -132,7 +135,22 @@
     "Rivian plans to add Claude and OpenAI voice AI to its electric vehicles",
     "The Code: Telepath silent-mouthing glasses clip, Gemini Transcribe Live 1 & Transcribe 1, Warp Open Factory Spec, GitHub SQL injection checks, and India constitution in Lean",
     "Platformer: Australia's eSafety data shows under-16 social media ban barely budged usage & Anthropic/OpenAI elliptic curve cryptography findings",
-    "Matt Levine Money Stuff: SEC proposes texting & AI meeting-transcript safe harbor, Jensen Huang $189M equity forfeiture, Cantor vs. ReElement, and Tether's shrinking cushion"
+    "Matt Levine Money Stuff: SEC proposes texting & AI meeting-transcript safe harbor, Jensen Huang $189M equity forfeiture, Cantor vs. ReElement, and Tether's shrinking cushion",
+    "Virginia governor proposes AI emergency controls, wage and pricing bans",
+    "Anthropic opens Claude Duet work agent in 153 markets, removes waitlist",
+    "OpenAI and Anthropic pledge $200 million to San Francisco housing fund",
+    "Microsoft and JPMorgan warn Congress AI attacks threaten infrastructure",
+    "Nvidia shifts overseas AI chip sales to leased systems with tracking",
+    "Anthropic restricts Claude cryptography use as model capabilities expand",
+    "Anthropic raises AI self-training risk rating to “uncertain,” delays next model",
+    "Nscale pause threatens Anthropic computing capacity as Musk warns of AI debt crisis",
+    "AI infrastructure financing fears drive global technology selloff",
+    "Labor Department opens criminal probe into AI-linked benefit attacks",
+    "Macron urges Europe to back Mistral AI for military systems",
+    "Apple adds seven third-party AI chatbots to HomeView smart display",
+    "Pointer #776: Analytics Agent Bench (32% to 83% via past SQL), DuckDB Star Trek Enterprise queries with Claude, tiann/iDroid, and engineering team lessons",
+    "Garbage Day: Kai Cenat multi-year Amazon deal across Twitch, Prime Video, Wondery, and MGM Studios",
+    "Matt Levine Money Stuff Podcast ('Lunch With Levine'): Money Stuff Is Linear-ish arrival-time drift and the Avid Bioservices convertible bond de-legending oopsie"
   ],
   "episodes": [
     {
@@ -169,6 +187,11 @@
       "episode": 7,
       "date": "2026-12-11",
       "title": "Ep. 7: Nscale's $45B Pause, CIA China Briefings, Teen Ban Data & Matt Levine on Work Texts (Dec 11, 2026)"
+    },
+    {
+      "episode": 8,
+      "date": "2026-12-12",
+      "title": "Ep. 8: Model 7's Hidden Edits, Rubin Chip Rentals, SQL Rules & Matt Levine on Bond Typos (Dec 12, 2026)"
     }
   ]
 }
