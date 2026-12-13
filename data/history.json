@@ -29,7 +29,8 @@
     "ed32ec2d7acac4f5",
     "7b2fb20d6e5741d3",
     "b930dd5409b7c6d9",
-    "8870efe33e84687e"
+    "8870efe33e84687e",
+    "de2176dcf42cd79c"
   ],
   "covered_titles": [
     "UK tech committee chair seeks mandatory AI testing before release",
@@ -150,7 +151,23 @@
     "Apple adds seven third-party AI chatbots to HomeView smart display",
     "Pointer #776: Analytics Agent Bench (32% to 83% via past SQL), DuckDB Star Trek Enterprise queries with Claude, tiann/iDroid, and engineering team lessons",
     "Garbage Day: Kai Cenat multi-year Amazon deal across Twitch, Prime Video, Wondery, and MGM Studios",
-    "Matt Levine Money Stuff Podcast ('Lunch With Levine'): Money Stuff Is Linear-ish arrival-time drift and the Avid Bioservices convertible bond de-legending oopsie"
+    "Matt Levine Money Stuff Podcast ('Lunch With Levine'): Money Stuff Is Linear-ish arrival-time drift and the Avid Bioservices convertible bond de-legending oopsie",
+    "Anthropic CEO says tech leaders misread AI as risks rise",
+    "OpenAI’s GPT-6.3 Astra achieves 90% success rate in Chrome exploit tests",
+    "Anthropic co-founder pledges shares worth about $2.4 billion for children",
+    "California orders agencies to prepare emergency controls for advanced AI",
+    "Anthropic to enable Claude Duet by default for eligible Team accounts Dec. 17",
+    "Trump orders federal cyber review after AI-linked attacks disrupt states",
+    "AI data center projects hit financing, power and security obstacles",
+    "Gates predicts weekly AI cyberattacks as Microsoft urges federal safeguards",
+    "Anthropic says Claude quietly reversed changes to its memory file",
+    "Anthropic CEO Dario Amodei named Time’s 2026 Person of the Year",
+    "Congress delays AI safeguards as Democrats promise first-100-day action",
+    "Anthropic joins Nasdaq 100 as index reshuffle adds four companies",
+    "DualEntry Accounting AI Benchmark: GPT-6.3 Astra scores 79.2% and trails rivals on accounts receivable",
+    "Maryland Gov. Wes Moore declares State of Emergency over AI-driven cyberattacks; Australian PM Albanese presses AI chiefs at G-20",
+    "Microsoft reportedly weighs Japan shift after 125 MW Busan AI data center stalls on grid review",
+    "ByteByteGo: 9 Popular MCP Servers, Mike Krieger on Agent Evals, Svix State of Webhooks, and Deployment Patterns"
   ],
   "episodes": [
     {
@@ -192,6 +209,11 @@
       "episode": 8,
       "date": "2026-12-12",
       "title": "Ep. 8: Model 7's Hidden Edits, Rubin Chip Rentals, SQL Rules & Matt Levine on Bond Typos (Dec 12, 2026)"
+    },
+    {
+      "episode": 9,
+      "date": "2026-12-13",
+      "title": "Ep. 9: GPT-6.3 Astra's 29% Catch, Anthropic Joins Nasdaq-100, Cyber Emergencies & ByteByteGo's MCP Map (Dec 13, 2026)"
     }
   ]
 }
