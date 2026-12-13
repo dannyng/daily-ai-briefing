@@ -72,7 +72,7 @@ def parse_kite_clusters(clusters: list[dict], category_name: str, seen_titles: s
         if not title or title.lower() in seen_titles:
             continue
         outlets = list(dict.fromkeys(
-            a.get("domain", "") for a in cl.get("articles", []) if a.get("domain")
+            a.get("domain", "") for a in (cl.get("articles") or []) if isinstance(a, dict) and a.get("domain")
         ))
         if len(outlets) < 2 or not cl.get("short_summary"):
             continue
@@ -81,10 +81,10 @@ def parse_kite_clusters(clusters: list[dict], category_name: str, seen_titles: s
             "category": cl.get("category") or category_name,
             "title": title,
             "summary": cl.get("short_summary", ""),
-            "talking_points": cl.get("talking_points", [])[:5],
-            "perspectives": [p.get("text", "") for p in cl.get("perspectives", [])[:3]],
+            "talking_points": (cl.get("talking_points") or [])[:5],
+            "perspectives": [p.get("text", "") for p in (cl.get("perspectives") or [])[:3] if isinstance(p, dict)],
             "outlets": outlets[:8],
-            "links": [a.get("link", "") for a in cl.get("articles", [])[:3] if a.get("link")],
+            "links": [a.get("link", "") for a in (cl.get("articles") or [])[:3] if isinstance(a, dict) and a.get("link")],
         })
     return stories
 

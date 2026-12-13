@@ -1,0 +1,29 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 3.15,
+      "title": "Intro"
+    },
+    {
+      "startTime": 69.49,
+      "title": "G-P-T Six Point Three Astra's Comeback and Its Twenty-Nine Percent Catch"
+    },
+    {
+      "startTime": 281.04,
+      "title": "Anthropic Enters the Nasdaq One Hundred as CoreWeave Exits"
+    },
+    {
+      "startTime": 551.38,
+      "title": "Cyber Emergencies From Annapolis to Canberra"
+    },
+    {
+      "startTime": 745.18,
+      "title": "ByteByteGo's M-C-P Playbook, Agent Evals, and Webhook Reality"
+    },
+    {
+      "startTime": 886.5,
+      "title": "Wrap-Up and Credits"
+    }
+  ]
+}
