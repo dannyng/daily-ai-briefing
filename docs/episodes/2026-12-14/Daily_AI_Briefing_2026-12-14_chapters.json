@@ -1,0 +1,29 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 3.15,
+      "title": "Intro"
+    },
+    {
+      "startTime": 64.17,
+      "title": "Monday's Cloud Hangover and Meta's WhatsApp Lockout"
+    },
+    {
+      "startTime": 268.26,
+      "title": "Dario Amodei's Speed Limit and the Cryptographers' Open Letter"
+    },
+    {
+      "startTime": 502.74,
+      "title": "OpenAI's Math Proofs, the Copyright Battle, and Holiday AI Traps"
+    },
+    {
+      "startTime": 724.36,
+      "title": "ARTEX Ransomware and Why 'Multiplier' Engineers Matter"
+    },
+    {
+      "startTime": 925.24,
+      "title": "Wrap-Up and Credits"
+    }
+  ]
+}

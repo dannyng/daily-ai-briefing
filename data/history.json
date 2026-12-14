@@ -30,7 +30,9 @@
     "7b2fb20d6e5741d3",
     "b930dd5409b7c6d9",
     "8870efe33e84687e",
-    "de2176dcf42cd79c"
+    "de2176dcf42cd79c",
+    "479daa61dde83380",
+    "ffae16cf3082ab66"
   ],
   "covered_titles": [
     "UK tech committee chair seeks mandatory AI testing before release",
@@ -167,7 +169,21 @@
     "DualEntry Accounting AI Benchmark: GPT-6.3 Astra scores 79.2% and trails rivals on accounts receivable",
     "Maryland Gov. Wes Moore declares State of Emergency over AI-driven cyberattacks; Australian PM Albanese presses AI chiefs at G-20",
     "Microsoft reportedly weighs Japan shift after 125 MW Busan AI data center stalls on grid review",
-    "ByteByteGo: 9 Popular MCP Servers, Mike Krieger on Agent Evals, Svix State of Webhooks, and Deployment Patterns"
+    "ByteByteGo: 9 Popular MCP Servers, Mike Krieger on Agent Evals, Svix State of Webhooks, and Deployment Patterns",
+    "Cryptographers urge AI labs to lift encryption research restrictions",
+    "Nasdaq confirms Anthropic’s December 21 Nasdaq 100 entry",
+    "AI agents use ARTEX to accelerate attacks on vulnerable servers",
+    "US-China AI safety talks stall as chip curbs strain cooperation",
+    "Anthropic tests unified Claude desktop interface and adds coding learning mode",
+    "Congress gives Trump power to appoint US copyright chief",
+    "AI cryptography findings spur Bitcoin security push, but no breach found",
+    "Vance urges US CEOs to share AI productivity gains with workers",
+    "Perplexity brings GPT-6.3 Astra to Max users, cites research score",
+    "AI toys fail safety tests as holiday shoppers face scam risks",
+    "OpenAI releases proofs for a dozen long-standing math problems",
+    "The Code: How top devs stop agents from guessing with a shared semantic layer",
+    "The Code: Azure storage outage grounds IndiGo flights, Meta cuts Instinct off WhatsApp, multiplier engineers, context-mode & $15K agent crypto grant",
+    "Dario Amodei on 60 Minutes: AI circuit breaker, 20-30% R&D speedup, and 7-week NSA encryption delay"
   ],
   "episodes": [
     {
@@ -214,6 +230,11 @@
       "episode": 9,
       "date": "2026-12-13",
       "title": "Ep. 9: GPT-6.3 Astra's 29% Catch, Anthropic Joins Nasdaq-100, Cyber Emergencies & ByteByteGo's MCP Map (Dec 13, 2026)"
+    },
+    {
+      "episode": 10,
+      "date": "2026-12-14",
+      "title": "Ep. 10: Azure & Meta's Monday Meltdown, Amodei's Speed Limit, 200 Cryptographers Revolt & OpenAI's Math Claims (Dec 14, 2026)"
     }
   ]
 }
