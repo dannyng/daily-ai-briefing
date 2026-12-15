@@ -1,0 +1,29 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 3.15,
+      "title": "Intro"
+    },
+    {
+      "startTime": 67.73,
+      "title": "OpenAI Skydive, Research Intelligence, and the Lab Safety Split"
+    },
+    {
+      "startTime": 293.69,
+      "title": "G-20 Cyber Alarms, Speed-of-Light Chip Pings, and Robot Safety Badges"
+    },
+    {
+      "startTime": 505.51,
+      "title": "AI Slop Charts, Fortnite Fury, and Twenty-Pound Chicken Wing Bots"
+    },
+    {
+      "startTime": 647.18,
+      "title": "Matt Levine's Money Stuff Corner \u2014 Nvidia Rentals, Rocket Money, and Dario's Horse"
+    },
+    {
+      "startTime": 873.95,
+      "title": "Wrap-Up and Credits"
+    }
+  ]
+}
