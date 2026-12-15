@@ -32,7 +32,10 @@
     "8870efe33e84687e",
     "de2176dcf42cd79c",
     "479daa61dde83380",
-    "ffae16cf3082ab66"
+    "ffae16cf3082ab66",
+    "17e9710aafdb50b2",
+    "3ced31e092417e2a",
+    "43ce11420ef8a901"
   ],
   "covered_titles": [
     "UK tech committee chair seeks mandatory AI testing before release",
@@ -183,7 +186,21 @@
     "OpenAI releases proofs for a dozen long-standing math problems",
     "The Code: How top devs stop agents from guessing with a shared semantic layer",
     "The Code: Azure storage outage grounds IndiGo flights, Meta cuts Instinct off WhatsApp, multiplier engineers, context-mode & $15K agent crypto grant",
-    "Dario Amodei on 60 Minutes: AI circuit breaker, 20-30% R&D speedup, and 7-week NSA encryption delay"
+    "Dario Amodei on 60 Minutes: AI circuit breaker, 20-30% R&D speedup, and 7-week NSA encryption delay",
+    "Australia urges AI firms to curb cyberattacks as G20 leaders meet",
+    "Anthropic survey finds safer AI is top request among 490,000 users",
+    "LG Electronics secures first UL safety certification for industrial robot AI",
+    "AI models show sharply different responses to planted hacking games",
+    "Meta benchmark finds AI agents rarely match experts in model development",
+    "US lawmakers’ chip-tracking bill stalls as China seeks Nvidia access",
+    "AI shopping agents reshape holiday retail as fraud losses climb",
+    "Anthropic shares slide as $36 billion lockup expiry nears",
+    "OpenAI launches Skydive voice-and-video Mac control with GPT-6.1 Terra",
+    "OpenAI rules out full recursive self-improvement, renames RSI team Research Intelligence",
+    "Sen. Josh Hawley introduces No AI Chips to China Act",
+    "Garbage Day: 9 of top 10 iTunes Christian songs are AI-generated, Fortnite players petition against Tim Sweeney, Bluesky flat growth, Kai Cenat MCU stream",
+    "ByteByteGo: Mike Krieger on writing AI agent evals",
+    "Matt Levine Money Stuff: Nvidia Will Rent Some Chips, Rocket Money $27.5M FTC settlement, GameStop 600M-share offering for eBay, and Dario Amodei's horse Calypso"
   ],
   "episodes": [
     {
@@ -235,6 +252,11 @@
       "episode": 10,
       "date": "2026-12-14",
       "title": "Ep. 10: Azure & Meta's Monday Meltdown, Amodei's Speed Limit, 200 Cryptographers Revolt & OpenAI's Math Claims (Dec 14, 2026)"
+    },
+    {
+      "episode": 11,
+      "date": "2026-12-15",
+      "title": "Ep. 11: OpenAI's Skydive Mac Takeover, G-20 Cyber Alarms, Hacking Bots Play Tetris & Matt Levine on Nvidia Rentals (Dec 15, 2026)"
     }
   ]
 }
