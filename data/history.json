@@ -35,7 +35,11 @@
     "ffae16cf3082ab66",
     "17e9710aafdb50b2",
     "3ced31e092417e2a",
-    "43ce11420ef8a901"
+    "43ce11420ef8a901",
+    "27527b4cee075a28",
+    "b366960ecf4d5ea5",
+    "e85dbd8a77393328",
+    "333281a9af7a06d7"
   ],
   "covered_titles": [
     "UK tech committee chair seeks mandatory AI testing before release",
@@ -200,7 +204,30 @@
     "Sen. Josh Hawley introduces No AI Chips to China Act",
     "Garbage Day: 9 of top 10 iTunes Christian songs are AI-generated, Fortnite players petition against Tim Sweeney, Bluesky flat growth, Kai Cenat MCU stream",
     "ByteByteGo: Mike Krieger on writing AI agent evals",
-    "Matt Levine Money Stuff: Nvidia Will Rent Some Chips, Rocket Money $27.5M FTC settlement, GameStop 600M-share offering for eBay, and Dario Amodei's horse Calypso"
+    "Matt Levine Money Stuff: Nvidia Will Rent Some Chips, Rocket Money $27.5M FTC settlement, GameStop 600M-share offering for eBay, and Dario Amodei's horse Calypso",
+    "Nvidia suspends shipments of export-compliant AI chips to China amid US scrutiny",
+    "Perplexity reaches $35 billion valuation in Nvidia-backed funding round",
+    "Perplexity deepens Nvidia partnership as enterprise agents expand",
+    "Anthropic shares rise as 303 million shares unlock before Nasdaq-100 entry",
+    "Anthropic says its 43,000 AI agents outnumber staff 8 to 1",
+    "Oracle reports 38% revenue growth, says AI expansion is funded through 2030, excluding debt refinancing",
+    "France backs half of €229 million Mistral AI computing loan",
+    "Platformer: Casey Newton tests OpenAI Skydive vs Google consumer Gemini Agent",
+    "Google deploys consumer AI agent to billion-user Gemini base",
+    "UK CMA orders Meta to keep WhatsApp open to rival AI agents",
+    "Anthropic adds Claude phone widgets with metered AI requests",
+    "Anthropic details usage limits for Claude's AI phone widgets",
+    "Anthropic makes Salesforce integration generally available across Claude business plans",
+    "DeepSeek V4.1-Flash-1214 beats Claude Sonnet 5.5 and discloses Nvidia and Huawei Ascend 950DT joint training",
+    "The Code: Claude Code /eval-builder, Sean Goedecke on bug-free code, and 16GB bare-metal USB 9B model",
+    "Pointer #777: Matteo Vaccari Tests As Data",
+    "G20 declaration leaves AI rules to nations as Trump rejects global oversight",
+    "AI-assisted hackers disrupt state services, breach government systems",
+    "Anthropic urges 2027 laws requiring independent AI safety evaluators",
+    "David Sacks accuses Anthropic of hypocrisy over IPO S-1 recursive self-improvement vs 60 Minutes",
+    "AI interpretability startup Goodfire raises $200 million at a $2.1 billion valuation",
+    "Bloomberg: Roblox Build spawns 1M games in a day while 23% of new public games get zero visits",
+    "Matt Levine Money Stuff: Jane Street $461M options order flow, Regret Economy, AI Re-equitization ($3.7T), Chip BNPL (Amazon 364-day / Meta 90-day GPU terms), and Bouncemarket"
   ],
   "episodes": [
     {
@@ -257,6 +284,11 @@
       "episode": 11,
       "date": "2026-12-15",
       "title": "Ep. 11: OpenAI's Skydive Mac Takeover, G-20 Cyber Alarms, Hacking Bots Play Tetris & Matt Levine on Nvidia Rentals (Dec 15, 2026)"
+    },
+    {
+      "episode": 12,
+      "date": "2026-12-16",
+      "title": "Ep. 12: Nvidia's $35B China Cutoff, Anthropic's 43,000 Agents, Roblox's 1M-Game Day & Matt Levine on Chip BNPL (Dec 16, 2026)"
     }
   ]
 }
