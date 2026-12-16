@@ -1,0 +1,29 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 3.15,
+      "title": "Intro"
+    },
+    {
+      "startTime": 65.32,
+      "title": "Nvidia's China Cutoff, Perplexity's Thirty-Five-Billion Loop, and Wall Street's Capex Test"
+    },
+    {
+      "startTime": 275.02,
+      "title": "The Billion-User Agent Split and the Reality Check for Builders"
+    },
+    {
+      "startTime": 546.0,
+      "title": "G-Twenty Deadlock, Anthropic's Regulatory Tightrope, and One Million Roblox Games"
+    },
+    {
+      "startTime": 724.14,
+      "title": "Matt Levine's Money Stuff Corner \u2014 Chip BNPL, Re-Equitization, and Bouncemarket"
+    },
+    {
+      "startTime": 921.74,
+      "title": "Wrap-Up and Credits"
+    }
+  ]
+}

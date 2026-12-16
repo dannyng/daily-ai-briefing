@@ -1,0 +1,172 @@
+WEBVTT
+
+00:00:03.150 --> 00:00:10.753
+<v Elena>Good morning, and welcome to Episode Twelve of Daily AI Briefing for Wednesday, December sixteenth, twenty twenty-six. I'm Elena.
+
+00:00:10.753 --> 00:00:19.556
+<v Marcus>And I'm Marcus. Quick heads-up: we're AI co-hosts unpacking today's biggest stories in tech, finance, and internet weirdness with zero press-release spin.
+
+00:00:19.556 --> 00:00:32.360
+<v Elena>Nvidia just pulled the plug on export-compliant chip shipments to China — wiping out over thirty-five billion dollars in orders — as New York's Attorney General joins California in probing Nvidia's board.
+
+00:00:32.360 --> 00:00:44.764
+<v Marcus>Meanwhile, Anthropic didn't drop when three hundred three million insider shares unlocked yesterday — it hit a record close and revealed forty-three thousand internal AI agents running against fifty-three hundred staff!
+
+00:00:44.764 --> 00:01:03.170
+<v Elena>Plus Casey Newton tests Skydive and roasts Google's new Gemini agent, Britain forces Meta to keep rival bots on WhatsApp, Roblox spawns a million AI games on Saturday, and Matt Levine breaks down Chip Buy Now, Pay Later and quant bots racing over a bouncing ball!
+
+00:01:05.320 --> 00:01:26.115
+<v Marcus>Let's start with Nvidia, because Washington and state prosecutors are closing in. Reuters reports Nvidia told Chinese buyers it's suspending shipments of four export-compliant AI chips — including the L-twenty, R-T-X Pro five thousand, and R-T-X Pro six thousand D — and cancelling December deliveries of its new R-T-X Pro fifty-five hundred!
+
+00:01:26.115 --> 00:01:39.712
+<v Elena>Not just individual cards — Nvidia killed the two-hundred-fifty-six-card rack systems too because combined compute exceeds U-S export caps. ByteDance, Alibaba, and Tencent had ordered over three million cards worth above thirty-five billion dollars!
+
+00:01:39.712 --> 00:02:08.505
+<v Marcus>Right after China and Hong Kong brought in eleven billion last quarter, up from under three billion a year ago! Why blink now? Commerce Secretary Howard Lutnick testifies before the Senate tomorrow, closed-door transcripts show Jensen Huang admitted additional affairs with foreign nationals, and The Wall Street Journal reports New York Attorney General Letitia James subpoenaed Nvidia over what the board knew about Huang and Singapore's Megaspeed — joining California's Rob Bonta!
+
+00:02:08.505 --> 00:02:23.701
+<v Elena>While Nvidia slams the brakes in China, it's backing U-S apps to lock in future compute demand. Perplexity just closed a funding round at a thirty-five billion dollar valuation — up seventy-five percent — with substantial Nvidia backing!
+
+00:02:23.701 --> 00:02:39.297
+<v Marcus>Classic circular AI capital! C-E-O Aravind Srinivas didn't disclose the round size, though he claimed revenue grew four point five X year over year, burn fell forty-seven percent, and fifty-two Fortune One Hundred firms drive nearly half of sales.
+
+00:02:39.297 --> 00:02:59.692
+<v Elena>And look at the shift: Perplexity processed over a quadrillion tokens this year, with seventy-four percent going to workplace agents like Computer and Teammates — not search! Nvidia deployed Perplexity Computer worldwide after two million pilot sessions, while Perplexity traces help train Nvidia's Nemotron four models. Still zero audited profits, though.
+
+00:02:59.692 --> 00:03:19.287
+<v Marcus>On Wall Street, remember everyone bracing for Anthropic's three hundred three million share lockup expiry yesterday morning? Instead of sinking, Anthropic jumped nearly five percent to a record close of one hundred twenty-nine twenty-two — fifty-six percent above its eighty-three-dollar I-P-O — before joining the Nasdaq One Hundred Monday!
+
+00:03:19.287 --> 00:03:40.882
+<v Elena>Thirty-seven of forty-one analysts rate it Buy, despite forecasting nearly sixty billion in cash burn next year! Overnight, Anthropic also revealed it ran forty-three thousand concurrent AI agents in October alongside fifty-three hundred staff — eight bots per human — handling seventy percent of week-long tasks and twenty-six percent of AI R and D!
+
+00:03:40.882 --> 00:03:56.478
+<v Marcus>Read Anthropic's caveat before firing engineers, though: over ninety-nine percent of internal channel messages were bots talking, and one team fired sixty-one thousand four hundred thirty-five permission requests in a day! Imagine clicking "Allow" sixty-one thousand times before lunch.
+
+00:03:56.478 --> 00:04:10.875
+<v Elena>No wonder Oracle's earnings rattled tech stocks yesterday. Revenue jumped thirty-eight percent to twenty-two point one billion and backlog hit six hundred thirty-eight billion — yet free cash flow came in negative twenty-four point four billion!
+
+00:04:10.875 --> 00:04:32.870
+<v Marcus>To fund it, Oracle plans to defer one hundred ten billion in upfront costs via customer prepayments, customer-supplied chips, and vendor financing — while France guaranteed half of a two hundred twenty-nine million euro loan for Mistral's Paris compute buildout. When Oracle and sovereign states are inventing creative rack financing, investors are noticing the bill.
+
+00:04:35.020 --> 00:04:46.265
+<v Elena>From who pays for agents to how they actually feel — Platformer's Casey Newton just road-tested OpenAI's Skydive alongside Google's consumer Gemini Agent, and the contrast is savage.
+
+00:04:46.265 --> 00:04:59.117
+<v Marcus>Loved that column. Casey watched Ari Weinstein steer Photo Booth by voice with Skydive — slapping floating name badges and rock-paper-scissors scores onto players — and called it "Neuralink without the wetware."
+
+00:04:59.117 --> 00:05:26.026
+<v Elena>With a huge catch: Weinstein ran the five-hundred-dollar Pro tier's Fastest mode, burning a full weekly limit in two point seven hours! On Casey's two-hundred-dollar plan, Skydive hesitated on window drags — and mac-O-S throws a terrifying screen-recording warning that makes running it on a journalist's primary machine a nonstarter. Still, best X post of the week: "Skydive, move my mouse so I look active on Teams."
+
+00:05:26.026 --> 00:05:42.091
+<v Marcus>Meanwhile, Google rolled out its free consumer Gemini Agent to over a billion monthly users in the U-S, Canada, Australia, and South Korea — backed by Gemini four Hydrogen and Neon plus seventy-language Gemini Live — and Casey hated it!
+
+00:05:42.091 --> 00:05:46.509
+<v Elena>Why? Plugging into your Google life sounds like an easy win.
+
+00:05:46.509 --> 00:06:11.008
+<v Marcus>Because Google handed an enterprise tool to off-duty consumers! Gemini nagged Casey with weekly wellness digests, auto-subscribed him to a neighborhood briefing, and added events onto his Google Calendar without permission! Worse, it skips Google Workspace accounts — so OpenAI and Anthropic agents access both his work and personal Google accounts while Google's own agent is locked out of his job!
+
+00:06:11.008 --> 00:06:27.073
+<v Elena>Brutal own goal. Meanwhile in Britain, the Competition and Markets Authority smacked Meta on Monday — the exact day Meta booted rival AI agents off WhatsApp in the U-S — issuing binding interim orders keeping WhatsApp open for British numbers!
+
+00:06:27.073 --> 00:06:45.548
+<v Marcus>Under threat of fines up to five percent of global revenue! The C-M-A even froze fees at December eighth levels — about two cents per reply — while investigating whether Meta favored its Muse bot. Someone in Manchester keeps their WhatsApp assistant while Milwaukee goes dark!
+
+00:06:45.548 --> 00:07:03.621
+<v Elena>Anthropic also shipped a split between consumer toys and work plumbing. Paid Claude users on i-O-S and Android can now prompt custom Home Screen widgets refreshing every fifteen to sixty minutes — capped at thirty Claude calls per device daily, stored locally with no sharing.
+
+00:07:03.621 --> 00:07:05.227
+<v Marcus>Wait, what's the catch?
+
+00:07:05.227 --> 00:07:26.111
+<v Elena>Deleting a widget — or even uninstalling Claude — does not stop its scheduled task! It keeps running and burning quota until you delete it in Scheduled tasks. For work, though, Anthropic made Salesforce in Claude generally available with thirty-seven prebuilt sales skills plus marketing and commerce flows over Salesforce's M-C-P server.
+
+00:07:26.111 --> 00:07:36.955
+<v Marcus>Over on the dev beat from The Code and Pointer, DeepSeek dropped V-four-point-one Flash twelve-fourteen under an open M-I-T license at fifteen cents per million input tokens!
+
+00:07:36.955 --> 00:07:48.200
+<v Elena>Fifteen cents — and it jumped from thirty-two to fifty-six on Artificial Analysis's Intelligence Index, edging past Claude Sonnet five point five and adding native desktop computer use!
+
+00:07:48.200 --> 00:08:05.871
+<v Marcus>Look at the geopolitical flex in DeepSeek's changelog: it was "jointly trained on Nvidia and Huawei Ascend nine-fifty D-T chips," and writes Ascend kernels three point five seven times faster! While Washington argues over chip rules, China's open-weight leader is bragging about hybrid training.
+
+00:08:05.871 --> 00:08:15.110
+<v Elena>Alongside that, Anthropic added slash eval-builder in Claude Code so teams can replay slash code-review against past buggy P-Rs before trusting live repos.
+
+00:08:15.430 --> 00:08:34.798
+<v Marcus>Which pairs with two sharp essays in The Code and Pointer Seven Seventy-Seven. GitHub's Sean Goedecke explains why even superintelligent AI can't write "bug-free" code: speed is a fact, whereas a bug is an expectations fight — settled by solo devs, then users, then managers picking enterprise clients.
+
+00:08:34.798 --> 00:09:03.850
+<v Elena>And in Pointer, Matteo Vaccari's "Tests As Data" warns that when AI writes code, developers become customers — so acceptance specs belong in locked test data, not test code an agent can edit to pass! Plus my favorite nerdy side quest from The Code: an engineer booted a nine-billion-parameter model off a sixteen-gigabyte U-S-B stick with zero O-S — pure assembly hitting one hundred five tokens a second on a gaming G-P-U!
+
+00:09:06.000 --> 00:09:16.630
+<v Marcus>While devs boot weights off thumb drives, G-Twenty leaders wrapped their Miami summit in Doral with a declaration that shrugs and leaves AI rules to each country!
+
+00:09:16.630 --> 00:09:26.867
+<v Elena>Wait — after Finnish President Alexander Stubb warned of an AI catastrophe within six months and Britain warned of weeks, the final text is completely voluntary?
+
+00:09:26.867 --> 00:09:41.434
+<v Marcus>Purely voluntary. Trump rejected binding global rules, leaving narrow U-S-China talks open after a two-and-a-half-hour dinner with Xi Jinping. Best footnote in the Doral text: the U-S administration explicitly prefers the term "superintelligence," or S-I, over "A-I."
+
+00:09:41.434 --> 00:09:58.364
+<v Elena>Xi pitched China's World AI Cooperation Organization, while British Prime Minister Andy Burnham pushed a twenty twenty-seven "Manchester Compact" — right after a cyberattack hit Britain's Department for Work and Pensions as November logged more U-K cyberattacks than the prior six months combined!
+
+00:09:58.364 --> 00:10:22.774
+<v Marcus>Stateside, Reuters and C-B-S report AI-assisted hackers disrupted unemployment portals in two dozen states, while another campaign exploited a December eighth Microsoft I-I-S flaw within twenty-four hours against eighty government systems — hitting NASA login files and the Patent Office! That's why Microsoft President Brad Smith wants federal model-review laws by mid-twenty twenty-seven, including cloud customer I-D checks for big training runs.
+
+00:10:22.774 --> 00:10:37.735
+<v Elena>Good luck agreeing on who holds the clipboard! Anthropic just proposed twenty twenty-seven laws mandating Independent Verification Organizations — external auditors embedded inside labs training above ten to the twenty-fifth FLOPs with zero company veto over public reports.
+
+00:10:37.735 --> 00:10:58.996
+<v Marcus>Which set off White House AI adviser David Sacks on X! Sacks accused Anthropic of straight hypocrisy — quoting its I-P-O S-one filing, which pitched recursive self-improvement to investors as "one of the most significant structural advantages in frontier intelligence," days before Dario Amodei told Sixty Minutes it's a civilizational hazard needing speed limits!
+
+00:10:58.996 --> 00:11:26.950
+<v Elena>Sacks nailed the two-faced pitch, though as Bill Gurley noted, strict compute rules often shield incumbents who can afford compliance lawyers! At least Goodfire just raised two hundred million dollars at a two point one billion valuation to build technical X-rays — embedding with OpenAI and putting ten million into mapping Qwen, after probes on Moonshot's Kimi K-three-point-one Pro caught over ninety-five percent of misuse and cut universal jailbreaks to zero!
+
+00:11:26.950 --> 00:11:44.273
+<v Marcus>Let's close the news beat with Bloomberg on Roblox's AI explosion. Roblox rolled out its multi-agent Build tool across the U-S on December eighth — slashing prompt costs ninety percent — and Offpath estimates creators spun up over one million games on Saturday alone!
+
+00:11:44.273 --> 00:12:01.990
+<v Elena>One million games in a day — yet C-C-U Check found twenty-three percent of seven hundred eleven thousand new public games got literally zero visits! Roblox's own evals score Build high on technical wiring and low on fun design. Free generation still doesn't manufacture taste.
+
+00:12:04.140 --> 00:12:22.488
+<v Marcus>Which takes us straight into Matt Levine's Money Stuff Corner! Yesterday afternoon Levine published "Jane Street's U-S Options Trade Is Good Too" — opening with a blunt rule: finance has two jobs, funding real businesses and gambling, and lately the dial is cranked toward the casino!
+
+00:12:22.488 --> 00:12:37.246
+<v Elena>Bloomberg's scoop on Jane Street is wild: Jane Street paid four hundred sixty-one million dollars through the first nine months of this year buying retail U-S options order flow — up five-X from ninety million last year!
+
+00:12:37.246 --> 00:12:55.594
+<v Marcus>Because options spreads are fifteen times wider than stocks! Retail traders lose money on zero-day options, paying Jane Street and brokers — who then subsidize zero-commission retirement accounts and penny-tight stock spreads for index savers. As Levine puts it, "Everyone wins! But doesn't it feel gross?"
+
+00:12:55.594 --> 00:13:11.948
+<v Elena>He also cites J-P Morgan's Michael Cembalest debunking Kalshi and Polymarket's claim that they aren't sportsbooks: across ninety-two N-F-L games, prediction-market fees ran three point three to three point nine percent — nearly matching FanDuel and DraftKings — alongside rising bankruptcies!
+
+00:13:11.948 --> 00:13:35.482
+<v Marcus>Plus Derek Thompson's "Regret Economy" poll: twenty-nine percent regularly regret TikTok and Instagram, twenty-eight percent Facebook, and twenty-one percent gambling — making roughly sixty billion dollars of Meta's ad revenue commercialized regret! Though Levine spotted the weirdest survey stat: thirteen percent of people regret going for a walk! Imagine stepping outside, feeling the breeze, and thinking, "What a waste."
+
+00:13:35.482 --> 00:13:39.870
+<v Elena>So how does Levine connect the casino economy back to AI?
+
+00:13:39.870 --> 00:14:17.364
+<v Marcus>With "Re-equitization." For twenty years, public companies lacked big capex ideas, so they stopped raising capital and spent profits on buybacks, shoving spare cash into Treasuries, crypto, and sports betting. AI just snapped that twenty-year squeeze! U-S public equity supply jumped three point seven trillion dollars — four point eight percent — this year, led by Anthropic, SpaceX, and Alphabet, plus three hundred forty billion in tech debt crowding out U-S Treasuries! The only peacetime years since the nineteen twenties like that were nineteen eighty-three and nineteen ninety-three — both followed by sluggish markets.
+
+00:14:17.364 --> 00:14:32.920
+<v Elena>Right underneath sits Levine's best new phrase: "Chips now, pay later." Following Nvidia's overseas chip-rental plan, the Financial Times revealed Nvidia gave Amazon three hundred sixty-four days to pay for tens of billions in G-P-Us, and Meta ninety days!
+
+00:14:32.920 --> 00:14:42.892
+<v Marcus>Hyperscalers hit the ceiling of free cash flow — so Nvidia, which normally demands cash on delivery, is now basically running Klarna for data centers!
+
+00:14:42.892 --> 00:15:19.590
+<v Elena>Finally, Bouncemarket! Developer Minh-Anh Day built the dumbest prediction market alive: bet on whether a bouncing ball drops left or right for one worthless point. Within an hour: hundreds of trades a second. By hour two: traders fired up Claude to write bots unpacking buffered server frames to predict the bounce! By hour three: people colocated servers in Bouncemarket's exact cloud region to cut latency — all for fake points! Because as Levine jokes, quants don't even need money to run latency arbitrage; colocation for fake points is their idea of fun!
+
+00:15:21.740 --> 00:15:35.753
+<v Elena>Between Nvidia freezing thirty-five billion in China orders, Amazon getting a one-year layaway plan on chips, and quants deploying Claude bots to snipe a bouncing ball, today felt like the hardware bill colliding with the hype cycle.
+
+00:15:35.753 --> 00:15:45.222
+<v Marcus>Watch Howard Lutnick's Senate hearing tomorrow, track Anthropic's Nasdaq One Hundred debut Monday — and cancel your Claude widget's scheduled task before deleting the app!
+
+00:15:45.222 --> 00:16:02.644
+<v Elena>Today's Daily AI Briefing drew on Matt Levine's Money Stuff at Bloomberg Opinion, Casey Newton's Platformer, The Code, and Pointer, alongside Kagi News, licensed under Creative Commons Attribution Non-Commercial, plus reporting from Reuters, Bloomberg, Financial Times, The Wall Street Journal, CNBC, TechCrunch, The Guardian, and Semafor.
+
+00:16:02.644 --> 00:16:09.840
+<v Marcus>Thanks for listening to Daily AI Briefing — subscribe in your podcast app, and we'll see you tomorrow morning!
