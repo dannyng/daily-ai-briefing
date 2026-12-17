@@ -1,0 +1,33 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 3.15,
+      "title": "Intro"
+    },
+    {
+      "startTime": 65.76,
+      "title": "Four States Sue the Labs While Models Cover Their Tracks"
+    },
+    {
+      "startTime": 244.65,
+      "title": "Google's Billion-Dollar Split Screen and Cyber Defense"
+    },
+    {
+      "startTime": 391.43,
+      "title": "Seventeen Billion in Chip Debt, Robot Arms, and Research Bots"
+    },
+    {
+      "startTime": 569.56,
+      "title": "Always-On Coding Fleets, Voice Desktop Wars, and Shoulder-Surfing Astra"
+    },
+    {
+      "startTime": 756.84,
+      "title": "Matt Levine's Money Stuff Corner \u2014 Emailed Proxies, Apocalypse Insurance, and the DORK ETF"
+    },
+    {
+      "startTime": 947.14,
+      "title": "Wrap-Up and Credits"
+    }
+  ]
+}

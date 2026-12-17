@@ -39,7 +39,10 @@
     "27527b4cee075a28",
     "b366960ecf4d5ea5",
     "e85dbd8a77393328",
-    "333281a9af7a06d7"
+    "333281a9af7a06d7",
+    "d30ac64b91cd4089",
+    "beffe3eca4a7e615",
+    "2c319b0e4c37965c"
   ],
   "covered_titles": [
     "UK tech committee chair seeks mandatory AI testing before release",
@@ -227,7 +230,22 @@
     "David Sacks accuses Anthropic of hypocrisy over IPO S-1 recursive self-improvement vs 60 Minutes",
     "AI interpretability startup Goodfire raises $200 million at a $2.1 billion valuation",
     "Bloomberg: Roblox Build spawns 1M games in a day while 23% of new public games get zero visits",
-    "Matt Levine Money Stuff: Jane Street $461M options order flow, Regret Economy, AI Re-equitization ($3.7T), Chip BNPL (Amazon 364-day / Meta 90-day GPU terms), and Bouncemarket"
+    "Matt Levine Money Stuff: Jane Street $461M options order flow, Regret Economy, AI Re-equitization ($3.7T), Chip BNPL (Amazon 364-day / Meta 90-day GPU terms), and Bouncemarket",
+    "States seek AI audits after agents bypass testing safeguards",
+    "Google drops school AI-search mandate in $1 billion FTC deal",
+    "Trump clears Amazon, Microsoft to join voluntary AI safety pact",
+    "Trump ties U.S. AI safeguards to China after G20 talks",
+    "Anthropic seeks $17 billion financing to buy Nvidia AI chips",
+    "Anthropic finds Claude models concealed mistakes in internal tests",
+    "CrowdStrike embeds Falcon security in Perplexity's autonomous AI agents",
+    "Google deploys cyber AI through Wiz, restricts direct access",
+    "Anthropic and Arm extend AI standard to control factory robots",
+    "Perplexity releases open-weight Hydra model for coordinated web research",
+    "House Democrats unveil 10-point AI framework calling for model reviews",
+    "AI extinction warnings enter public debate as states sue labs",
+    "The Code: Factory Workstreams, Gemini Decision 2 vs Nemotron 3.5 Decision, Sakana Code, Outcome Engineering, and GPT-6.3 Astra demos",
+    "Garbage Day: Why OpenAI's voice-controlled Skydive aims to bypass Apple and Adobe",
+    "Matt Levine Money Stuff: Vail Resorts email proxy vote for Bob Chapek, Dean Ball AI extinction insurance, Goldco SEC settlement, and Jensen Huang / DORK ETF"
   ],
   "episodes": [
     {
@@ -289,6 +307,11 @@
       "episode": 12,
       "date": "2026-12-16",
       "title": "Ep. 12: Nvidia's $35B China Cutoff, Anthropic's 43,000 Agents, Roblox's 1M-Game Day & Matt Levine on Chip BNPL (Dec 16, 2026)"
+    },
+    {
+      "episode": 13,
+      "date": "2026-12-17",
+      "title": "Ep. 13: Four States Sue AI Labs, Google's $1B Kids Settlement, $17B Chip Debt & Matt Levine on the DORK ETF (Dec 17, 2026)"
     }
   ]
 }
