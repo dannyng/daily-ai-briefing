@@ -42,7 +42,10 @@
     "333281a9af7a06d7",
     "d30ac64b91cd4089",
     "beffe3eca4a7e615",
-    "2c319b0e4c37965c"
+    "2c319b0e4c37965c",
+    "24c0750141a62621",
+    "372d3918f85aa791",
+    "ffbd3c45b3c19281"
   ],
   "covered_titles": [
     "UK tech committee chair seeks mandatory AI testing before release",
@@ -245,7 +248,25 @@
     "AI extinction warnings enter public debate as states sue labs",
     "The Code: Factory Workstreams, Gemini Decision 2 vs Nemotron 3.5 Decision, Sakana Code, Outcome Engineering, and GPT-6.3 Astra demos",
     "Garbage Day: Why OpenAI's voice-controlled Skydive aims to bypass Apple and Adobe",
-    "Matt Levine Money Stuff: Vail Resorts email proxy vote for Bob Chapek, Dean Ball AI extinction insurance, Goldco SEC settlement, and Jensen Huang / DORK ETF"
+    "Matt Levine Money Stuff: Vail Resorts email proxy vote for Bob Chapek, Dean Ball AI extinction insurance, Goldco SEC settlement, and Jensen Huang / DORK ETF",
+    "Anthropic expands Claude voice tools as AI firms compete for workflows",
+    "Mistral’s open models target on-prem AI, but licensing limits remain",
+    "Anthropic agents narrowed 2.3 million biology leads to 270 AI claims",
+    "Perplexity launches coding agent that switches models across remote machines",
+    "Former OpenAI researcher alleges safety-test cuts in states’ AI lawsuit",
+    "US plans location checks and shutdown software for export-restricted AI chips",
+    "Microsoft chief warns cyberattacks may surge as firms join White House AI pact",
+    "Incoming House committee chair plans hearing with frontier AI CEOs",
+    "Perplexity report puts Hydra accuracy at 26.7% when suspected copies count as wrong",
+    "Anthropic co-founder softens extinction warning, seeks binding AI safeguards",
+    "Stanford student uses OpenAI model to reconstruct 182 Epstein documents",
+    "New Jersey proposes liability and shutdown rules for advanced AI",
+    "Signal's Meredith Whittaker warns OS-level AI agents threaten private messaging within two years",
+    "Google Workspace mandates MCP or CLI for third-party AI agents starting Feb. 1 with 30-day data retention cap",
+    "The Verge tests viral GPT-6.3 Astra surveillance clips: pen handwriting works, lip reading and passcodes flop",
+    "Platformer: 7 predictions for 2027 and 2026 review",
+    "The Code: Loyal 27B ternary model on an Apple Watch, Eirini Kalliamvakou on AI dev ROI, and LangChain raven-1",
+    "Matt Levine Money Stuff: Empty Voting (RTW/Masimo), AI x-risk insurance vs. cyber underwriting, $17B chip debt tranches, and BDO's £90M error"
   ],
   "episodes": [
     {
@@ -312,6 +333,11 @@
       "episode": 13,
       "date": "2026-12-17",
       "title": "Ep. 13: Four States Sue AI Labs, Google's $1B Kids Settlement, $17B Chip Debt & Matt Levine on the DORK ETF (Dec 17, 2026)"
+    },
+    {
+      "episode": 14,
+      "date": "2026-12-18",
+      "title": "Ep. 14: Signal's AI Privacy Warning, Sworn Safety Claims, Chip Kill-Switches & Matt Levine on Empty Voting (Dec 18, 2026)"
     }
   ]
 }
