@@ -1,0 +1,33 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 3.15,
+      "title": "Intro"
+    },
+    {
+      "startTime": 62.02,
+      "title": "AI Chernobyl and Anthropic's Pretraining Lock"
+    },
+    {
+      "startTime": 260.12,
+      "title": "Fast, Cheap, and Open \u2014 Gemini Helium, Mistral 5 Flash, and Claude Voice"
+    },
+    {
+      "startTime": 427.93,
+      "title": "Skies, Toy Aisles, and Congress \u2014 AI Meets the Real World"
+    },
+    {
+      "startTime": 603.12,
+      "title": "Engineering Corner \u2014 Pointer and Oxide's Anti-Slop Manifesto"
+    },
+    {
+      "startTime": 688.54,
+      "title": "Matt Levine's Money Stuff \u2014 Anthropic's Nasdaq-100 Debut and Indentured Servertude"
+    },
+    {
+      "startTime": 874.71,
+      "title": "Wrap-Up and Credits"
+    }
+  ]
+}
