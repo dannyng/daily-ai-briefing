@@ -45,7 +45,9 @@
     "2c319b0e4c37965c",
     "24c0750141a62621",
     "372d3918f85aa791",
-    "ffbd3c45b3c19281"
+    "ffbd3c45b3c19281",
+    "82813191881d036c",
+    "f885a5019af3b1fc"
   ],
   "covered_titles": [
     "UK tech committee chair seeks mandatory AI testing before release",
@@ -266,7 +268,20 @@
     "The Verge tests viral GPT-6.3 Astra surveillance clips: pen handwriting works, lip reading and passcodes flop",
     "Platformer: 7 predictions for 2027 and 2026 review",
     "The Code: Loyal 27B ternary model on an Apple Watch, Eirini Kalliamvakou on AI dev ROI, and LangChain raven-1",
-    "Matt Levine Money Stuff: Empty Voting (RTW/Masimo), AI x-risk insurance vs. cyber underwriting, $17B chip debt tranches, and BDO's £90M error"
+    "Matt Levine Money Stuff: Empty Voting (RTW/Masimo), AI x-risk insurance vs. cyber underwriting, $17B chip debt tranches, and BDO's £90M error",
+    "Anthropic to block LLM pretraining research in next Claude Opus model",
+    "Mistral 5 Flash reaches agent-task frontier at 18-cent median cost",
+    "Google DeepMind researcher warns AI monitoring could fail within a year",
+    "Anthropic details free access and limits for Claude voice tools",
+    "Tests expose chatbot failures as retailers pull AI toys",
+    "Schumer puts AI guardrails atop Democrats’ 2027 agenda",
+    "Google positions Gemini Helium as lower-cost worker for AI agents",
+    "AI firm Anthropic set to join Nasdaq-100, drawing ETF demand",
+    "FAA chief pushes AI to direct high-altitude flights, report says",
+    "LS Electric secures U.S. patent for solid-state transformer technology",
+    "Nvidia makes GPU renters police China remote-access rules; board reinstates Jensen Huang seat",
+    "Pointer Issue #778: Bryan Cantrill Oxide RFD 801 Technical Review, Camille Fournier, Jade Rubick, and James Stanier Podium of Errors",
+    "Matt Levine Money Stuff: The Podcast — Indentured Servertude (with Mary Childs)"
   ],
   "episodes": [
     {
@@ -338,6 +353,11 @@
       "episode": 14,
       "date": "2026-12-18",
       "title": "Ep. 14: Signal's AI Privacy Warning, Sworn Safety Claims, Chip Kill-Switches & Matt Levine on Empty Voting (Dec 18, 2026)"
+    },
+    {
+      "episode": 15,
+      "date": "2026-12-19",
+      "title": "Ep. 15: DeepMind's 'AI Chernobyl' Warning, Anthropic's Pretraining Lock, FAA AI & Matt Levine on Indentured Servertude (Dec 19, 2026)"
     }
   ]
 }
