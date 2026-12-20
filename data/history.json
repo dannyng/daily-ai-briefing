@@ -281,7 +281,27 @@
     "LS Electric secures U.S. patent for solid-state transformer technology",
     "Nvidia makes GPU renters police China remote-access rules; board reinstates Jensen Huang seat",
     "Pointer Issue #778: Bryan Cantrill Oxide RFD 801 Technical Review, Camille Fournier, Jade Rubick, and James Stanier Podium of Errors",
-    "Matt Levine Money Stuff: The Podcast — Indentured Servertude (with Mary Childs)"
+    "Matt Levine Money Stuff: The Podcast — Indentured Servertude (with Mary Childs)",
+    "US Democrats push AI safeguards as autonomous cyberattacks spread",
+    "Open-source developers draft MITNC license barring Anthropic from training on contributions",
+    "AI safety departures reach 24 as independent evaluation faces access limits",
+    "FAA's AI flight-routing system draws safety warnings as automation expands",
+    "Mistral 5 models gain local-run support through DwarfStar GGUF files",
+    "Anthropic tops  trillion as Nasdaq-100 entry nears",
+    "Hospitals and universities use AI to identify cancer and disease",
+    "Actor Timothée Chalamet urges AI guardrails during SNL finale",
+    "AI safety activist ends 25-day hunger strike outside Anthropic",
+    "Indian colleges report falling entry-level IT hiring as firms prioritize AI skills",
+    "Stocks shed .5 trillion as investors question AI returns",
+    "AI users face workplace skepticism as tools speed routine work",
+    "Perplexity adds 12 persistent AI agents for engineering teams",
+    "Pew Research: 45% of US adults expect AI to hurt society over 20 years, 52% expect environmental harm",
+    "Meta Muse Interests connector shares preference summaries with Facebook and Instagram ads",
+    "Science names AI transformation of mathematics its 2026 Breakthrough of the Year",
+    "Prime Intellect releases MIT-licensed INTELLECT-4 (284B/13B active MoE)",
+    "Nvidia releases Nemotron-Labs Cascade-3 (30B/3B active coding agent model)",
+    "Google Research unveils Model Specializer autonomous fine-tuning agent",
+    "ByteByteGo: How Uber evaluates a million agentic skill calls every month"
   ],
   "episodes": [
     {
@@ -358,6 +378,11 @@
       "episode": 15,
       "date": "2026-12-19",
       "title": "Ep. 15: DeepMind's 'AI Chernobyl' Warning, Anthropic's Pretraining Lock, FAA AI & Matt Levine on Indentured Servertude (Dec 19, 2026)"
+    },
+    {
+      "episode": 16,
+      "date": "2026-12-20",
+      "title": "Ep. 16: The MITNC Revolt, Anthropic Tops T, Meta Muse Feeds Ads & SNL Takes On Nvidia (Dec 20, 2026)"
     }
   ]
 }
