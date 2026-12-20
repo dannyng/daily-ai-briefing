@@ -1,0 +1,33 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 3.15,
+      "title": "Intro"
+    },
+    {
+      "startTime": 73.51,
+      "title": "The Backlash \u2014 MITNC, Declaude, and 24 Exits"
+    },
+    {
+      "startTime": 304.27,
+      "title": "Markets \u2014 Anthropic Tops $2 Trillion as Stocks Shed $4.5 Trillion"
+    },
+    {
+      "startTime": 446.21,
+      "title": "Meta Muse Feeds the Ad Machine and Science Picks AI Math"
+    },
+    {
+      "startTime": 617.29,
+      "title": "Engineering Beat \u2014 Teammates, DwarfStar, INTELLECT-4, and Uber's Skills"
+    },
+    {
+      "startTime": 808.39,
+      "title": "Jobs, Culture, and Saturday Night Live"
+    },
+    {
+      "startTime": 916.15,
+      "title": "Wrap-Up and Credits"
+    }
+  ]
+}
