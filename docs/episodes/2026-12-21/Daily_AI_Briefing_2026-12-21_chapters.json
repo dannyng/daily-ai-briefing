@@ -1,0 +1,33 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 3.15,
+      "title": "Cold Open \u2014 The Chip Agents That Held a Wedding"
+    },
+    {
+      "startTime": 68.98,
+      "title": "OpenAI's EIM1 \u2014 Poetry, a Daughter, and a Skipped Deadline"
+    },
+    {
+      "startTime": 257.44,
+      "title": "Cyber Defense Tax \u2014 Artex and Nadella's Warning"
+    },
+    {
+      "startTime": 434.59,
+      "title": "Washington, Beijing, and the Senate's Overnight Chip Bill"
+    },
+    {
+      "startTime": 582.03,
+      "title": "Anthropic's Big Monday \u2014 Nasdaq-100, Collapsed Steel & Nuclear Power"
+    },
+    {
+      "startTime": 707.12,
+      "title": "Dev Corner \u2014 Rattle, MIT + NO CLAUDE, and GPT-6.3 Astra"
+    },
+    {
+      "startTime": 902.24,
+      "title": "Wrap-Up and Credits"
+    }
+  ]
+}
