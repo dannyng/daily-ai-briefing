@@ -1,0 +1,33 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 3.15,
+      "title": "Cold Open \u2014 Anthropic's Very Busy Monday"
+    },
+    {
+      "startTime": 63.87,
+      "title": "Opus 5.6, Sonnet 5.6, and the Pretraining Wall"
+    },
+    {
+      "startTime": 279.19,
+      "title": "Self-Improving AI and OpenAI's Velvet-Rope GPT-Ada"
+    },
+    {
+      "startTime": 449.62,
+      "title": "Washington's 331-0 Chip Vote and Kaiser's AI Strike"
+    },
+    {
+      "startTime": 597.44,
+      "title": "The AI Margin Hangover"
+    },
+    {
+      "startTime": 720.11,
+      "title": "Dev Corner \u2014 Cheap Swarms, Laptop Coders, and Voice Models"
+    },
+    {
+      "startTime": 854.85,
+      "title": "Wrap-Up and Credits"
+    }
+  ]
+}
