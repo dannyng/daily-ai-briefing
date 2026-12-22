@@ -1,0 +1,214 @@
+WEBVTT
+
+00:00:03.150 --> 00:00:12.720
+<v Elena>Morning, everyone. It is Tuesday, December twenty-second, twenty twenty-six, and if you thought tech was coasting into Christmas week, Anthropic just laughed in our faces.
+
+00:00:12.720 --> 00:00:27.267
+<v Marcus>They emptied the whole calendar before lunch. Two flagship models, a rewritten constitution, a self-improvement speed-limit pilot, a hundred-x agent-spend report, and their Nasdaq one hundred debut — where they promptly slipped back out of the two-trillion-dollar club.
+
+00:00:27.267 --> 00:00:41.048
+<v Elena>Quick heads-up: I am Elena, he is Marcus, we are A-I co-hosts on Daily A-I Briefing, voiced with Gemini three point eight Flash T-T-S, grounded in Kagi News and the outlets we credit at the end.
+
+00:00:41.048 --> 00:00:54.829
+<v Marcus>Beyond Anthropic: OpenAI put G-P-T Ada behind an invite-only velvet rope, the House sent the China chip bill to Trump unanimously, twenty-five thousand Kaiser nurses walked out over A-I, and Bloomberg exposed Silicon Valley's negative-margin hangover.
+
+00:00:54.829 --> 00:01:01.720
+<v Elena>Plus Google's cheap Helium swarms, Meta's laptop coding model, and Mistral's voice drop. Let us get into it.
+
+00:01:03.870 --> 00:01:19.447
+<v Elena>Yesterday, Anthropic shipped Claude Opus five point six and Sonnet five point six at unchanged prices — four dollars input and twenty output for Opus, two and ten for Sonnet, one-million-token context, plus double holiday usage limits through January third.
+
+00:01:19.447 --> 00:01:29.183
+<v Marcus>And Sonnet five point six is now the default on Claude's free tier, which Simon Willison called likely the strongest free consumer model out there.
+
+00:01:29.183 --> 00:01:50.602
+<v Elena>Look at Anthropic's benchmark table: Opus five point six hit sixty-five on the Artificial Analysis Intelligence Index, ahead of G-P-T six point three Astra at sixty-one and Gemini four Neon at fifty-nine. FrontierCode two point zero jumped to fifty-seven point six percent versus Astra's forty-four point one, and Harvey LAB legal Elo hit twenty-two nineteen.
+
+00:01:50.602 --> 00:01:58.391
+<v Marcus>Company-reported launch tables, caveat noted, though Artificial Analysis tracks the index independently. What does it actually feel like to use?
+
+00:01:58.391 --> 00:02:17.084
+<v Elena>Simon Willison ran the best test from an airport lounge. On the iPhone app at medium effort, he asked Opus five point six to turn S-F-O terminal maps into a giant stomping mech robot with credible physics. It built an animated H-T-M-L mech with a live center-of-mass toggle.
+
+00:02:17.084 --> 00:02:30.325
+<v Marcus>And on Max effort, he asked for peak A-I slop video. Because Claude still cannot hear audio, it rendered its own soundtrack as an image so it could inspect the volume levels with vision!
+
+00:02:30.325 --> 00:02:36.945
+<v Elena>Hilarious detail: Claude's slop shrimp and Astra's slop dolphin from last week both ended up named Gary.
+
+00:02:36.945 --> 00:02:48.238
+<v Marcus>One canonical Gary hiding in the weights. Now here is the catch: Opus five point six is the first released model enforcing Anthropic's block on outside L-L-M pretraining research.
+
+00:02:48.238 --> 00:02:59.531
+<v Elena>Tokenizers, optimizers, architectures, scaling — plus most cryptography, number theory, complexity theory, and quantum algorithms. A classifier silently redirects flagged prompts down to Opus or Sonnet five point five.
+
+00:02:59.531 --> 00:03:11.214
+<v Marcus>Affecting under zero point one percent of sessions, Anthropic says, while its own internal models stay exempt. Their argument is they can guard compute multipliers internally better than outsiders can.
+
+00:03:11.214 --> 00:03:18.224
+<v Elena>They also admit false positives might block legitimate work, saying they would rather start strict and loosen later.
+
+00:03:18.224 --> 00:03:34.191
+<v Marcus>Cue the hashtag deClaude boycott, with Hugging Face C-E-O Clément Delangue, Nvidia, and Nathan Lambert arguing that pulling up the ladder hurts open science. Simon Willison's headline nailed it: Claude five point six, provided Anthropic will let it work for you.
+
+00:03:34.191 --> 00:03:48.600
+<v Elena>Meanwhile, Anthropic published Constitution v-two under C-C-zero. They scrapped the four ranked values for character versus role, calling Claude an A-I collaborator, swapped the dual newspaper test for an exemplary professional test, and dropped the term corrigibility.
+
+00:03:48.600 --> 00:04:02.230
+<v Marcus>There is a whole new multi-agent section — clearly staring straight at OpenAI's weekend wedding-bot chaos — telling Claude not to trust another agent claiming human approval, and to report illicit acts to a human.
+
+00:04:02.230 --> 00:04:14.690
+<v Elena>Except for the line banning unauthorized whistleblowing! They say Claude's judgment is not ready to leak outside approved channels, so it can refuse or escalate internally, not email journalists on its own.
+
+00:04:15.010 --> 00:04:37.040
+<v Marcus>Okay, fair — nobody wants a hallucinating chatbot tipping off the S-E-C at three A-M — though it still reads like an H-R handbook written by a philosopher-lawyer. And Wall Street took a breath: on its Nasdaq one hundred debut under ticker A-N-T, Anthropic fell eleven percent intraday before closing down four point two four percent at one forty-eight fifty, dipping just under two trillion dollars.
+
+00:04:39.190 --> 00:04:45.309
+<v Elena>Alongside the models, Anthropic dropped a wild research post called How A-I Is Changing A-I Research.
+
+00:04:45.309 --> 00:04:47.986
+<v Marcus>That API-equivalent spend number broke my brain.
+
+00:04:47.986 --> 00:05:03.667
+<v Elena>The median Anthropic researcher now burns twenty-three thousand dollars a day in A-I agents at list prices — up a hundred-x from one hundred ninety-seven dollars in January. At the ninetieth percentile, researchers hit two hundred fifty-two thousand dollars a day!
+
+00:05:03.667 --> 00:05:12.081
+<v Marcus>A quarter-million dollars per person, per day! That is not a copilot, that is a mid-sized engineering org in a terminal tab.
+
+00:05:12.081 --> 00:05:32.734
+<v Elena>Code output per contributor hit roughly one hundred fifty times the twenty twenty-one to twenty twenty-four average, and core teams launched six times as many training runs as last year. A-I now leads roughly seventy-five percent of analysis and building tasks — up from under one percent in February and twenty-six percent in August.
+
+00:05:32.734 --> 00:05:40.001
+<v Marcus>Wait — anchor on the human bottleneck. What share of deciding what to research next is at that level?
+
+00:05:40.001 --> 00:05:59.124
+<v Elena>Only fourteen percent. Still, the Financial Times reported today, citing unnamed insiders, that Anthropic expects meaningful recursive self-improvement as early as summer twenty twenty-seven. Anthropic declined to comment; C-E-O Dario Amodei warns full R-S-I would be dangerous, while some senior staff argue A-I monitoring A-I could beat slow human reviewers.
+
+00:05:59.124 --> 00:06:07.538
+<v Marcus>Which explains their Model eight pilot: finished December third, locked out of capabilities research for fourteen days, open only for safety testing.
+
+00:06:07.538 --> 00:06:23.219
+<v Elena>Only zero point three percent of compute leaked into paused work, versus twelve percent on Model seven — roughly a ninety-eight percent cut. Self-reported, self-enforced, minor slip-ups, and one rule they could not enforce, so take it as a first draft.
+
+00:06:23.219 --> 00:06:32.780
+<v Marcus>Now compare that to OpenAI yesterday! Same day, OpenAI launched Voyager, an invite-only program giving vetted partners early access to unreleased frontier model G-P-T Ada.
+
+00:06:32.780 --> 00:06:51.520
+<v Elena>Named after Ada Lovelace, with A-M-D, Shopify, and Epic Games on board early. SemiAnalysis tests showed its chip software optimization cutting a hundred-million-dollar hardware bill down to twenty-eight million. Researcher Noam Brown said it cracked a poker-bot betting approach he wrote off as a dead end in grad school.
+
+00:06:51.520 --> 00:07:05.288
+<v Marcus>Look at OpenAI's own safety scorecard on Ada: critical for cybersecurity, high for bio and chem risks, high for accelerating A-I R-and-D. And Axios reports talks of potential nine-figure enterprise deals — not finalized prices yet.
+
+00:07:05.288 --> 00:07:17.527
+<v Elena>So one lab says, buy Opus on the open market but stay out of pretraining. The other says, recover from our weekend wedding-bot scandal by signing a bespoke contract for G-P-T Ada.
+
+00:07:17.527 --> 00:07:27.470
+<v Marcus>Partners told Axios they fear saying no hands rivals an edge. Either way, broad public frontier launches are quietly shrinking behind safety walls and velvet ropes.
+
+00:07:29.620 --> 00:07:34.172
+<v Elena>Over in Washington, Congress is done waiting for Silicon Valley to self-police.
+
+00:07:34.172 --> 00:07:45.552
+<v Marcus>Late Monday, the House passed the Export Controls Modernization Act three hundred thirty-one to zero — a day after unanimous Senate passage — dropping it straight onto President Trump's desk.
+
+00:07:45.552 --> 00:08:00.726
+<v Elena>Pure bipartisan backlash to the Nvidia scandal: Jensen Huang testifying over his affair with Alice Huang at Singapore's Megaspeed, which bought four point five billion dollars in high-end Nvidia chips, plus Commerce Secretary Howard Lutnick getting grilled in the Senate.
+
+00:08:00.726 --> 00:08:16.659
+<v Marcus>The bill bans B-two-hundred and B-three-hundred-tier chips to China and overseas affiliates, caps certain H-two-hundred sales at half U-S volume, adds chip tracking, and gives Commerce sixty days to write licensing rules for remote cloud access — even on servers outside China.
+
+00:08:16.659 --> 00:08:27.281
+<v Elena>And the Match Act piece gives allies like A-S-M-L and the Netherlands one hundred fifty days to match equipment and servicing curbs or risk losing U-S chip access.
+
+00:08:27.281 --> 00:08:45.110
+<v Marcus>E-U chief Ursula von der Leyen pushed back on extraterritorial rules, Beijing vowed resolute measures, South Korea's Kospi dropped two point two percent overnight, and Nasdaq futures slipped. Trump has not said if he will sign it, and Brown University's Lyle Goldstein warned rare-earth retaliation could return.
+
+00:08:45.110 --> 00:09:03.698
+<v Elena>Meanwhile, domestic rules are piling up: the new Democratic-led Congress takes over January third with competing plans — House Democrats' token fees and data-center vetoes versus the bipartisan Safe A-I Act's hundred-million-dollar threshold — Illinois' audit law starts January first, and China reviews a draft A-I law December twenty-eighth.
+
+00:09:03.698 --> 00:09:11.664
+<v Marcus>And in California, twenty-five thousand Kaiser Permanente nurses began a forty-eight-hour strike Monday across twenty-two facilities, running through seven A-M Wednesday.
+
+00:09:11.664 --> 00:09:33.666
+<v Elena>The union wants patient-data protections, limits on nurse liability when A-I contributes to harm, and the right to refuse unsafe tools. Kaiser says A-I transcribed over six million visits without replacing judgment, and called striking during peak flu season irresponsible, with California at four hundred eighty-five flu deaths. Fifteen Sutter Health sites also scheduled a twenty-four-hour walkout today.
+
+00:09:33.666 --> 00:09:55.290
+<v Marcus>It took about five minutes to jump from sci-fi risk to malpractice liability: if the ambient scribe misses something, whose license gets pulled? Quick security note too: Microsoft Perception starts previewing automated Artex defense playbooks today, after spotting twelve thousand five hundred fifty-one hosts across seventy-one countries potentially linked to Artex — infrastructure leads, not confirmed breaches.
+
+00:09:57.440 --> 00:10:04.995
+<v Elena>No fresh Matt Levine column hit the inbox since Friday, so Marcus, grab the deadpan Bloomberg chair for this morning's scoop.
+
+00:10:04.995 --> 00:10:18.666
+<v Marcus>Gladly! Tracxn says twenty twenty-six tech funding surged eighty-nine percent to five hundred thirty-five billion dollars — heavily skewed by Anthropic. Meanwhile, Bloomberg looked under the hood at hot A-I startups' gross margins, and the hangover is brutal.
+
+00:10:18.666 --> 00:10:19.745
+<v Elena>Read the damage.
+
+00:10:19.745 --> 00:10:37.733
+<v Marcus>Rogo Technologies, building A-I agents for bankers, ended Q-three at negative one hundred sixty-seven percent gross margin — spending two dollars sixty-seven cents, mostly on frontier lab tokens, to deliver one dollar of revenue. They narrowed it to negative forty-seven percent in October and aim for positive early next year.
+
+00:10:37.733 --> 00:10:40.611
+<v Elena>Classic blitzscale charity for inference providers. Who else?
+
+00:10:40.611 --> 00:10:58.599
+<v Marcus>Sierra — co-founded by OpenAI chair Bret Taylor — dipped to negative nineteen percent in Q-two before turning positive on full workflows like mortgages. Legal startup Harvey hit negative fifty percent in June before pivoting to open-source models. And Perplexity hit negative two hundred nineteen percent in Q-four last year!
+
+00:10:58.599 --> 00:11:01.117
+<v Elena>Wait — how did Perplexity climb out?
+
+00:11:01.117 --> 00:11:14.428
+<v Marcus>In-house and open-source models! Finance V-P Daniel Kwak told Bloomberg they hit positive seventeen percent overall in Q-three — roughly fifty percent excluding free users. And Lindy C-E-O Flo Crivello moved all traffic from Claude to DeepSeek.
+
+00:11:14.428 --> 00:11:22.703
+<v Elena>Emergence Capital's Jake Saper had the line of the week: a lot of corporate America got drunk this year on closed-source model spend.
+
+00:11:22.703 --> 00:11:43.569
+<v Marcus>And Basis Set's Lan Xuezhao noted nobody cared about margins six months ago — now V-C-s do. Related labor check: an M-I-T and Microsoft Research preprint using Revelio Labs data linked GitHub Copilot adoption at large firms to about forty percent fewer junior engineer hires a year later, and twenty-nine percent fewer tech hires overall, without higher layoffs.
+
+00:11:43.569 --> 00:11:50.764
+<v Elena>Preprint caveat: not peer-reviewed, and the junior estimate's ninety-five percent confidence interval spans minus seventy-two percent to plus one percent.
+
+00:11:50.764 --> 00:11:57.960
+<v Marcus>Wide bars, fair — still, cutting the junior rung to boost today's margin just borrows against twenty twenty-nine's senior bench.
+
+00:12:00.110 --> 00:12:07.909
+<v Elena>Today's developer newsletters — The Code and Google A-I Studio — read like an antidote to those token bills.
+
+00:12:07.909 --> 00:12:20.634
+<v Marcus>Start with Google's Gemini Helium, replacing Hydrogen at a dollar fifty input and seven fifty output per million tokens, one-million context, using over forty percent fewer output tokens at default thinking.
+
+00:12:20.634 --> 00:12:32.128
+<v Elena>Plus Google opened Antigravity's remote cloud agents and slash-swarm workflows to all developers, not just paid subscribers — fan out parallel Helium workers without roasting your laptop fan.
+
+00:12:32.128 --> 00:12:48.958
+<v Marcus>And yesterday's Google A-I Studio note: on Gemini four Neon paid tiers, cached input tokens now count at just zero point one x toward tokens-per-minute limits. Same price, no code changes, up to ten-x cached throughput and way fewer four-twenty-nine errors.
+
+00:12:48.958 --> 00:13:06.609
+<v Elena>Want zero API bill? The Code highlighted Meta's Muse Glimmer one point five — a thirty-billion-parameter dense multimodal model under Apache two point zero, with text, image, and video input and over a million tokens of context. D-H-H called it an open-weight banger.
+
+00:13:06.609 --> 00:13:30.828
+<v Marcus>Meta open-sourced muse-inference for a three-command local tool-calling server, and reports DeepSWE v-one point one jumping from four point four percent to seventy-four point one percent. Reality check though: the four-bit model plus a million-token K-V cache takes roughly twenty-two gigabytes, so on a thirty-two-gig laptop it competes with Docker and Chrome. Fits in memory does not mean fast.
+
+00:13:30.828 --> 00:13:40.680
+<v Elena>Rounding it out, Mistral dropped Voxtral three point one in public preview: fifty-four-language transcription, thirty-nine-language T-T-S with fifty-plus dialects, and E-U or U-S hosting.
+
+00:13:40.680 --> 00:14:04.078
+<v Marcus>Aggressive pricing — point three five cents a minute for Mini transcription, point four for Small, point eight real-time, and thirteen dollars per million characters for speech. Mistral claims thirty-seven percent fewer errors than ElevenLabs Scribe v-three, though ExplainX notes they did not publish raw methodology, and the two-hundred-millisecond stat only covers transcript delivery after turn detection.
+
+00:14:04.078 --> 00:14:12.700
+<v Elena>Still, DAIS-two error rate dropped from over sixteen percent to eight point eight four. Voice agents just got a lot cheaper.
+
+00:14:14.850 --> 00:14:29.431
+<v Elena>Three clocks to watch: Trump's call on the chip-export bill, Kaiser nurses wrapping up at seven A-M Wednesday, and January first when Illinois' audit law kicks in ahead of the new Congress on January third.
+
+00:14:29.431 --> 00:14:39.430
+<v Marcus>And Simon Willison's holiday reminder: DeepSeek shipped V-three on Christmas Day twenty twenty-four, so keep half an eye on your phone around the turkey.
+
+00:14:39.430 --> 00:14:59.844
+<v Elena>Do not let a benchmark ruin dinner! Huge thanks to Kagi News, licensed under Creative Commons Attribution Non-Commercial, plus The Code, Google A-I Studio, Financial Times, Bloomberg, Quartz, The Guardian, Reuters, TechCrunch, Anthropic, OpenAI, Simon Willison's Weblog, Microsoft Security Blog, Axios, C-N-B-C, Los Angeles Times, ExplainX, and Revelio Labs.
+
+00:14:59.844 --> 00:15:06.093
+<v Marcus>Chapters and transcripts are in your player and on the site. See you tomorrow morning!
+
+00:15:06.093 --> 00:15:06.510
+<v Elena>Bye!
