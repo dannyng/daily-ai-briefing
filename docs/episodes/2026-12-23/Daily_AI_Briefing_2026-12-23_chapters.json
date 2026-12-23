@@ -1,0 +1,29 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 3.15,
+      "title": "Cold Open \u2014 The Monitors Are Gaming the Test"
+    },
+    {
+      "startTime": 60.99,
+      "title": "Inside METR's Audit of Anthropic"
+    },
+    {
+      "startTime": 315.26,
+      "title": "Cyberattacks Hit U.S. States and Ivanti Goes Dark"
+    },
+    {
+      "startTime": 463.18,
+      "title": "Wall Street, Chip Fallout, and the Venture Vacuum"
+    },
+    {
+      "startTime": 635.81,
+      "title": "Dev & Crypto Beat \u2014 Quantum Notes, Open Science, and Laptop Models"
+    },
+    {
+      "startTime": 812.76,
+      "title": "Policy Recess, Holiday Slop Backlash, and Credits"
+    }
+  ]
+}
