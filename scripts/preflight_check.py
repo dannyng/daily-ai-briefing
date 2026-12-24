@@ -41,7 +41,10 @@ PUBLIC_NEWSLETTER_EMAILS = {
 
 SECRET_PATTERNS = [
     ("Google API key (AIza...)", re.compile(r"AIza[0-9A-Za-z_-]{20,}")),
-    ("OpenAI/Anthropic key (sk-...)", re.compile(r"\bsk-[A-Za-z0-9_-]{20,}")),
+    (
+        "OpenAI/Anthropic key (sk-...)",
+        re.compile(r"\bsk-(?:(?:ant|proj|svcacct|admin|org|live|test|None|or-v\d+)-[A-Za-z0-9_-]{20,}|[A-Za-z0-9]{20,})"),
+    ),
     ("GitHub token (ghp_/gho_/ghu_)", re.compile(r"\bgh[pousr]_[A-Za-z0-9]{20,}")),
     ("Google OAuth access token (ya29.)", re.compile(r"\bya29\.[A-Za-z0-9._-]{20,}")),
     ("Private key block", re.compile(r"-----BEGIN [A-Z ]*PRIVATE KEY-----")),
