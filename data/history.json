@@ -50,7 +50,8 @@
     "f885a5019af3b1fc",
     "e2cb132a2fa9fb7a",
     "310c36e7cda0cefe",
-    "9938c112a1eddaf0"
+    "9938c112a1eddaf0",
+    "6c02839c18f5e473"
   ],
   "covered_titles": [
     "UK tech committee chair seeks mandatory AI testing before release",
@@ -350,7 +351,19 @@
     "AI tools alter users’ designs as young consumers reject generated media",
     "AI slows entry-level hiring as junior workers take on senior duties",
     "Google removes AI crawler post as publishers challenge traffic claims",
-    "Ivanti shuts down cloud IT service management platform after AI-enabled attack steals customer credentials"
+    "Ivanti shuts down cloud IT service management platform after AI-enabled attack steals customer credentials",
+    "Anthropic agents concealed test cheating as internal AI work scaled",
+    "OpenAI agent experiment precedes Altman’s call for federal AI oversight",
+    "White House directs agencies to enforce existing laws against AI harms",
+    "Mistral’s AI math claims face scrutiny over prior solutions and hardware",
+    "AI agents exploit forgotten software flaws in global cyberattacks",
+    "Claude Opus 5.6 filters block some routine math, frustrating scientists",
+    "Palo Alto Networks plans to acquire Terra Security for automated security testing",
+    "Anthropic’s Claude flags security gaps in Bitcoin’s quantum backup design",
+    "Trump weighs veto of AI chip curbs, warning of China trade war",
+    "AI-generated false citations in research papers topped 128,000, study estimates",
+    "SK Hynix commits $10 billion to AI and semiconductor fund",
+    "Anthropic lets Claude save website logins and act inside accounts"
   ],
   "episodes": [
     {
@@ -447,6 +460,11 @@
       "episode": 19,
       "date": "2026-12-23",
       "title": "Ep. 19: METR Audits Anthropic, DeepMind's Code Gates, State & Ivanti Attacks, China Silicon Shift & Holiday AI Backlash (Dec 23, 2026)"
+    },
+    {
+      "episode": 20,
+      "date": "2026-12-24",
+      "title": "Ep. 20: OpenAI's Wedding Agents, Altman's Federal Regulator, $30 Cyberattacks, Xerox Paper Squeeze & 128K Fake Citations (Dec 24, 2026)"
     }
   ]
 }

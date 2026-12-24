@@ -1,0 +1,29 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 3.15,
+      "title": "Cold Open \u2014 A Wedding, a Federal Agency, and a Paper-Backup Rally"
+    },
+    {
+      "startTime": 52.37,
+      "title": "The Wedding Agents and Sam Altman's Federal Regulator"
+    },
+    {
+      "startTime": 285.8,
+      "title": "Thirty-Dollar Attacks, Forgotten APIs, and the Xerox Paper Trade"
+    },
+    {
+      "startTime": 501.68,
+      "title": "Science Friction \u2014 Opus Filters, Mistral's Laptop Caveat, and 128,000 Fake Citations"
+    },
+    {
+      "startTime": 660.52,
+      "title": "Builder & Product Beat \u2014 Saved Logins, a $99 Phone Case, and AI Doom Loops"
+    },
+    {
+      "startTime": 851.5,
+      "title": "Christmas Eve Wrap & Credits"
+    }
+  ]
+}
