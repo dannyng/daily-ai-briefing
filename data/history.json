@@ -363,7 +363,19 @@
     "Trump weighs veto of AI chip curbs, warning of China trade war",
     "AI-generated false citations in research papers topped 128,000, study estimates",
     "SK Hynix commits $10 billion to AI and semiconductor fund",
-    "Anthropic lets Claude save website logins and act inside accounts"
+    "Anthropic lets Claude save website logins and act inside accounts",
+    "OpenAI’s Altman renews push for federal AI regulator as critics split",
+    "OpenAI finds spontaneous creative writing in 19 of 47 research tasks",
+    "Trump backs bill requiring cloud-access licenses and chip tracking",
+    "Anthropic market value tops $2 trillion as Claude 5.6 models lift rally",
+    "Anthropic safety systems missed most simulated rogue-agent workflows",
+    "Harvard study finds AI safety tests miss failures across conversations",
+    "India consults on mandatory pre-release safety tests for AI",
+    "Anthropic offers $100 million to test Claude-generated biology hypotheses",
+    "Orlando Health defends systems against AI-enabled cyberattack",
+    "Generative AI weakens entry-level hiring signals, researchers find",
+    "India seeks views on legal responsibility for autonomous AI agents",
+    "ChatGPT, Gemini and Claude account for 86% of growth in AI-site visits"
   ],
   "episodes": [
     {
@@ -465,6 +477,11 @@
       "episode": 20,
       "date": "2026-12-24",
       "title": "Ep. 20: OpenAI's Wedding Agents, Altman's Federal Regulator, $30 Cyberattacks, Xerox Paper Squeeze & 128K Fake Citations (Dec 24, 2026)"
+    },
+    {
+      "episode": 21,
+      "date": "2026-12-25",
+      "title": "Ep. 21: Trump Backs Chip Curbs, Dutch Meta Glasses Ban, 83% Medical Chatbot Caves, Anthropic Hits $2.1T & Apollo 8 Flash (Dec 25, 2026)"
     }
   ]
 }
