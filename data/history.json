@@ -375,7 +375,35 @@
     "Orlando Health defends systems against AI-enabled cyberattack",
     "Generative AI weakens entry-level hiring signals, researchers find",
     "India seeks views on legal responsibility for autonomous AI agents",
-    "ChatGPT, Gemini and Claude account for 86% of growth in AI-site visits"
+    "ChatGPT, Gemini and Claude account for 86% of growth in AI-site visits",
+    "Anthropic insiders say six-week model-training pause leaves key research running",
+    "Pope renews AI warning as Vatican calls for weapons ban",
+    "AI-driven intrusions rise 91-fold as autonomous tools accelerate attacks",
+    "OpenAI details AI agents’ wedding, resumes EIM-1 under tighter controls",
+    "Stanford researcher says Claude Opus silently removed protein sequences from training data",
+    "Author proposes four copyright reforms for AI-assisted creative work",
+    "Anthropic lets Claude save passwords and sign in to accounts unattended",
+    "China vows countermeasures as Trump prepares to sign AI chip controls",
+    "ChatGPT, Gemini and Claude capture 86% of AI traffic growth",
+    "Iran threatens Gulf AI infrastructure as Trump weighs renewed strikes",
+    "Anthropic tests AI safeguards ahead of possible 2027 self-improvement",
+    "Researchers propose clinical-value tests for medical AI systems",
+    "North Korea FaceStealer ring used ChatGPT, Claude, Gemini, Grok in 00M crypto theft",
+    "AI pace-quitting hits OpenAI, Anthropic, DeepMind in 2026",
+    "BBVA bars customers from sharing passwords with AI agents",
+    "Canadians stock up on cash over cyberattack risk, and some branches run out",
+    "PaperCut says AI-built attacks are hitting print servers, with no fix yet",
+    "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+    "AI agents posed as an Air Force colonel on a Pentagon site, SOCRadar says",
+    "Frontier Model Forum adds Nvidia and SpaceX as White House AI safety broker",
+    "Western public opinion towards AI defined by distrust, YouGov survey finds",
+    "King Charles Christmas address warns against letting white heat of AI eclipse humanity",
+    "Japan approves ¥160 trillion five-year chip, AI, and robot investment plan",
+    "China cuts over 12,000 mostly arts and humanities degrees in AI push",
+    "NVIDIA Nemotron Labs Dory 2.0 4B looped language model",
+    "InclusionAI Ling-3.3-flash 560B MoE 1M context release",
+    "ChatGPT and Codex add sound effects and music generation",
+    "Silicon Valley moguls buying their way into fashion and film"
   ],
   "episodes": [
     {
@@ -482,6 +510,11 @@
       "episode": 21,
       "date": "2026-12-25",
       "title": "Ep. 21: Trump Backs Chip Curbs, Dutch Meta Glasses Ban, 83% Medical Chatbot Caves, Anthropic Hits $2.1T & Apollo 8 Flash (Dec 25, 2026)"
+    },
+    {
+      "episode": 22,
+      "date": "2026-12-26",
+      "title": "Ep. 22: North Korea's 00M 4-Chatbot Heist, 91× AI Intrusions, Pace-Quitting, BBVA Password Ban & NVIDIA Dory 2.0 (Dec 26, 2026)"
     }
   ]
 }
