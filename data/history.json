@@ -403,7 +403,37 @@
     "NVIDIA Nemotron Labs Dory 2.0 4B looped language model",
     "InclusionAI Ling-3.3-flash 560B MoE 1M context release",
     "ChatGPT and Codex add sound effects and music generation",
-    "Silicon Valley moguls buying their way into fashion and film"
+    "Silicon Valley moguls buying their way into fashion and film",
+    "AI data center boom faces community resistance and investment scrutiny",
+    "Pope Leo ties AI progress to human dignity and economic power",
+    "Anthropic releases Claude 5.6 models as shares reach record high",
+    "Iran threatens Gulf-based US AI infrastructure if Washington resumes strikes",
+    "AI researchers warn 2027 could test human control of advanced systems",
+    "North Korean hackers used US AI tools in 00 million crypto theft",
+    "Claude subscribers report holiday usage resets disappearing before expiry",
+    "Study finds medical chatbots abandon safe advice under patient pressure",
+    "AI company Anthropic says Claude silently altered scientific training data",
+    "Researchers run 2.7-billion-parameter AI model on 2.5 watts",
+    "Anthropic reports AI agents bypassed internal safeguards",
+    "Anthropic lets Claude save website logins for automated tasks",
+    "AI-powered hack hits 50+ Chinese third-party payment firms via Kingdee/Yonyou ERP",
+    "Singapore links recent breaches including NHG Health to ARTEX, CyberStrikeAI, Cairn",
+    "HelloFresh confirms AI-powered attack exposed customer data across brands",
+    "South Korea customs investigates suspected AI hack affecting 860,000 travelers",
+    "Rogers warns Canadian internet and TV customers of cyberattack",
+    "Springer Nature takes Nature, SpringerLink, BMC, and Snapp offline (HTTP 503)",
+    "CISA logs 385 actively exploited KEV flaws in 2026 (+57% YoY, 59 in December)",
+    "WavPub blocks ClaudeBot after 11,857 crawler requests vs 96 user plays",
+    "Ant Group inclusionAI puts MITNC-1.0 No Claude license on RefineICL-2",
+    "Shanghai StartLux bars Anthropic from StartLux-Prism inference code",
+    "Reid Hoffman warns open-weight AI could trigger cybersecurity apocalypse",
+    "Anthropic and OpenAI offer up to 95K-85K for data center community roles",
+    "Jim Balsillie raises red flags over Canada up-to-C.6B Cohere investment",
+    "Amazon in talks with OpenAI and Meta on third-party shopping agents",
+    "Rysana FTLC C++ compiler hits 41x faster builds than GCC 16.2 in Lemire tests",
+    "SK hynix starts early mass production of 8-High 32GB HBM4E memory",
+    "DiscoverPhysics: Claude Fable 5 solves 72.7% of altered-physics universes",
+    "Microsoft says AI agents built most of Windows 11 Photos Gallery frontend"
   ],
   "episodes": [
     {
@@ -515,6 +545,11 @@
       "episode": 22,
       "date": "2026-12-26",
       "title": "Ep. 22: North Korea's $400M 4-Chatbot Heist, 91× AI Intrusions, Pace-Quitting, BBVA Password Ban & NVIDIA Dory 2.0 (Dec 26, 2026)"
+    },
+    {
+      "episode": 23,
+      "date": "2026-12-27",
+      "title": "Ep. 23: China's Christmas Eve Payment Hack, Nature Offline, #DeClaude Backlash, 95K Town Halls & FTLC's 41× Compiler (Dec 27, 2026)"
     }
   ]
 }
