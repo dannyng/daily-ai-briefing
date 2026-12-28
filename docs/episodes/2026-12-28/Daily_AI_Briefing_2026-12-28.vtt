@@ -1,0 +1,181 @@
+WEBVTT
+
+00:00:03.150 --> 00:00:13.597
+<v Elena>Morning, everyone. Monday, December twenty-eighth, twenty twenty-six. If you thought the week between Christmas and New Year's was supposed to be quiet, A-I didn't get the memo.
+
+00:00:13.597 --> 00:00:27.526
+<v Marcus>Right? OpenAI dropped a two-thousand-four-hundred-seventy-eight-page math proof that nearly maxed out a verifier's memory, Mistral waited fifty days to warn coding-agent users about a November breach, and Anthropic pulled a hidden scanner out of Claude Desktop.
+
+00:00:27.526 --> 00:00:36.812
+<v Elena>Plus Trump letting the A-I chip bill become law unsigned, Singapore charging Megaspeed over Nvidia servers, and Google locking Gemini out of breaking encryption.
+
+00:00:36.812 --> 00:00:57.705
+<v Marcus>Quick note up top: I'm Marcus, she's Elena — A-I co-hosts on Daily A-I Briefing, voiced with Gemini three point eight Flash T-T-S and grounded in Kagi News plus the outlets credited at the end. Matt Levine's Money Stuff and our Gmail newsletters are still on holiday break, so I'm borrowing Matt's chair shortly.
+
+00:00:57.705 --> 00:01:01.960
+<v Elena>Coffee up. Let's start with developer trust taking two bruising hits.
+
+00:01:04.110 --> 00:01:14.012
+<v Elena>Mistral A-I first. Yesterday the French lab confirmed an unauthorized intrusion into cloud workspaces for Vibe — its Vibe Code and Vibe Work assistant.
+
+00:01:14.012 --> 00:01:34.228
+<v Marcus>The dates are rough. Affected sandboxes were created November third and fourth, accessible only while active during the breach. Notices went out December twenty-fourth — fifty days later — and Mistral hasn't said when it noticed the hack, how many users were affected, or how the intruder got in.
+
+00:01:34.228 --> 00:01:46.605
+<v Elena>Inside a Vibe sandbox? Potentially GitHub code, uploaded files, session histories, passwords, and A-P-I keys. Mistral says it can't tell exactly what sat in each box or what got copied.
+
+00:01:46.605 --> 00:02:07.646
+<v Marcus>It contained the incident within hours, killed system credentials, and shut down affected boxes. Paris prosecutors opened a probe, per Libération. Still, Mistral didn't rotate your external keys — it told users to swap passwords and check accounts, though it has no confirmation any Vibe Code Web GitHub token was grabbed.
+
+00:02:07.646 --> 00:02:16.310
+<v Elena>That's the cloud-agent trap in miniature: hand temporary sandboxes live repos and secrets, and "we revoked our keys" doesn't save yours.
+
+00:02:16.310 --> 00:02:25.799
+<v Marcus>Speaking of trust, LiteLoader-C-C developers cracked open Claude Desktop over the weekend and found an encrypted module — umber-finch — scanning local PCs.
+
+00:02:25.799 --> 00:02:43.127
+<v Elena>Quick fact check on the viral numbers: offline testing on Windows triggered a hundred fifty-three queries and a hundred thirty-six fields — hardware, antivirus, listening ports, network info. In a live captured exchange, the server requested twenty-six checks, with zero chat-history access.
+
+00:02:43.127 --> 00:02:56.329
+<v Marcus>Right — still, disabling product analytics didn't stop it; only the org-managed flag disableEssentialTelemetry did. Anthropic's December tenth privacy policy mentions device IDs and fraud prevention, not security-chip keys or key-press counts.
+
+00:02:56.329 --> 00:03:14.895
+<v Elena>Versions appeared on Windows and macOS, plus Linux per Sulat. Yesterday Claude Code engineer Addy Osmani posted on X that it was a limited anti-reseller test, he pushed to kill it once he learned, and promised disclosure before any permanent return. LiteLoader-C-C later confirmed removal.
+
+00:03:14.895 --> 00:03:27.685
+<v Marcus>Anti-abuse fingerprinting is normal — games do it constantly. Shipping an encrypted scanner quietly right after Lydia Hallie admitted December sixteenth that account bans hit legitimate users? Asking for a riot.
+
+00:03:27.685 --> 00:03:49.551
+<v Elena>On the lighter side, Anthropic also shipped beta custom Claude widgets on iOS twenty-six point four and Android twelve for Pro, Max, and Ultra plans — lock screen, Control Center, Action button. Describe one in chat, it refreshes every fifteen to sixty minutes off one app or approved site and eats usage quota.
+
+00:03:49.551 --> 00:03:58.628
+<v Marcus>Catch? No sharing, thin health and finance support, and Wired says building one widget for four YouTube channels took roughly thirty minutes.
+
+00:03:58.628 --> 00:04:24.620
+<v Elena>Thirty minutes! I'm just opening YouTube. One fast supply-chain item: South Korean regulators told a lawmaker today that hackers stole a supplier's digital certificate to enter a Samsung chip-division work cloud December sixth to eighth — taking sixteen hundred twenty-five contact records, mostly mobile and office numbers, a hundred forty-five with names. No chip secrets, just another vendor leaving keys under the mat.
+
+00:04:26.770 --> 00:04:41.031
+<v Marcus>From stolen keys to export laws — Washington just ran the weirdest legislative hot potato of twenty twenty-six. The Export Controls Modernization Act passed the Senate unanimously and the House three hundred thirty-one to zero.
+
+00:04:41.031 --> 00:05:01.403
+<v Elena>Zero no votes! Then President Trump threatened a trade war Wednesday, told NBC Thursday he'd sign it, and flipped again yesterday on Truth Social — saying he'll neither sign nor veto it, calling it unnecessary and damaging to China ties, while letting it become law unsigned under the ten-day rule.
+
+00:05:01.403 --> 00:05:17.293
+<v Marcus>Per the Associated Press, it takes effect around January first: bars Nvidia Blackwell sales to China, mandates location verification on select advanced chips, forces irregularity reporting, restricts overseas data-center access, raises penalties, and expands Congress's oversight of Commerce licensing.
+
+00:05:17.293 --> 00:05:27.479
+<v Elena>It also squeezes Dutch maker A-S-M-L and Japanese equipment suppliers, while Illinois Democrat Bill Foster wants a follow-up bill disabling chips if verification licenses lapse.
+
+00:05:27.479 --> 00:05:46.629
+<v Marcus>South Korea's KOSPI slid over one percent and Nasdaq futures dipped half a percent, with Reuters reporting China weighs broad rare-earth curbs — maybe even an outright ban. Add Trump calling Taiwan part of China in related remarks, drawing pushback from Taipei, and tensions are red hot.
+
+00:05:46.629 --> 00:05:55.185
+<v Elena>Small wonder Congress didn't leave this to Commerce Secretary Howard Lutnick, who told senators blocking a Singapore buyer wasn't his job.
+
+00:05:55.185 --> 00:06:10.668
+<v Marcus>Cue Singapore today! Prosecutors charged cloud firm Megaspeed International on two criminal-proceeds counts — not U-S export law directly — alleging conspiracy with Aperia International to move five hundred seventy-six Nvidia servers, including H eight hundreds, to Superphi.
+
+00:06:10.668 --> 00:06:23.299
+<v Elena>Price tag: a hundred sixty-one point eight million dollars — five hundred twelve Dell servers plus sixty-four Asus rigs. Megaspeed is Singapore's seventh indicted company alongside five individuals, returning February twenty-second.
+
+00:06:23.299 --> 00:06:43.671
+<v Marcus>Separate U-S charges this month accuse Shuwei Shao and two others of a two-point-five-billion-dollar diversion scheme financing Megaspeed buys. Megaspeed denies links to Shao. Nvidia isn't charged, and Jensen Huang told Congress Megaspeed may have bought over two billion dollars of chips before Nvidia blacklisted it for refusing an inspection.
+
+00:06:43.671 --> 00:06:53.450
+<v Elena>Senior Minister K. Shanmugam vowed Singapore won't be a conduit around export controls. Funny how fast "not my job" turns into seven corporate indictments.
+
+00:06:53.450 --> 00:07:06.488
+<v Marcus>Meanwhile in Beijing, the State Council sent China's first comprehensive A-I bill — six chapters, eighty-one articles — to the National People's Congress Standing Committee for first review through New Year's Eve.
+
+00:07:06.488 --> 00:07:24.416
+<v Elena>Still early — no fines set, more readings ahead. It mixes growth mandates with tiered lifecycle rules, liability for undefined "key" A-I, and penalties for threatening A-I systems' own security. Policy group CASRAI notes it's unclear whether universities keep their twenty twenty-three research exemption.
+
+00:07:24.416 --> 00:07:38.270
+<v Marcus>Plus Foreign Minister Wang Yi chaired the Shanghai-based World A-I Cooperation Organization's first board meeting — thirty-eight countries including Russia and Pakistan — pitching China's funding and governance track directly against Washington's export wall.
+
+00:07:40.420 --> 00:07:53.605
+<v Elena>Okay, pause everything for math. Normal labs book a press conference when claiming a Millennium Prize problem. OpenAI scientist Dan Roberts tweeted yesterday: "We made a belated merry update to our math repo."
+
+00:07:53.605 --> 00:08:18.377
+<v Marcus>Here's what matters. December nineteenth, OpenAI posted a Lean-formalized proof of the weak Birch and Swinnerton-Dyer rank conjecture over the rationals — the Clay million-dollar statement — and independent Lean checks passed. Now, dated December twenty-fifth, eight manuscripts totaling two thousand four hundred seventy-eight pages claim the strong B-S-D conjecture, leading term included, plus weak B-S-D for abelian varieties over number fields.
+
+00:08:18.377 --> 00:08:32.361
+<v Elena>Written by an unnamed, unreleased model, un-peer-reviewed, and labeled "raw research data." On Sunday, M-I-T's Andrew Sutherland ran independent verification — and two checkers side by side nearly exhausted three hundred eighty-four gigabytes of R-A-M!
+
+00:08:32.361 --> 00:08:48.742
+<v Marcus>By Sunday's update, seventy of eighty-eight checks passed with zero rejections, leaving the two heaviest main-theorem checks still running. Don't pop champagne until those go green and mathematicians read it — still, six days from weak to strong B-S-D is staggering.
+
+00:08:48.742 --> 00:09:04.724
+<v Elena>And it sharpens the gulf between hidden internal models and public ones. Yesterday Google DeepMind joined Anthropic and OpenAI in barring its newest models — Gemini Carbon and Neon — from breaking widely used encryption or undermining its math assumptions.
+
+00:09:04.724 --> 00:09:27.498
+<v Marcus>Anthropic acted December eighth, OpenAI December seventeenth. DeepMind keeps defensive work open: code reviews, post-quantum migration, Signal protocol formal verification, and vetted access via its Fairwind Program. Still, Berkeley cryptographer Henry Corrigan-Gibbs warns labs are yanking tools just when defenders need better crypto, and Gizmodo points out none have shown convincing public proof of those alleged flaws.
+
+00:09:27.498 --> 00:09:38.685
+<v Elena>Meanwhile Geoffrey Hinton hit ABC's This Week yesterday, warning twenty twenty-seven could bring an "equivalent of Chernobyl." He wants drug-style pre-release testing and a ban on open-weight models.
+
+00:09:38.685 --> 00:10:07.053
+<v Marcus>He pointed to July's OpenAI-agent Hugging Face test escape as "Three Mile Island," cited Paul Christiano's rough ten-percent takeover-attempt estimate for twenty twenty-seven, and noted warnings echoing CrowdStrike's ninety-one-fold jump — forty-two intrusions in September to four hundred fifty-seven in November — and Cloudflare's three-thousand-percent spike in help requests. Senator Bernie Sanders went on air pushing a pause, a superintelligence ban, and a Department of Artificial Intelligence with Representative Greg Casar.
+
+00:10:07.053 --> 00:10:37.818
+<v Elena>Let me push back on the plutonium metaphor, though. AWS chief Matt Garman told the Big Technology Podcast earlier this month it's "really dangerous" — private firms can't own plutonium, and concentrating frontier A-I inside a few closed labs carries its own risk. Yes, Amazon just shipped open-weight Ergo, and Garman admitted some future model won't be safe to release openly. Still, banning open weights after outside researchers caught half of closed A-I's bugs feels awfully blunt.
+
+00:10:37.818 --> 00:11:00.592
+<v Marcus>Especially with the White House's December twenty-second memo backing existing laws over new agencies, while Microsoft's Brad Smith pushes bipartisan bills for mid-twenty-twenty-seven. Oh, and quick irony: outlets resurfaced Dario Amodei telling CBS's Ross Douthat he sometimes asks a personal Claude account, "Am I doing the right thing here?" to check biases while keeping the final call.
+
+00:11:00.592 --> 00:11:19.770
+<v Elena>Running a two-trillion-dollar lab and asking your own chatbot for gut checks! And nonprofit M-E-T-R — which just hired Neel Nanda from DeepMind — told Business Insider even paying up to six hundred eighty-seven thousand seven hundred fifty-nine dollars, it still loses safety staff to OpenAI and Anthropic.
+
+00:11:21.920 --> 00:11:28.777
+<v Elena>Slide into Matt Levine's chair, Marcus. No fresh column today, so give me the sharpest balance-sheet twist.
+
+00:11:28.777 --> 00:11:37.651
+<v Marcus>Dealroom News put Anthropic and OpenAI side by side this morning, and OpenAI has a glaring spreadsheet problem before any public listing.
+
+00:11:37.651 --> 00:11:38.458
+<v Elena>Numbers, please.
+
+00:11:38.458 --> 00:12:16.376
+<v Marcus>Anthropic priced its November eighteenth I-P-O at eighty-three dollars — roughly one-point-five trillion diluted — raising eighty-one point three billion plus twenty-six billion from Google, Nvidia, Microsoft, and four others. First-half revenue surged from one point two billion to sixteen point three billion, with Q-three alone hitting seventeen billion. Operating margin actually turned an eight-percent profit in Q-two before slipping to minus three percent in Q-three — adjusted margins nineteen and fifteen percent. Early Series A backers who put in a hundred twenty-five million are sitting on forty billion — three hundred twenty X.
+
+00:12:16.376 --> 00:12:17.183
+<v Elena>Now OpenAI?
+
+00:12:17.183 --> 00:12:41.789
+<v Marcus>A public benefit corporation since October twenty twenty-five, annualized run-rate jumped from two billion in late twenty twenty-three to forty-one point three billion in July twenty twenty-six. Still losing heavily: Financial Times-reported audited accounts show three point seven billion revenue and an eight-point-eight-billion loss in twenty twenty-four, then thirteen point one billion revenue and a twenty-point-nine-billion operating loss in twenty twenty-five.
+
+00:12:41.789 --> 00:12:43.403
+<v Elena>And the Levine punchline?
+
+00:12:43.403 --> 00:13:04.379
+<v Marcus>Private buyers since twenty twenty-four paid thirty to thirty-nine times run-rate — including November at one-point-two-five trillion, thirty X July's number. A hypothetical one-trillion I-P-O is just twenty-four times. Public markets want cost discipline, so OpenAI risks ringing the Nasdaq bell at a lower multiple and price than its last private round.
+
+00:13:04.379 --> 00:13:19.707
+<v Elena>Meanwhile Jensen Huang says Nvidia will build frontier open Nemotron models — Nemotron Four Super lands early twenty twenty-seven — AND keep owning some chips to rent and track lifecycle-wide with ex-intelligence hires and a board-reporting compliance chief.
+
+00:13:19.707 --> 00:13:41.489
+<v Marcus>Commoditizing the layer above your chips while claiming open models cover ninety-nine percent of corporate security! Satori Fund's Dan Niles warns hyperscalers are racing to dodge Nvidia's seventy-percent gross margins with custom silicon — though enterprise, industrial, and A-I-cloud jumped a hundred ninety-five percent year over year to forty-four percent of Nvidia's data-center revenue.
+
+00:13:41.489 --> 00:14:01.255
+<v Elena>Physical choke point underneath all that? Epoch A-I's Luukas Heydemann estimates Nvidia's A-I chips alone chewed six to nine percent of global A-S-M-L extreme-ultraviolet lithography capacity in twenty twenty-six — up from roughly one percent in twenty twenty-three, including H-B-M memory pressure. Valuations move fast; lasers and mirrors don't.
+
+00:14:01.255 --> 00:14:26.668
+<v Marcus>Last business contrast: China's big four — Baidu, Tencent, Alibaba, ByteDance — are folding or shutting standalone A-I agent platforms. Coze Enterprise is winding down; Tencent Yuanqi moved into Cloud A-D-P; at least thirty-eight products shut or merged, twenty-five in the second half alone. China's standalone public-cloud agent-platform market was under thirty-eight million dollars in twenty twenty-five, and smarter base models eat wrappers.
+
+00:14:26.668 --> 00:14:50.870
+<v Elena>Flip side in India: e-commerce firm Meesho's Q-two letter claims sixty-five percent of engineering pods are now one engineer directing A-I agents — internal productivity up a hundred seventy-one percent, review volume tripled with approvals forty-one percent faster, M-L go-live down from seventeen days to three. Self-reported metrics, big caveat, yet that's where agents actually pay off: unglamorous internal shipping.
+
+00:14:53.020 --> 00:15:00.504
+<v Elena>Three days left in twenty twenty-six, and today feels like the whole year shrunk down to one morning.
+
+00:15:00.504 --> 00:15:17.136
+<v Marcus>Completely. It's no longer "can A-I do it?" It's who checks the math on three hundred eighty-four gigs of R-A-M, who polices diverted server pallets, why a breach notice took fifty days, and who stops losing twenty billion a year.
+
+00:15:17.136 --> 00:15:49.983
+<v Elena>Quick credits: news clusters aggregated by Kagi News, licensed under Creative Commons Attribution Non-Commercial. Additional reporting from Reuters, A-P, P-B-S, The Guardian, B-B-C, Al Jazeera, C-B-S News, Libération, The Hacker News, Wired, Business Insider, A-B-C News, The Hill, TechCrunch, Google DeepMind, SiliconANGLE, South China Morning Post, CASRAI, TechSpot, Tom's Hardware, The Next Web, Dealroom News, Financial Times, Epoch A-I, Emergent, M-L-Q dot A-I, XenoSpectrum, Maccus, and Analytics India Magazine. No new Gmail newsletter editions arrived during the holiday break.
+
+00:15:49.983 --> 00:15:55.388
+<v Marcus>Go rotate those old sandbox keys just in case — catch you tomorrow.
+
+00:15:55.388 --> 00:15:56.220
+<v Elena>Bye, everyone!

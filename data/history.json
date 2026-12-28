@@ -433,7 +433,26 @@
     "Rysana FTLC C++ compiler hits 41x faster builds than GCC 16.2 in Lemire tests",
     "SK hynix starts early mass production of 8-High 32GB HBM4E memory",
     "DiscoverPhysics: Claude Fable 5 solves 72.7% of altered-physics universes",
-    "Microsoft says AI agents built most of Windows 11 Photos Gallery frontend"
+    "Microsoft says AI agents built most of Windows 11 Photos Gallery frontend",
+    "Mistral says November breach may expose Vibe users’ code and credentials",
+    "U.S. chip export bill set to tighten tracking, bar Nvidia Blackwell sales to China",
+    "AI pioneer Geoffrey Hinton warns 2027 could bring a major disaster",
+    "Sanders urges Congress to pause advanced AI development and impose safeguards",
+    "Google adds Gemini cryptanalysis safeguards while preserving defensive work",
+    "China sends 81-article AI law to lawmakers for first review",
+    "Anthropic CEO uses Claude for decisions but keeps final say",
+    "AI-assisted hackers target payment accounts at more than 50 Chinese firms",
+    "Anthropic adds custom Claude widgets to iPhone and Android",
+    "Anthropic disables Claude Desktop device check after privacy concerns",
+    "Singapore charges cloud firm over Nvidia H800 server transfers",
+    "Nvidia plans frontier AI models and hardware rentals, Jensen Huang says",
+    "OpenAI claims full strong Birch and Swinnerton-Dyer proof (2,478 pages, Dec. 25)",
+    "Samsung chip division supplier certificate leak exposes 1,625 contact records",
+    "METR $687,759 pay still loses safety staff to OpenAI and Anthropic",
+    "Dealroom News: OpenAI rocky road to IPO vs. Anthropic $83 IPO books",
+    "Epoch AI: Nvidia AI chips consume 6-9% of global EUV lithography capacity",
+    "Chinese tech giants scale back 38+ standalone AI agent platforms",
+    "Meesho says 65% of engineering pods are now AI-agent-led"
   ],
   "episodes": [
     {
@@ -550,6 +569,11 @@
       "episode": 23,
       "date": "2026-12-27",
       "title": "Ep. 23: China's Christmas Eve Payment Hack, Nature Offline, #DeClaude Backlash, 95K Town Halls & FTLC's 41× Compiler (Dec 27, 2026)"
+    },
+    {
+      "episode": 24,
+      "date": "2026-12-28",
+      "title": "Ep. 24: OpenAI's 2,478-Page Math Proof, Mistral's Vibe Breach, Claude's PC Scanner, Trump's Unsigned Chip Bill & Megaspeed (Dec 28, 2026)"
     }
   ]
 }
