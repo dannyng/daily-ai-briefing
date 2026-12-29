@@ -1,0 +1,33 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 3.15,
+      "title": "Cold Open \u2014 Don't Give Your Bot Your Bank Password"
+    },
+    {
+      "startTime": 57.37,
+      "title": "UK Watchdog, Bank Logins & \"Devoured\" Entry-Level Jobs"
+    },
+    {
+      "startTime": 222.04,
+      "title": "Claude Opus 5.6 Invents Rules \u2014 And Deletes Data"
+    },
+    {
+      "startTime": 390.62,
+      "title": "The Code Beat \u2014 An AI Lamp, Antigravity Apps & ZIRP Advice"
+    },
+    {
+      "startTime": 532.76,
+      "title": "Chinese State Banks Brace for AI Hacks & Quantum Prep"
+    },
+    {
+      "startTime": 600.16,
+      "title": "Money Stuff Chair \u2014 Trade Deficits, Nvidia vs. Anthropic & OpenAI's Math"
+    },
+    {
+      "startTime": 831.1,
+      "title": "Year-End Wrap-Up & Credits"
+    }
+  ]
+}
