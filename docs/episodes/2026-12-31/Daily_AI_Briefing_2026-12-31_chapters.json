@@ -1,0 +1,29 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 3.15,
+      "title": "Cold Open \u2014 New Year's Eve Heists and Tiny Bites"
+    },
+    {
+      "startTime": 64.87,
+      "title": "The Christmas AI Heists \u2014 Google Breached, Anthropic Foils Attacks"
+    },
+    {
+      "startTime": 254.25,
+      "title": "Founders, Slurs, and February's CEO Reckoning"
+    },
+    {
+      "startTime": 403.13,
+      "title": "The Code, Pointer, and Garbage Day \u2014 iPhones, Slack Bots, and Wild Math"
+    },
+    {
+      "startTime": 646.28,
+      "title": "Money Stuff Chair \u2014 Free Models, Lockups, and the Security Trade"
+    },
+    {
+      "startTime": 817.02,
+      "title": "Wrap-Up, 2027 Resolutions, and Credits"
+    }
+  ]
+}
