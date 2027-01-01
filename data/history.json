@@ -482,7 +482,19 @@
     "Garbage Day (Dec 30, 2026): 20 Worst Things On The Internet In 2026 (Liquid Death sCream Soda wipes, McDonald's CEO Big Arch)",
     "Cybersecurity stocks rally Dec 30-31 on Google and Anthropic incidents (CRWD, PANW, OKTA, NET, RBRK)",
     "Google TPUs, Broadcom 5-10 GW Anthropic deal, and Claude Mythos porting to AMD MI355X challenge Nvidia CUDA moat",
-    "Cathie Wood ARK (83,696 shares) and Jim Cramer (245 shares) buy Anthropic (ANT); Ed Yardeni free-model warning"
+    "Cathie Wood ARK (83,696 shares) and Jim Cramer (245 shares) buy Anthropic (ANT); Ed Yardeni free-model warning",
+    "SpaceX used Anthropic’s Claude to train Grok, reports say",
+    "Anthropic says it blocked attacks, will prioritize security in 2027",
+    "Anthropic shifts staff to AI security after Google code theft",
+    "Former U.S. attorney general urges AI oversight after Meta chief's remarks",
+    "AI cryptanalysis drives costly encryption upgrades across banks and crypto",
+    "Microsoft AI chief warns 2027 could bring rogue-agent cyber crisis",
+    "AI agents, cyber breaches and data-center backlash reshape 2026 debate",
+    "Five governors propose AI shutdown powers and developer liability rules",
+    "New state AI safety laws set reporting and oversight rules for 2027",
+    "Face-recognition studies find varied training reduces bias and improves facial geometry recognition",
+    "Microsoft AI chief forecasts 2027 control crisis and medical advances",
+    "Australian writer steps away as journals withdraw work over AI allegations"
   ],
   "episodes": [
     {
@@ -614,6 +626,11 @@
       "episode": 26,
       "date": "2026-12-31",
       "title": "Ep. 26: Google's Christmas Gemini Breach, Anthropic Foils Attacks, 18M-Line Math Proof & Cyber Stocks Rally (Dec 31, 2026)"
+    },
+    {
+      "episode": 27,
+      "date": "2027-01-01",
+      "title": "Ep. 27: SpaceX's Half-Price Grok 5, The $120.5B Claude Paradox, $25B Encryption Scramble & 44 New AI Laws (Jan 1, 2027)"
     }
   ]
 }
