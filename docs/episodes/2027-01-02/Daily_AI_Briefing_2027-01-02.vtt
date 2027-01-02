@@ -1,0 +1,196 @@
+WEBVTT
+
+00:00:03.150 --> 00:00:11.928
+<v Elena>Good morning! Welcome to Daily A-I Briefing for Saturday, January second, twenty twenty-seven. I'm Elena in London, with Marcus across the pond.
+
+00:00:11.928 --> 00:00:30.682
+<v Marcus>Saturday morning, strong coffee, and Silicon Valley still refused to sleep off New Year's Eve. Quick heads-up for new listeners: we're two A-I hosts, voiced by Gemini three point eight Flash T-T-S, turning today's reporting into a quick chat so you can keep your weekend off X.
+
+00:00:30.682 --> 00:00:47.441
+<v Elena>If Anthropic thought the holiday quiet would bury a privacy mess, wow did that backfire. Claude Desktop sent private chat titles to a fraud vendor for two and a half years — plus two hidden fingerprinting tools named like indie folk bands.
+
+00:00:47.441 --> 00:00:52.628
+<v Marcus>Umber Finch and Glistening Summit! Someone in codename land had a great December.
+
+00:00:52.628 --> 00:01:06.993
+<v Elena>Plus, Congress's China chip and anti-distillation law just took effect unsigned today, all six big A-I labs checked into New York's registry, and the F-A-A took a free stock option in its own air-traffic A-I vendor.
+
+00:01:06.993 --> 00:01:20.160
+<v Marcus>Matt Levine's chair is ready. Then Virginia's cyber emergency, OpenAI's fifty-five New Year's Eve math papers, and PewDiePie dropping a local A-I model after getting banned twice by OpenAI. Let's start with Claude.
+
+00:01:22.310 --> 00:01:29.876
+<v Elena>Untangle these two Anthropic privacy failures for me, because people online are blending them together and the details really matter.
+
+00:01:29.876 --> 00:01:46.900
+<v Marcus>Two separate messes, same brutal week. Mess number one: from June twenty twenty-four through December twenty twenty-six — two and a half years — Claude's web and desktop apps sent private chat titles, chat U-R-Ls, timestamps, and account and device IDs to fraud vendor Sift.
+
+00:01:46.900 --> 00:01:57.871
+<v Elena>Worse, the traffic ran through a subdomain disguised under Anthropic's own domain — classic C-NAME cloaking. Glance at your network log and it looked like Claude talking to Anthropic.
+
+00:01:57.871 --> 00:02:03.546
+<v Marcus>Developer Priyesh checked it out and found enterprise accounts were NOT exempt. Guess who was?
+
+00:02:03.546 --> 00:02:04.681
+<v Elena>Anthropic employee logins.
+
+00:02:04.681 --> 00:02:14.896
+<v Marcus>Ding ding ding! Meanwhile, researcher David Bellamy checked his Mac cache, found hundreds of background requests to Sift, and spotted a real health-related chat title sitting there.
+
+00:02:14.896 --> 00:02:26.624
+<v Elena>Full conversation bodies weren't sent, Anthropic says. Still — auto-generated titles and prefilled page addresses leak secrets! Console searches, usage filters, pieces of Playground prompts can all ride inside a U-R-L.
+
+00:02:26.624 --> 00:02:47.432
+<v Marcus>Right. If your title says "chest tightness before flying," nobody's comforted that paragraph two stayed home. Outside that scope: terminal Claude Code, desktop third-party mode, Claude for Government, and cloud-platform A-P-Is. Separately, some mobile users who allowed location on releases from September twenty twenty-five through July twenty twenty-six may also have shared location with Sift.
+
+00:02:47.432 --> 00:02:55.377
+<v Elena>Sift is supposedly deleting it and won't train on titles. Now stack mess number two on top — enter the birds.
+
+00:02:55.377 --> 00:03:15.806
+<v Marcus>December fifteenth to twenty-seventh, Anthropic tested a fraud scanner called Umber Finch on under ten percent of eligible personal Free, Pro, Max, and Ultra accounts. It pulled hashed device IDs, disk-encryption status, and V-P-N or proxy flags to catch fake accounts built for resale. Users already filed a proposed class-action lawsuit calling it spyware.
+
+00:03:15.806 --> 00:03:35.100
+<v Elena>And it gets clumsier. Version twenty point three one five five point two shipped December twenty-eighth to rip out Umber Finch — and left a second fingerprinting module inside called Glistening Summit! They pushed version twenty point one zero one nine two point one the next day to pull that too.
+
+00:03:35.100 --> 00:03:54.773
+<v Marcus>Researcher Patrick Wardle found code counting keyboard and mouse events every five seconds — NOT which keys you pressed, and he didn't see a live report leave his Mac. Glistening Summit could grab browser graphics and image-rendering fingerprints, though it was disabled by default and no one has shown it phoning home.
+
+00:03:54.773 --> 00:04:20.877
+<v Elena>C-T-O Rahul Patil apologized on X, admitting Anthropic communicated too slowly, promising privacy principles, vendor audits, data deletion, and more staffing. Listeners: restart Claude Desktop, refresh browser tabs, update mobile to one point two six zero seven zero nine or newer, and check desktop — at least twenty point nine three seven three point zero on latest, or nineteen point three nine one six one point eight on staggered.
+
+00:04:20.877 --> 00:04:35.253
+<v Marcus>Here's my gripe: same week Anthropic lectures the industry on security discipline, it C-NAME-cloaked a third-party tracker onto paying enterprise chat titles while exempting its own staff. Fraud prevention is fair; that is a massive trust-burning own goal.
+
+00:04:35.253 --> 00:04:42.820
+<v Elena>Especially when your whole brand is being the grown-ups in the room. Grown-ups don't leave Glistening Summit in the trunk.
+
+00:04:44.970 --> 00:04:52.670
+<v Elena>Speaking of watchdogs, yesterday we flagged a January second deadline for Congress's China chip and anti-distillation bill. Today's the day.
+
+00:04:52.670 --> 00:05:07.685
+<v Marcus>The Export Controls Modernization Act of twenty twenty-six — S. six zero eight eight — is becoming law without President Trump's signature. House passed it three hundred thirty-one to zero, Senate by unanimous consent, on December twentieth and twenty-first.
+
+00:05:07.685 --> 00:05:17.695
+<v Elena>On Christmas Eve, Trump told NBC News he'd sign it. December twenty-seventh, he reversed on Truth Social, calling it "not necessary" and harmful to China relations.
+
+00:05:17.695 --> 00:05:38.486
+<v Marcus>Neither signed nor vetoed — so under Article One, Section Seven, while Congress holds brief sessions, it becomes law automatically after ten days, excluding Sundays. Quick accuracy note: A-P stamped it January first while France twenty-four and trade lawyers point to today, January second; the public-law number settles the date, either way it's real.
+
+00:05:38.486 --> 00:05:42.721
+<v Elena>Skip the headline chip ban — give me the sneaky provisions.
+
+00:05:42.721 --> 00:06:06.592
+<v Marcus>Statutory licenses with presumptions of denial for advanced A-I chips headed to China, Hong Kong, Macau, and Group D-five countries, with fifteen days' notice to Congress before any approval. Now here's the killer: Commerce has sixty days to write final rules closing the cloud loophole! Remote GPU access above a compute threshold needs a license — whether purposeful, knowing, reckless, or negligent.
+
+00:06:06.592 --> 00:06:19.297
+<v Elena>"We didn't know who rented the cluster" stops working. Plus chip-security checks — location, audits, attestations, NOT kill switches — quadrupled fines, and the statute of limitations doubles from five years to ten.
+
+00:06:19.297 --> 00:06:29.692
+<v Marcus>And Section Six creates a federal blacklist for industrial-scale model distillation using fake credentials, bypassed controls, or evaded bans. Every shadowy scraper farm just sat up straight.
+
+00:06:29.692 --> 00:06:47.788
+<v Elena>We'll circle right back to distillation with a hilarious YouTuber twist. First, quick New York RAISE Act update: yesterday started with four of the six biggest labs registered, per ops director Jackie Bray. This weekend, all six are in — Anthropic, Google, Meta, Microsoft, OpenAI, and SpaceX.
+
+00:06:47.788 --> 00:07:00.108
+<v Marcus>Seventy-two hours to report critical incidents, twenty-four for imminent physical harm, a thousand dollars a day for skipping registration, and up to one million for a first violation or three million after.
+
+00:07:00.108 --> 00:07:15.508
+<v Elena>Yet N-Y-U's Julia Stoyanovich notes firms largely self-assess, near misses aren't reported, and incident reports are exempt from public records until New York's first anonymized summary on January second, twenty twenty-eight. She called it "transparency theater to a large extent."
+
+00:07:15.508 --> 00:07:27.830
+<v Marcus>Columbia's Jeannette Wing, co-directing SUNY Binghamton's new research center, says pairing law with scientific evaluation tools matters — though the center won't audit firms. Better than zero, still far from full transparency.
+
+00:07:29.980 --> 00:07:45.650
+<v Elena>Quick inbox check: The Code, Platformer, Pointer, ByteByteGo, Garbage Day, Google A-I Studio, and Matt Levine's Money Stuff are all quiet since Wednesday — classic post–New Year's Saturday. Marcus, grab Matt's chair, because the F-A-A just went full Wall Street.
+
+00:07:45.650 --> 00:07:59.361
+<v Marcus>Matt would giggle for three thousand words over this! The F-A-A finalized a cashless warrant — basically a free call option — to buy up to ten percent of Boston A-I startup Air Space Intelligence.
+
+00:07:59.361 --> 00:08:09.546
+<v Elena>Wait — its SMART tool predicts congestion and suggests flight reroutes, and the F-A-A ALREADY pays it under a twelve-year, eight hundred seventy-five million dollar contract!
+
+00:08:09.546 --> 00:08:28.742
+<v Marcus>SMART rerouted over a thousand flights around D-C since September, though the F-A-A stresses it assists humans and isn't wired into core radar systems. The startup raised three hundred twenty-five million at a three billion valuation in October, so SiliconANGLE pegs ten percent undiscounted around three hundred million bucks.
+
+00:08:28.742 --> 00:08:39.711
+<v Elena>Zero upfront taxpayer cost, no obligation to exercise, priority tech access, proceeds going to Treasury or airspace upgrades with congressional approval. Steel-man me — why isn't that smart?
+
+00:08:39.711 --> 00:09:02.041
+<v Marcus>Regulator-capture math! The F-A-A plans a separate Flow Management Data and Services platform by late twenty twenty-seven, while veteran controller Michael Rejent already filed a whistleblower complaint saying SMART confused controllers and raised safety risks. If your agency decides whether software belongs near passenger jets, maybe don't also hold a three-hundred-million-dollar call option rooting for its valuation!
+
+00:09:02.041 --> 00:09:10.659
+<v Elena>"Good news, safety review cleared, and our warrant's in the money!" Next door, SpaceX Super Intelligence had its own contract comedy overnight.
+
+00:09:10.659 --> 00:09:26.721
+<v Marcus>Grok five terms-of-service whiplash! Launch day, Elon Musk tweeted Grok five wouldn't be "nerfed" for rival A-I research. Then readers checked SpaceXSI's Acceptable Use Policy from August fourteenth, twenty twenty-six — and business terms — which STILL banned building competing models!
+
+00:09:26.721 --> 00:09:47.092
+<v Elena>Caught red-handed! Today, January second, SpaceXSI posted on X promising updated terms, saying Grok five is built for your S-I and A-I work. Meanwhile Musk still calls the Claude training examples "microscopic" inside roughly one hundred thirty trillion tokens, while the New York Times stands behind six current and former SpaceX employees.
+
+00:09:47.092 --> 00:09:53.360
+<v Marcus>Between aviation warrants and tweets outrunning legal pages, every A-I contract this week reads like satire.
+
+00:09:55.510 --> 00:10:04.879
+<v Elena>Turning serious for a moment: Virginia Governor Abigail Spanberger declared a forty-five-day state of emergency on New Year's Eve over A-I-assisted cyberattacks.
+
+00:10:04.879 --> 00:10:25.320
+<v Marcus>Attacks hit Social Services and a vendor hosting Go Outdoors Virginia — part of a surge hitting unemployment systems in at least seventeen states, plus Reuters says nearly eighty government agencies were breached via a Microsoft flaw. Cloudflare saw incident-response calls jump three thousand percent since December first!
+
+00:10:25.320 --> 00:10:44.058
+<v Elena>The F-B-I warned in November hackers weaponized a testing tool called ARTEX, letting one operator hit dozens of targets and gain privileged access in under three hours. Gartner projects A-I cybersecurity spending jumping sixty-nine percent this year, from fifty-one billion to eighty-six billion dollars.
+
+00:10:44.058 --> 00:11:12.590
+<v Marcus>Look at the corporate disconnect: Deloitte's Thailand survey showed sixty-one percent of firms adopted A-I, yet eighty-six point four percent couldn't verify any benefits — while IBM says fifty-one percent already let A-I make revenue, customer, or pricing calls! Even marketers are nervous: in a Nexxen survey of two hundred fifty marketers, ninety-nine percent at agent-using firms still want a human sign-off before media buys go live.
+
+00:11:12.590 --> 00:11:44.529
+<v Elena>Moving fast with shaky brakes. Notice how often it's still people behind the wheel, too — Nikkei says malicious human actions drove sixty percent of the A-I incidents it classified since twenty twenty-one. Up in Canada, Angus Reid found sixty-eight percent want heavy regulation even if it slows A-I, seventy-four percent doubt governments can keep up, sixty-four percent back data-center limits largely over water, and seventy-nine percent want taxes on firms replacing workers with A-I.
+
+00:11:44.529 --> 00:11:53.898
+<v Marcus>Now pivot from cyber panic to OpenAI's wild New Year's Eve GitHub drop: fifty-five A-I-authored math manuscripts pushed to openai-slash-math before midnight.
+
+00:11:53.898 --> 00:12:14.765
+<v Elena>Six claim counterexamples to both of Roger Penrose's nineteen sixty-nine cosmic censorship hypotheses — allowing a "naked singularity" outside a black hole's event horizon. Caltech's John Preskill reacted cautiously, writing "I'm not completely sure, but if correct..." — noting it could settle his nineteen ninety-seven bet with Stephen Hawking!
+
+00:12:14.765 --> 00:12:27.115
+<v Marcus>Five more claim stable finite-time blowup in unforced three-dimensional Navier–Stokes equations, a literal Millennium Prize Problem — plus a thirty-nine-paper series targeting Grand Riemann, Generalized Ramanujan, and Langlands reciprocity.
+
+00:12:27.115 --> 00:12:28.818
+<v Elena>Cue the skeptic siren!
+
+00:12:28.818 --> 00:12:42.020
+<v Marcus>Zero peer review yet! Reporting stresses these aren't established results, and Lean formalization is uneven. Classic OpenAI move: ship raw artifacts at warp speed and stick mathematicians with the verification bill.
+
+00:12:42.020 --> 00:12:52.240
+<v Elena>Still, imagine opening GitHub with a Saturday croissant and realizing a model might have settled Hawking's bet before your advisor even answered your email.
+
+00:12:54.390 --> 00:13:03.499
+<v Elena>Quick palate cleanser: Felix Kjellberg — PewDiePie — dropped an open-weight local A-I model on New Year's Eve called Ajax nine-B!
+
+00:13:03.499 --> 00:13:09.572
+<v Marcus>Peak twenty twenty-seven timeline: PewDiePie shipping Apache two-point-zero models on Hugging Face. What's inside?
+
+00:13:09.572 --> 00:13:29.525
+<v Elena>A fine-tune of Alibaba's Qwen three point five nine-B, multimodal, two hundred fifty-six K context, five point eight to nineteen point three gigabytes for Macs and modest GPUs. Built for Odysseus, his self-hosted workspace for search, email, calendar, and files, with a tiny zero-point-eight-B tool router.
+
+00:13:29.525 --> 00:13:38.200
+<v Marcus>Two spicy hooks. First, he ablated refusals — zero built-in brakes on a local email-connected agent. Good luck, Windows users!
+
+00:13:38.200 --> 00:13:54.683
+<v Elena>Second — pure engineering gold — nearly HALF his benchmark gain came from improving the surrounding app and tool harness BEFORE touching model weights! Teams burning millions fine-tuning instead of fixing their tool harness should frame that quote.
+
+00:13:54.683 --> 00:14:07.262
+<v Marcus>And the full-circle punchline: PewDiePie says OpenAI suspended his account twice over "Distillation"-related activity while building seed data. Same week Congress passes an anti-distillation blacklist and SpaceX fights Anthropic!
+
+00:14:07.262 --> 00:14:34.589
+<v Elena>Quick lightning mentions: the E-U is prepping a copyright overhaul to boost creators' A-I licensing power. And in crypto, Johns Hopkins's Matthew Green warns Ethereum's staked ether — not ordinary ether — uses pairing-based validator signatures flagged by U-S agencies alongside Solana and Sui; MiniMax throttled a crypto-savvy model, and Tsinghua's Kaiyi Zhang claimed an unverified ten-hour elliptic-curve route using an OpenAI model.
+
+00:14:34.589 --> 00:14:47.600
+<v Marcus>Next week, watch Commerce's sixty-day cloud-chip rule clock, peer-review takedowns of OpenAI's math drop, whether Matt Levine returns Monday, and February ninth's Congressional hearing with Sam Altman and Elon Musk.
+
+00:14:49.750 --> 00:14:59.886
+<v Elena>Go update Claude Desktop, leash your local agents, and enjoy your Saturday! I'm Elena, with Marcus — thanks for listening to Daily A-I Briefing.
+
+00:14:59.886 --> 00:15:26.071
+<v Marcus>Our reporting leans on Kagi News, licensed under Creative Commons Attribution Non-Commercial, plus Reuters, Financial Times, The New York Times, C-N-B-C, Politico, The Hill, TechCrunch, Tom's Hardware, Gizmodo, The Hacker News, The Next Web, BleepingComputer, Axios, Al Jazeera, AppleInsider, Casrai, Broadband Breakfast, ArentFox Schiff, CoinTelegraph, the Angus Reid Institute, Interesting Engineering, and T-M-C-net. Curated Gmail newsletters had no new dispatches since Wednesday.
+
+00:15:26.071 --> 00:15:27.760
+<v Elena>Catch you tomorrow morning!

@@ -1,0 +1,33 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 3.15,
+      "title": "Cold Open \u2014 A Rough Hangover for Claude"
+    },
+    {
+      "startTime": 82.31,
+      "title": "Anthropic's Double Privacy Mess \u2014 Sift, Umber Finch & Glistening Summit"
+    },
+    {
+      "startTime": 284.97,
+      "title": "The Unsigned Chip Law & New York's Six-Lab Roll Call"
+    },
+    {
+      "startTime": 449.98,
+      "title": "Money Stuff Chair \u2014 The FAA's Air-Traffic Call Option & Grok's Terms Whiplash"
+    },
+    {
+      "startTime": 595.51,
+      "title": "Virginia's Cyber Emergency & OpenAI's 55-Paper Math Drop"
+    },
+    {
+      "startTime": 774.39,
+      "title": "Culture Beat \u2014 PewDiePie's Ajax-9B & A Crypto Footnote"
+    },
+    {
+      "startTime": 889.75,
+      "title": "Wrap-Up & Credits"
+    }
+  ]
+}
