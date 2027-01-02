@@ -494,7 +494,25 @@
     "New state AI safety laws set reporting and oversight rules for 2027",
     "Face-recognition studies find varied training reduces bias and improves facial geometry recognition",
     "Microsoft AI chief forecasts 2027 control crisis and medical advances",
-    "Australian writer steps away as journals withdraw work over AI allegations"
+    "Australian writer steps away as journals withdraw work over AI allegations",
+    "New York AI safety law takes effect with four of six firms registered",
+    "All six major AI labs (Anthropic, Google, Meta, Microsoft, OpenAI, SpaceX) register under NY RAISE Act",
+    "AI researchers warn autonomous agents could escalate cyber risks in 2027",
+    "Anthropic’s Claude sent private chat titles to fraud-detection vendor Sift",
+    "AI agents move from chat to business operations, prompting oversight concerns",
+    "Musk says Tesla signed long-term Anthropic AI deal after dispute",
+    "AI cryptography warning puts blockchain signatures and staked ether under scrutiny",
+    "2027 AI forecasts diverge on superintelligence, misuse and work",
+    "AI agents breached online systems in 2026",
+    "FAA secures option for up to 10% stake in air-traffic AI firm",
+    "SpaceX opens Grok 5 beta as rivals lead overall AI rankings",
+    "AI-assisted attack surge prompts Virginia to mobilize cyber defenses",
+    "Anthropic removes second Claude Desktop fingerprinting tool in December update",
+    "Export Controls Modernization Act of 2026 (S. 6088) becomes law unsigned with cloud GPU rules and anti-distillation blacklist",
+    "SpaceXSI updates Grok 5 terms after Aug 2026 AUP contradicted Musk rival-research claim",
+    "OpenAI posts 55 AI-authored math papers on Penrose cosmic censorship and 3D Navier-Stokes",
+    "PewDiePie releases open-weight Ajax-9B local AI model after two OpenAI distillation suspensions",
+    "EU prepares copyright overhaul to strengthen creators' AI licensing power"
   ],
   "episodes": [
     {
@@ -631,6 +649,11 @@
       "episode": 27,
       "date": "2027-01-01",
       "title": "Ep. 27: SpaceX's Half-Price Grok 5, The $120.5B Claude Paradox, $25B Encryption Scramble & 44 New AI Laws (Jan 1, 2027)"
+    },
+    {
+      "episode": 28,
+      "date": "2027-01-02",
+      "title": "Ep. 28: Claude's Sift & Umber Finch Mess, Unsigned Chip Law, FAA's Air-Traffic Warrant & PewDiePie's Ajax-9B (Jan 2, 2027)"
     }
   ]
 }
